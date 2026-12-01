@@ -13618,14 +13618,20 @@
    ],
    "documentos": [
     {
-     "titulo": "Edital",
+     "titulo": "1ª Retificação",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/1-retificacao-cro-pr.pdf",
+     "data": "2026-11-30"
+    },
+    {
+     "titulo": "Edital (retificado em 30/11/2026)",
      "tipo": "edital_abertura",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-cro-pr.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf",
      "data": "2026-11-23"
     }
    ],
-   "total_documentos": 1,
-   "ultima_publicacao": "2026-11-23T09:00-03:00",
+   "total_documentos": 2,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": "2026-11-23"
   },
   {
@@ -17289,6 +17295,18 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado Preliminar da Avaliação Biopsicossocial",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/nav-brasil-resultado-avaliacao-biopsicossocial-reaplicacao-2026-11-26.pdf",
+     "data": "2026-11-30"
+    },
+    {
+     "titulo": "Resultado do procedimento de confirmação complementar à autodeclaração de pessoas pretas e pardas (psicólogo e pedagogo)",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/nav-brasil-resultado-preliminar-procedimento-pessoas-pretas-e-pardas-reaplicacao-2026-11-26.pdf",
+     "data": "2026-11-30"
+    },
+    {
      "titulo": "Edital de convocação para Avaliação Biopsicossocial (psicólogo e pedagogo)",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-11-2026-edital-de-convocacao-para-avaliacao-biopsicossocial-reaplicacao-nav-brasil.pdf",
@@ -17365,22 +17383,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/nav-brasil-resultado-definitivo-da-confirmacao-complementar-a-autodeclaracao-de-pessoas-indigenas_2026-10-21_0.pdf",
      "data": "2026-10-26"
-    },
-    {
-     "titulo": "Resultado Resultado Definitivo da Avaliação Biopsicossocial",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/nav-brasil-resultado-definitivo-da-avaliacao-biopsicossocial_2026-10-21_0.pdf",
-     "data": "2026-10-26"
-    },
-    {
-     "titulo": "Resultado Preliminar do Procedimento de Verificação Documental Complementar à Autodeclaração de Pessoas Quilombolas",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/nav-brasil-resultado-preliminar-da-confirmacao-complementar-a-autodeclaracao-de-pessoas-quilombolas_2026-10-05.pdf",
-     "data": "2026-10-05"
     }
    ],
-   "total_documentos": 90,
-   "ultima_publicacao": "2026-11-09T09:00-03:00",
+   "total_documentos": 92,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -18401,6 +18407,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Convocação para realização da Prova Discursiva",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_003_2026_pcpr_convocacao_prova_discursiva_delegado.docx-2.pdf",
+     "data": "2026-11-30"
+    },
+    {
      "titulo": "Resultado Definitivo da Prova Objetiva",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpr2026-resultado-definitivo-prova-objetiva.pdf",
@@ -18483,16 +18495,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-delegado-de-policia-cns101-tipo-3.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 4",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-delegado-de-policia-cns101-tipo-4.pdf",
-     "data": "2026-10-13"
     }
    ],
-   "total_documentos": 39,
-   "ultima_publicacao": "2026-11-27T09:00-03:00",
+   "total_documentos": 40,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -22486,98 +22492,98 @@
    ],
    "documentos": [
     {
-     "titulo": "2ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-no-009-de-24.11.2026-doe-no-36.852-de-25.11.2026-retificacao-do-edital-001-abertura.pdf",
-     "data": "2026-11-25"
+     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva",
+     "tipo": "gabarito",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc-pa-gabaritos-para-publicacao.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Demanda de candidato por vaga (retificado em 10/11/2026)",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/relacao-candidato_vaga-seduc-pa_0.pdf",
-     "data": "2026-11-03"
+     "titulo": "Analista de Gestão Governamental e Infraestrutura Educacional - Arquitetura e Urbanismo",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-infraestrutura-educacional-arquitetura-e-urbanismo-cns19-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo dos pedidos de atendimento especial",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_definitivo_pne.pdf",
-     "data": "2026-11-03"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-infraestrutura-educacional-engenharia-civil-cns20-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de homologação de inscrição nas vagas destinadas às pessoas quilombolas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_quilombolas_definitivo-com-anexo.pdf",
-     "data": "2026-11-03"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-infraestrutura-educacional-engenharia-civil-cns20-tipo-2_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de homologação de inscrição nas vagas destinadas às pessoas pretas e pardas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_negros_definitivo-com-anexo.pdf",
-     "data": "2026-11-03"
+     "titulo": "Analista de Gestão Governamental e Infraestrutura Educacional - Engenharia Elétrica",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-infraestrutura-educacional-engenharia-eletrica-cns21-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de homologação de inscrição nas vagas destinadas às pessoas indígenas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_indigenas_definitivo-com-anexo.pdf",
-     "data": "2026-11-03"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-politica-administracao-cns22-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de inscrição na condição de pessoa com deficiência - indeferidos",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_definitivo_pcd_indeferido.pdf",
-     "data": "2026-11-03"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-politica-administracao-cns22-tipo-2_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de inscrição na condição de pessoa com deficiência - deferidos",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_definitivo_pcd_deferido.pdf",
-     "data": "2026-11-03"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-politica-educacional-ciencias-contabeis-cns23-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de Homologação de Inscrições",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_homologados_definitivo-com-anexo.pdf",
-     "data": "2026-11-03"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-politica-educacional-ciencias-contabeis-cns23-tipo-2_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar dos pedidos de atendimento especial",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_preliminar_pne.pdf",
-     "data": "2026-10-15"
+     "titulo": "Analista de Gestão Governamental e Política Educacional - Ciências Econômicas",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-politica-educacional-ciencias-economicas-cns24-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de indeferimento de inscrição na condição de pessoa com deficiência",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_preliminar_pcd_indeferido.pdf",
-     "data": "2026-10-15"
+     "titulo": "Analista de Gestão Governamental e Política Educacional - Estatística",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-gestao-governamental-e-politica-educacional-estatistica-cns25-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de deferimento de inscrição na condição de pessoa com deficiência",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_preliminar_pcd_deferido.pdf",
-     "data": "2026-10-15"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-suporte-educacional-nutricao-cns16-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de homologação de inscrição nas vagas destinadas às pessoas quilombolas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_preliminar_quilombola.pdf",
-     "data": "2026-10-15"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-suporte-educacional-nutricao-cns16-tipo-2_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de homologação de inscrição nas vagas destinadas às pessoas indígenas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_preliminar_indigena.pdf",
-     "data": "2026-10-15"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-suporte-educacional-psicologia-cns17-tipo-1_1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de homologação de inscrição nas vagas destinadas às pessoas pretas e pardas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/607-seduc-pa_preliminar_negro-com-anexo.pdf",
-     "data": "2026-10-15"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-suporte-educacional-psicologia-cns17-tipo-2_1.pdf",
+     "data": "2026-11-30"
     }
    ],
-   "total_documentos": 22,
-   "ultima_publicacao": "2026-11-25T09:00-03:00",
+   "total_documentos": 88,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -23217,98 +23223,98 @@
    "cargos": [],
    "documentos": [
     {
-     "titulo": "Cronograma previsto",
+     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva",
+     "tipo": "gabarito",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-rj-2026-gabaritos-para-publicacao_0.pdf",
+     "data": "2026-11-30"
+    },
+    {
+     "titulo": "Tipo 1",
      "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cronograma-previsto-seplag-rj.pdf",
-     "data": "2026-11-23"
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns01-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns01-tipo-1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Demanda de candidato por vaga",
-     "tipo": "inscritos",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/demanda-candidato_vaga.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns01-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns01-tipo-2.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo dos pedidos de atendimento especial",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-atendimentos.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 3",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns01-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns01-tipo-3.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de indeferimento de inscrição na condição de pessoa hipossuficiente",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-de-inscricao-na-condicao-de-pessoa-hipossuficiente-indeferidos.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 4",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns01-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns01-tipo-4.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de deferimento de inscrição na condição de pessoa hipossuficiente",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-de-inscricao-na-condicao-de-pessoa-hipossuficiente-deferidos.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns02-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns02-tipo-1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de homologação de inscrição nas vagas destinadas aos candidatos indígenas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-de-indigenas_0.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns02-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns02-tipo-2.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de homologação de inscrição nas vagas destinadas aos candidatos negros e/ou pardos",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-de-negros_0.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 3",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns02-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns02-tipo-3.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de indeferimento de inscrição na condição de pessoa com deficiência",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-pcd-indeferidos.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 4",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns02-especialista-em-politicas-publicas-e-gestao-governamental-gestao-e-governanca-publica-cns02-tipo-4.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de deferimento de inscrição na condição de pessoa com deficiência",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-pcd-deferidos.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns03-especialista-em-politicas-publicas-e-gestao-governamental-politicas-publicas-cns03-tipo-1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado Definitivo de homologação de inscrições",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-de-homologacao-de-inscricoes_0.pdf",
-     "data": "2026-11-09"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns03-especialista-em-politicas-publicas-e-gestao-governamental-politicas-publicas-cns03-tipo-2.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar dos pedidos de atendimento especial",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-atendimento.pdf",
-     "data": "2026-10-21"
+     "titulo": "Tipo 3",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns03-especialista-em-politicas-publicas-e-gestao-governamental-politicas-publicas-cns03-tipo-3.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de indeferimento de inscrição na condição de pessoa hipossuficiente",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-inscricao-na-condicao-de-pessoa-hipossuficiente-indeferidos.pdf",
-     "data": "2026-10-21"
+     "titulo": "Tipo 4",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns03-especialista-em-politicas-publicas-e-gestao-governamental-politicas-publicas-cns03-tipo-4.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de deferimento de inscrição na condição de pessoa hipossuficiente",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-inscricao-na-condicao-de-pessoa-hipossuficiente-deferidos.pdf",
-     "data": "2026-10-21"
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns04-especialista-em-politicas-publicas-e-gestao-governamental-politicas-publicas-cns04-tipo-1.pdf",
+     "data": "2026-11-30"
     },
     {
-     "titulo": "Resultado preliminar de homologação de inscrição nas vagas destinadas aos candidatos indígenas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-indigenas_1.pdf",
-     "data": "2026-10-21"
-    },
-    {
-     "titulo": "Resultado preliminar de homologação de inscrição nas vagas destinadas aos candidatos negros e/ou pardos",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-negros_1.pdf",
-     "data": "2026-10-21"
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns04-especialista-em-politicas-publicas-e-gestao-governamental-politicas-publicas-cns04-tipo-2.pdf",
+     "data": "2026-11-30"
     }
    ],
-   "total_documentos": 26,
-   "ultima_publicacao": "2026-11-23T09:00-03:00",
+   "total_documentos": 55,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25248,6 +25254,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Comissão de Heteroidentificação",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curriculo-hetero-1.pdf",
+     "data": "2026-11-30"
+    },
+    {
      "titulo": "Convocação Avaliação de Títulos",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-da-avaliacao-de-titulos.pdf",
@@ -25330,16 +25342,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns206-auditor-fiscal-de-controle-externo-engenharia-civil-cns206-tipo-1.pdf",
      "data": "2026-08-11"
-    },
-    {
-     "titulo": "Auditor Fiscal de Controle Externo - Engenharia Sanitária",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns207-auditor-fiscal-de-controle-externo-engenharia-sanitaria-cns207-tipo-1.pdf",
-     "data": "2026-08-11"
     }
    ],
-   "total_documentos": 59,
-   "ultima_publicacao": "2026-10-28T09:00-03:00",
+   "total_documentos": 60,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -26233,7 +26239,7 @@
     {
      "titulo": "Resultado Definitivo da avaliação quanto à existência de deficiência e sua extensão",
      "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-avaliacao-pcds-tjgo-1.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-avaliacao-pcds-tjgo-1_0.pdf",
      "data": "2026-11-25"
     },
     {
@@ -26499,6 +26505,12 @@
    ],
    "documentos": [
     {
+     "titulo": "ERRATA Nº 01/2026 – 34º Concurso Público para o cargo de Juiz Substituto do Tribunal de Justiça do Estado de Mato Grosso do Sul",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/downloadcaderno.do-4.pdf",
+     "data": "2026-11-29"
+    },
+    {
      "titulo": "Edital nº 21/2026 – De Resultado Definitivo da Prova Discursiva, da divulgação do Resultado Preliminar das Provas de Sentenças e da convocação para demais fases",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-5995-de-26.11.2026-1.pdf",
@@ -26581,16 +26593,10 @@
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-12.2026-da-divulgacao-do-julgamento-dos-recursos-do-resultado-definitivo-das-provas-de-sentencas-e-da-convocacao-para.pdf",
      "data": "2026-08-17"
-    },
-    {
-     "titulo": "EDITAL Nº 11/2026 – da convocação para sessão pública de divulgação do resultado de julgamento dos recursos interpostos contra as notas das Provas de Sentenças",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-11.2026-convocacao-para-sessao-publica-dos-recursos-contra-provas-de-sentencas.pdf",
-     "data": "2026-08-05"
     }
    ],
-   "total_documentos": 57,
-   "ultima_publicacao": "2026-11-26T09:00-03:00",
+   "total_documentos": 58,
+   "ultima_publicacao": "2026-11-29T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -27969,6 +27975,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-filipe-de-melo-analista-2-liminar.pdf",
+     "data": "2026-11-30"
+    },
+    {
      "titulo": "Comunicado - Inclusão (atualizado em 16/10/2026)",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-sub-judice-fabiana-mello-paes-barreto-resultado-final-decisao-final_1610_0.pdf",
@@ -28051,16 +28063,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/397-tjrj-analista-resultado-final-de-aprovados-hipossuficiente.pdf",
      "data": "2026-06-12"
-    },
-    {
-     "titulo": "Resultado Final de Aprovados - Candidatos Indígenas",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/397-tjrj-analista-resultado-final-de-aprovados-indigena.pdf",
-     "data": "2026-06-12"
     }
    ],
-   "total_documentos": 129,
-   "ultima_publicacao": "2026-10-09T09:00-03:00",
+   "total_documentos": 130,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -28080,6 +28086,12 @@
    "remuneracao_maxima": null,
    "cargos": [],
    "documentos": [
+    {
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-filipe-de-melo-tecnico-2-liminar.pdf",
+     "data": "2026-11-30"
+    },
     {
      "titulo": "Comunicado - Inclusão Sub Judice",
      "tipo": "comunicado",
@@ -28163,16 +28175,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/aviso-tj-no-157-2026-resultado-preliminar-do-procedimento-de-heteroidentificacao-candidatos-negros-taj.pdf",
      "data": "2026-05-08"
-    },
-    {
-     "titulo": "Resultado Preliminar da Heteroidentificação dos Candidatos Indígenas",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/aviso-tj-no-159-2026-resultado-preliminar-da-heteroidentificacao-taj-indigenas.pdf",
-     "data": "2026-05-08"
     }
    ],
-   "total_documentos": 72,
-   "ultima_publicacao": "2026-10-06T09:00-03:00",
+   "total_documentos": 73,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -28660,9 +28666,9 @@
      "data": "2026-11-09"
     },
     {
-     "titulo": "Cronograma previsto",
+     "titulo": "Cronograma previsto (atualizado em 30/11/2026)",
      "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cronograma_7.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cronograma_30_11.pdf",
      "data": "2026-10-19"
     },
     {
@@ -29928,6 +29934,12 @@
     {
      "titulo": "Inclusão sub judice",
      "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/trf5-inclusao-sub-judice.pdf",
+     "data": "2026-11-30"
+    },
+    {
+     "titulo": "Inclusão sub judice",
+     "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/2026_11_25_assinado_do3_pagina-201.pdf",
      "data": "2026-11-25"
     },
@@ -30008,16 +30020,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/trf5-resultado-preliminar-de-indigenas.pdf",
      "data": "2026-10-16"
-    },
-    {
-     "titulo": "Resultado preliminar de homologação de inscrições nas vagas destinadas aos negros (pretos e pardos)",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/trf5-resultado-preliminar-de-negros.pdf",
-     "data": "2026-10-16"
     }
    ],
-   "total_documentos": 26,
-   "ultima_publicacao": "2026-11-25T09:00-03:00",
+   "total_documentos": 27,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -32681,6 +32687,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "2ª Retificação",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/222-retificacao-do-edital-no-170-ps-do-curso-de-medicina.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Gabarito Oficial Definitivo da Prova Escrita Objetiva",
      "tipo": "gabarito",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/fempar-publicacao-1.pdf",
@@ -32729,8 +32741,8 @@
      "data": "2026-07-30"
     }
    ],
-   "total_documentos": 8,
-   "ultima_publicacao": "2026-11-10T09:00-03:00",
+   "total_documentos": 9,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -33314,9 +33326,9 @@
      "data": "2026-11-27"
     },
     {
-     "titulo": "Resultado preliminar de candidatos inscritos nas vagas destinadas ao Serviço Militar Obrigatório",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rm-relacao-preliminar-de-candidatos-inscritos-para-concorrer-as-vagas-destinadas-ao-servico-militar-obrigatorio.pdf",
+     "titulo": "Resultado preliminar de candidatos inscritos nas vagas destinadas ao Serviço Militar Obrigatório (retificado em 30/11/2026)",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rm-relacao-preliminar-de-candidatos-inscritos-para-concorrer-as-vagas-destinadas-ao-servico-militar-obrigatorio_0.pdf",
      "data": "2026-11-27"
     },
     {
@@ -33512,6 +33524,12 @@
    ],
    "documentos": [
     {
+     "titulo": "DJE 30.11.2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-30.11.2026.pdf",
+     "data": "2026-11-30"
+    },
+    {
      "titulo": "DJE 27.11.2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-adm-4166.pmd_.pdf",
@@ -33594,16 +33612,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-final-de-aprovados-inclusao-jefferson-fabio-soares-gama.pdf",
      "data": "2026-11-05"
-    },
-    {
-     "titulo": "Resultado Definitivo da Avaliação Biopsicossocial - inclusão - candidato sub judice",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-resultado-da-avaliacao-biopsicossocial-adrielle-necolle.pdf",
-     "data": "2026-11-05"
     }
    ],
-   "total_documentos": 77,
-   "ultima_publicacao": "2026-11-26T09:00-03:00",
+   "total_documentos": 78,
+   "ultima_publicacao": "2026-11-30T09:00-03:00",
    "primeiro_visto": null
   },
   {

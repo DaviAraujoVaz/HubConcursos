@@ -8016,6 +8016,49 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf": {
+  "versao": 7,
+  "lido_em": "2026-11-30T23:08-03:00",
+  "cargos": [
+   {
+    "nome": "Jornada",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Auxiliar Administrativo Curitiba (Sede)",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Foz do Iguaçu",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Fiscal Cascavel",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Técnico em Informática Curitiba (Sede)",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Analista de Conteúdo e IA Curitiba (Sede)",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Tecnólogo em Gestão de Recursos Humanos ou Administração de Empresas ou Psicologia ou Ciências Contábeis…",
+    "remuneracao": null,
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
  "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-dataprev.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
