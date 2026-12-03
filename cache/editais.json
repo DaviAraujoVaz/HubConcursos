@@ -1072,6 +1072,19 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-03T04:26-03:00",
+  "cargos": [
+   {
+    "nome": "Direito,…",
+    "remuneracao": "32379.22",
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": "32379.22",
+  "erro": ""
+ },
  "https://cdn.cebraspe.org.br/concursos/DREI_26_EXAME_APTIDAO/arquivos/7205F658480D8BDD9D87C7B6D7BB3F077A7D0A3A2B3CEB0ABE178E6AD7BD92BE.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
@@ -1654,6 +1667,13 @@
  "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/0C284DE63B81A961F93A4CE27711AF9109B61CE570945D18A8B6F64252D282E3.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
+  "cargos": [],
+  "remuneracao_unica": "35877.28",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/BCD86205DAA179900CDFC56AE8BBE4798F26BF1925FBF1BCC17F7064B4EE2DDD.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-03T04:26-03:00",
   "cargos": [],
   "remuneracao_unica": "35877.28",
   "erro": ""
@@ -8857,6 +8877,13 @@
     "numero": null
    }
   ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital_delegado.01.12.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-03T04:26-03:00",
+  "cargos": [],
   "remuneracao_unica": null,
   "erro": ""
  },
