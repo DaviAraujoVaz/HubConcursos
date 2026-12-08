@@ -3121,6 +3121,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 11 – Resultado provisório na avaliação biopsicossocial dos candidatos que solicitaram concorrer às vagas reservadas às pessoas com deficiência e o resultado provisório no procedimento de verificação da veracidade da autodeclaração dos candidatos negros, indígenas e quilombolas",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/DER_AL_26/arquivos/D89C4FE01246E6298D2E8FB7DD12910758E5C6D73324363B2BC253A61EF6441F.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Edital nº 10 – Resultado final na prova discursiva, a convocação para a avaliação biopsicossocial dos candidatos que solicitaram concorrer às vagas reservadas às pessoas com deficiência, a convocação para o procedimento de verificação da veracidade da autodeclaração dos candidatos negros, indígenas e quilombolas e a convocação para o desempate de notas",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/DER_AL_26/arquivos/EA1B97ED28A8420756622400F9D8FB4F798FF16A37F4491412650081B0C02958.pdf",
@@ -3203,16 +3209,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/DER_AL_26/arquivos/353544008C246FAC085376EA993547CBC07CE4BD9CD73783B48B8C760DB58B4A.pdf",
      "data": "2026-07-29"
-    },
-    {
-     "titulo": "Relação provisória de candidatas que tiveram a solicitação de atendimento especializado para lactantes deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/DER_AL_26/arquivos/E9405C7F52364A9D233311C88133AC838DCBF4A722D41203784D037D4336401A.pdf",
-     "data": "2026-07-29"
     }
    ],
-   "total_documentos": 25,
-   "ultima_publicacao": "2026-11-13T10:00-03:00",
+   "total_documentos": 26,
+   "ultima_publicacao": "2026-12-07T10:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -4074,6 +4074,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 22 - Resultado final no curso de formação – terceira turma e o resultado final no concurso público",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/19ACFF9D0D7F7C72D6593DD1E06ACEA0F3554B9F3B75411C25366D5ABBDA40C3.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "CAPA DA PROVA – CURSO DE FORMAÇÃO – 3ª TURMA",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/AAF3ABA210BABED54B4BDA2869DDC76F8898DE68F9570B914D0AB880CAE9FE50.pdf",
@@ -4156,16 +4162,10 @@
      "tipo": "homologacao",
      "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/D3ABF1E77A91ABCBF717D323DF69B90C623CC95E960A1A50949E324D09FB8937.pdf",
      "data": "2025-12-05"
-    },
-    {
-     "titulo": "Edital nº 16 – Convocação, em terceira chamada, para o curso de formação – segunda turma",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/AB5039BBA60A19C07CE0206BAA0C248C43CDF48F2CAD0D5A0211FE5009A757DB.pdf",
-     "data": "2025-12-02"
     }
    ],
-   "total_documentos": 48,
-   "ultima_publicacao": "2026-11-19T19:00-03:00",
+   "total_documentos": 49,
+   "ultima_publicacao": "2026-12-07T14:50-03:00",
    "primeiro_visto": null
   },
   {
@@ -9691,6 +9691,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 27 – Convocação de candidata sub judice para o envio da documentação comprobatória dos títulos",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/35B054B6CB56AD5D96B620B5C6DE907BEAF29BFD4CA057ADD797609D3AB92969.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Edital nº 26 – Resultado final na análise de vida pregressa e a convocação para a prova oral",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/B6DF08454D90225CF38A0ACD6F2F0FBB776A736B6ECECDA3EF955F35A0DB5ED5.pdf",
@@ -9773,16 +9779,10 @@
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/F92BE27C44CADBB6818F8E41365D76E744A3359BD4160804CDA49487C8E1BB55.pdf",
      "data": "2026-08-11"
-    },
-    {
-     "titulo": "Edital nº 15 – Normas para a realização da prova oral",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/A6B0599A105988825B113493309254FCB414D6434D741F583566722306066AC3.pdf",
-     "data": "2026-08-10"
     }
    ],
-   "total_documentos": 52,
-   "ultima_publicacao": "2026-12-03T10:00-03:00",
+   "total_documentos": 53,
+   "ultima_publicacao": "2026-12-07T19:10-03:00",
    "primeiro_visto": null
   },
   {
@@ -10157,6 +10157,12 @@
    ],
    "documentos": [
     {
+     "titulo": "PROVA ORAL - MALOTE 1 - PONTO 4 - DIREITO PROCESSUAL CIVIL - REAPLICAÇÃO EM 06/12/2026",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/8439F6071469F37631C4DADDAB7093ACB4528EF32BAE42340E7656412A8CEF5B.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Comunicado – Serventias sub judice e em discussão administrativa",
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/59A650525B4E25D2D495F052792464AA8424D11860E6057931254DE516669C59.pdf",
@@ -10239,16 +10245,10 @@
      "tipo": "retificacao",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/50906E7098CB2241F9C5CB2E7B36292841D4A5D66FB51C0D8998BFEAF47FC200.pdf",
      "data": "2026-09-11"
-    },
-    {
-     "titulo": "Edital nº 23 – Suspensão da aplicação da prova oral",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/837FD41C99F928263E74337FCFBCD565CDA4A21A0F477D9BF9517EBE6E0C7FDC.pdf",
-     "data": "2026-08-28"
     }
    ],
-   "total_documentos": 53,
-   "ultima_publicacao": "2026-12-03T16:10-03:00",
+   "total_documentos": 54,
+   "ultima_publicacao": "2026-12-07T19:50-03:00",
    "primeiro_visto": null
   },
   {
@@ -18153,6 +18153,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Comunicado - Inclusão sub judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/candidato-sub-judice-copia_0.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Resultado Definitivo Teste de Aptidão Física",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/335_pcpi-delegado-resultado-definitivo-taf-2026-12-03.pdf",
@@ -18235,16 +18241,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpi-noticia-de-fato.pdf",
      "data": "2026-10-21"
-    },
-    {
-     "titulo": "Comunicado – inclusão sub judice",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-taf-delegado_0.pdf",
-     "data": "2026-10-21"
     }
    ],
-   "total_documentos": 87,
-   "ultima_publicacao": "2026-12-04T09:00-03:00",
+   "total_documentos": 88,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -18633,6 +18633,24 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Resultado Preliminar da Prova Prática - Candidatos Negros",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/529_pge-ac_resultado-preliminar-prova-pratica-negro-2026-12-02.pdf",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "Resultado Preliminar da Prova Prática - Pessoas com Deficiência",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/529_pge-ac_resultado-preliminar-prova-pratica-pcd-2026-12-02.pdf",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "Resultado Preliminar da Prova Prática",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/529_pge-ac_resultado-preliminar-prova-pratica-2026-12-02.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Resultado Definitivo da Prova Escrita Subjetiva - Candidatos Negros",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/529_pge-ac_resultado-definitivo-discursiva-negro-2026-11-05.pdf",
@@ -18703,28 +18721,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/529_pge-ac-resultado-definitivo-prova-objetiva-pcd-2026-07-06.pdf",
      "data": "2026-07-15"
-    },
-    {
-     "titulo": "Resultado Definitivo da Prova Objetiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/529_pge-ac-resultado-definitivo-prova-objetiva-2026-07-06.pdf",
-     "data": "2026-07-15"
-    },
-    {
-     "titulo": "Resultado Preliminar da Prova Objetiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/529_pge-ac-resultado-preliminar-prova-objetiva-2026-06-23.pdf",
-     "data": "2026-06-29"
-    },
-    {
-     "titulo": "Gabarito Oficial Definitivo da Prova Objetiva",
-     "tipo": "gabarito",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pge-ac.pdf",
-     "data": "2026-06-29"
     }
    ],
-   "total_documentos": 37,
-   "ultima_publicacao": "2026-11-11T09:00-03:00",
+   "total_documentos": 40,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -19697,6 +19697,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Portaria nº 747/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-747-convocacao-complementar-cfo.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Portaria nº 739/2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-739_final_de_fila_subjudice_cfo.pdf",
@@ -19779,16 +19785,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-540.2026-convocacao-complementar-cfo.pdf",
      "data": "2026-09-02"
-    },
-    {
-     "titulo": "Portaria nº 537/2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-537-elevacao-cfo.pdf",
-     "data": "2026-09-01"
     }
    ],
-   "total_documentos": 89,
-   "ultima_publicacao": "2026-12-02T09:00-03:00",
+   "total_documentos": 90,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -19824,6 +19824,12 @@
     }
    ],
    "documentos": [
+    {
+     "titulo": "Portaria nº 748/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-748-convocacao-complementar-cfp-qppm.pdf",
+     "data": "2026-12-07"
+    },
     {
      "titulo": "Edital de Resultado Definitivo da Investigação Social e da Vida Pregressa",
      "tipo": "resultado",
@@ -19907,16 +19913,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-complementar_assinado.pdf",
      "data": "2026-11-23"
-    },
-    {
-     "titulo": "Edital de Resultado Final de Investigação Social e da Vida Pregressa de candidato sub judice",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-de-resultado-final_assinado.pdf",
-     "data": "2026-11-23"
     }
    ],
-   "total_documentos": 184,
-   "ultima_publicacao": "2026-12-03T09:00-03:00",
+   "total_documentos": 185,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -20018,6 +20018,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Portaria nº 757/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-757-convocacao-complementar-cfp-qpe.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Edital de Resultado Definitivo da Investigação Social e da Vida Pregressa Candidatos - Sub Judice",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-investigacao-social-qpe-assinado.pdf",
@@ -20100,16 +20106,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-resultado-definitivo-investigacao-social-cfp-qpe-11.05.2026.pdf",
      "data": "2026-05-12"
-    },
-    {
-     "titulo": "Resultado Preliminar da Investigação Social e da Vida Pregressa",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-resultado-preliminar-investigacao-social-cfp-qpe.pdf",
-     "data": "2026-04-29"
     }
    ],
-   "total_documentos": 66,
-   "ultima_publicacao": "2026-12-03T09:00-03:00",
+   "total_documentos": 67,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -21370,6 +21370,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "3ª Retificação",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-de-retificacao-3a-retificacao-edital-01-2026-abdi.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Edital de convocação para o teste da plataforma de prova on-line (check-in)",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_05-2026-convocacao_teste_da_plataforma_check-in_abdi_0.pdf",
@@ -21452,16 +21458,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-indigenas-1.pdf",
      "data": "2026-11-19"
-    },
-    {
-     "titulo": "Resultado preliminar de homologação de inscrição nas vagas destinadas às pessoas pretas ou pardas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-negros-1.pdf",
-     "data": "2026-11-19"
     }
    ],
-   "total_documentos": 24,
-   "ultima_publicacao": "2026-12-02T09:00-03:00",
+   "total_documentos": 25,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25380,6 +25380,18 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado Preliminar da Heteroidentificação",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tce-sc-resultado-preliminar-da-heteroidentificacao.pdf",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "Resultado Preliminar da Avaliação Biopsicossocial",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tce-sc-resultado-preliminar-da-avaliacao-biopsicossocial.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "Comissão de Heteroidentificação",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curriculo-hetero-1.pdf",
@@ -25456,22 +25468,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns204-auditor-fiscal-de-controle-externo-direito-cns204-tipo-1.pdf",
      "data": "2026-08-11"
-    },
-    {
-     "titulo": "Auditor Fiscal de Controle Externo - Economia",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns205-auditor-fiscal-de-controle-externo-economia-cns205-tipo-1.pdf",
-     "data": "2026-08-11"
-    },
-    {
-     "titulo": "Auditor Fiscal de Controle Externo - Engenharia Civil",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns206-auditor-fiscal-de-controle-externo-engenharia-civil-cns206-tipo-1.pdf",
-     "data": "2026-08-11"
     }
    ],
-   "total_documentos": 60,
-   "ultima_publicacao": "2026-11-30T09:00-03:00",
+   "total_documentos": 62,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -28606,9 +28606,9 @@
      "data": "2026-11-09"
     },
     {
-     "titulo": "Resultado Final de Aprovados (Analista Judiciário) (específico para candidatos negros)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/728-tjrr-analista-resultado-final-de-aprovados-negros-2025-06-30.pdf",
+     "titulo": "Resultado Final de Aprovados (Analista Judiciário) (específico para candidatos negros) - retificado em 07/12/2026",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/728-tjrr-resultado-final-aprovados-negros-2026-06-03.pdf",
      "data": "2025-07-03"
     },
     {
@@ -28624,9 +28624,9 @@
      "data": "2025-07-03"
     },
     {
-     "titulo": "Resultado Final de Aprovados (Analista Judiciário) - retificado em 16/11/2026",
+     "titulo": "Resultado Final de Aprovados (Analista Judiciário) - retificado em 07/12/2026",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/728-tjrr-analista-resultado-final-de-aprovados-2026-11-16.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/728-tjrr-resultado-final-aprovados-2026-06-03.pdf",
      "data": "2025-07-03"
     },
     {
@@ -28712,6 +28712,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Edital nº 0066/2026- DMAG - Edital de retificação das datas prováveis das Provas Discursivas",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_10391844_edital.pdf",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "COMUNICADO",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-comunicado-locais-de-prova.pdf",
@@ -28794,16 +28800,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/98233-1.pdf",
      "data": "2026-09-29"
-    },
-    {
-     "titulo": "Respostas às impugnações do Edital de Abertura",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_9993538_respostas-as-impugnacoes-do-edital-de-abertura.pdf",
-     "data": "2026-09-10"
     }
    ],
-   "total_documentos": 17,
-   "ultima_publicacao": "2026-11-24T09:00-03:00",
+   "total_documentos": 18,
+   "ultima_publicacao": "2026-12-07T09:00-03:00",
    "primeiro_visto": null
   },
   {
