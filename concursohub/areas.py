@@ -74,7 +74,7 @@ AREAS = {
                   "cientista de dados", "inteligencia artificial", "inteligencia da informacao", "infraestrutura de ti",
                   "seguranca da informacao", "seguranca cibernetica", "analista de sistema*", "sistemas de informacao",
                   "programador*", "informatica", "suporte tecnico", "analista de suporte", "governanca de ti",
-                  "redes de comunicacao", "analista de redes", "tecnico de rede*", "computador*", "processamento",
+                  "redes de comunicacao", "analista de redes", "administrador de redes", "administracao de redes", "tecnico de rede*", "computador*", "processamento",
                   "sustentacao tecnologica"],
     },
     "Engenharia": {
@@ -112,7 +112,16 @@ AREAS = {
                   "tecnico administrativo", "administrador*", "tecnico em administracao", "analista em administracao",
                   "area administrativa", "administracao e governanca", "analista tecnico-administrativo",
                   "assistente tecnico-administrativo", "administracao"],
-        "exceto": ["administracao penitenciaria"],
+        # "administracao" solta é a formação (Técnico do MPU – Administração); estas não são:
+        # carreira fiscal, nome de órgão e cargos de TI.
+        "exceto": ["administracao penitenciaria", "administracao tributaria", "administracao fazendaria",
+                   "administracao publica municipal", "administracao publica estadual", "administracao publica federal",
+                   "administracao publica direta", "administracao direta", "administracao indireta",
+                   "secretaria de administracao", "secretaria da administracao", "secretaria municipal de administracao",
+                   "secretaria de estado de administracao", "secretaria de estado da administracao",
+                   "planejamento e administracao", "administracao de banco de dados", "administracao de bancos de dados",
+                   "administrador de banco de dados", "administrador de bancos de dados",
+                   "administracao de redes", "administrador de redes"],
     },
 }
 

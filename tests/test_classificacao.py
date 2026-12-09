@@ -93,6 +93,11 @@ class AreaTests(unittest.TestCase):
             "Concurso Público para a Prefeitura do Rio de Janeiro - Gestor de Segurança Municipal": ["Policial"],
             "Concurso Público para a Secretaria de Administração Penitenciária e Ressocialização do Estado da Bahia - SEAP-BA": ["Policial"],
             "Concurso Público para a Contadoria e Auditoria-Geral do Estado do Rio Grande do Sul (CAGE RS)": ["Controle"],
+            # Secretaria ou "administração pública" no título é o órgão, não a área Administrativa.
+            "Concurso Público para a Prefeitura de Macaé - Administração Pública Municipal Direta do Município de Macaé": [],
+            "Concurso Público para a Secretaria de Estado da Administração - SEAD-AP": [],
+            "Concurso Público para a Secretaria de Estado de Planejamento e Administração e a Secretaria de Estado de Educação do Pará": ["Educação"],
+            "Concurso Público para a Secretaria de Estado de Saúde do Tocantins e a Secretaria de Estado da Administração": ["Saúde"],
         }
         for titulo, esperadas in casos.items():
             with self.subTest(titulo=titulo):

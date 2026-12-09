@@ -146,6 +146,26 @@ class AreasDosCargosTests(unittest.TestCase):
             with self.subTest(nome=nome):
                 self.assertEqual(areas_do_cargo(nome), esperadas)
 
+    def test_administracao(self):
+        casos = {
+            # Formação ou especialidade em Administração: Administrativa.
+            "ESPECIALISTA EM REGULAÇÃO – ESPECIALIDADE: ADMINISTRAÇÃO": ["Administrativa", "Regulação"],
+            "Ênfase 1: Administração": ["Administrativa"],
+            "Técnico do MPU – Administração": ["Administrativa"],
+            "CN CI Secretaria do Tribunal de Justiça - Analista Judiciário - Administração": ["Administrativa", "Tribunais"],
+            "Analista Legislativo Administrador de Empresa": ["Administrativa", "Legislativo"],
+            "Analista – Especialidade: Administração Pública": ["Administrativa"],
+            # "Administração" que não é a formação: tributária, órgão, TI.
+            "AUDITOR FISCAL DA ADMINISTRAÇÃO TRIBUTÁRIA ESTADUAL (AFTE)": ["Fiscal"],
+            "PREFEITURA MUNICIPAL DE CANAÃ DOS CARAJÁS/PA – SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO": [],
+            "ADMINISTRADOR DE REDES": ["TI"],
+            "Administrador de Banco de Dados": ["TI"],
+            "Analista de TI – Administração de Banco de Dados": ["TI"],
+        }
+        for nome, esperadas in casos.items():
+            with self.subTest(nome=nome):
+                self.assertEqual(areas_do_cargo(nome), esperadas)
+
 
 class EscolherEditalTests(unittest.TestCase):
     def doc(self, titulo, dia=1, url=None):
