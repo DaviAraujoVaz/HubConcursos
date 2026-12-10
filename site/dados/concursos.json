@@ -1787,9 +1787,9 @@
    ],
    "documentos": [
     {
-     "titulo": "Quantitativo de inscritos por sistema de concorrência",
+     "titulo": "Quantitativo de inscritos por sistema de concorrência - Atualizado",
      "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/064ACC9640F6DB159277D5767207509F650991C975630848B37088B9AEEE344F.pdf",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/68523C499911198A1B8EDB5C87F75BC296FF2D6321E0A5A4FB7A99C0DA7D6D2B.pdf",
      "data": "2026-12-08"
     },
     {
@@ -2151,7 +2151,7 @@
    "remuneracao_maxima": 32379.22,
    "cargos": [
     {
-     "nome": "Direito,…",
+     "nome": "CARGO DE DEFENSOR PÚBLICO SUBSTITUTO",
      "remuneracao": 32379.22,
      "areas": [
       "Jurídica"
@@ -2876,6 +2876,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 14 – Resultado final no procedimento de análise documental para a caracterização da deficiência, a convocação para o procedimento de análise telepresencial para a caracterização da deficiência e a convocação para o procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/A6098BD04FD39CACFA29DD4EE1691410C2EFA8549BC6E7B551DFF02B06B92E33.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "Edital nº 13 – Resultado final na prova oral e o resultado provisório no procedimento de análise documental para a caracterização da deficiência",
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/BFC70FA7410BFB8E0F1919D3E334BB078AD67B5084F45107489A789316214E77.pdf",
@@ -2958,16 +2964,10 @@
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/01A62159FF1FB642F142E9AC231E7A797FDBF464362D2B6C6F90A29F3B2C9CDC.pdf",
      "data": "2026-08-10"
-    },
-    {
-     "titulo": "Edital nº 7 – Alterações no Edital nº 1",
-     "tipo": "edital_abertura",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/F57988D6E4FDCEC93F88C213A7FF01DF574B14FC3F30E9E6ABB4565EE2560C31.pdf",
-     "data": "2026-07-14"
     }
    ],
-   "total_documentos": 32,
-   "ultima_publicacao": "2026-11-17T10:15-03:00",
+   "total_documentos": 33,
+   "ultima_publicacao": "2026-12-09T11:10-03:00",
    "primeiro_visto": null
   },
   {
@@ -5238,6 +5238,60 @@
    ],
    "documentos": [
     {
+     "titulo": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVAS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/3E42D77922F49F12F0CE721A72C77813F3582471EB62A4B619E000B55AC4673B.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "PROVA OBJETIVA - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/979233C70AFD698C28545C401258984A95036E2E2484C72D198F22CF40AF4C08.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "PROVA OBJETIVA - CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/A29C6DDE4BA6AB51DE94CC5AFA8E5CA94BF6F3C12821A00840564DC1E0CB5B4F.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "PROVA OBJETIVA - CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/638B3458D2170BC8702B03DC4F34D5DEFBE09955A85A00EE3E6988D1E5F2E78F.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "PROVA OBJETIVA - CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/7BB917A5F05006B3B98EC37BB5AE8FC94B98C86A20A0DE25A19967C7972C50BF.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/B99C33EF89D4529CFDFCAD7699B8A7DBF7FC3245BF86813486EB1AD57BB22B8B.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR - CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/508C239D344240E4BF033E95CC419C870D3F0E5C4BBFA55B58F9919E69573DE4.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR - CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/AFAB474239426DF6126CE22EF1083E5D8D7387A91D0FEB719A68D831E27BBF7F.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR - CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/11314C88D21C0D2262972D5622AD4A46AF566EDBC3FB8E57A89D07F694728FAA.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "PROVA DISCURSIVA",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/67B3C4F09EB2D705ADCB535CAB1FA3EB67D1FC06A2982F8A804C3C75D7289204.pdf",
@@ -5272,46 +5326,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/ED8A9075296F70509AF2701670DBAEB4EEB6A449284CB8D58BCF35DC21EE61AF.pdf",
      "data": "2026-09-23"
-    },
-    {
-     "titulo": "Relação provisória dos candidatos com a inscrição deferida para concorrer às vagas reservadas às pessoas com deficiência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/07BDE3D8D6D08472DECF7D52DD84C55893CFA86BDEEBCBD51414871C70B1C9B9.pdf",
-     "data": "2026-09-04"
-    },
-    {
-     "titulo": "Relação provisória de candidatas que tiveram a solicitação de atendimento especializado para lactantes deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/FBB46E92B67859E9AA8AB8979FC6F719EDB4D8A20A7E6C07EC56B7D3DACC014D.pdf",
-     "data": "2026-09-04"
-    },
-    {
-     "titulo": "Edital nº 3 – Relação final dos candidatos com a solicitação de isenção da taxa de inscrição deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/26E8898EF19DD8AFBAFBE871590ED86FE0E759DAA57B198DCB25CBE208F2AAFC.pdf",
-     "data": "2026-08-19"
-    },
-    {
-     "titulo": "Edital nº 2 – Relação provisória dos candidatos com a solicitação de isenção da taxa de inscrição deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/ED201E19B5763DA8B8422F7F846C27BE6C3F0824583351641A358D89257A1AA6.pdf",
-     "data": "2026-08-04"
-    },
-    {
-     "titulo": "Respostas às impugnações, conforme estabelecido no subitem 1.5 do Edital nº 1",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/5DA04C41528FED73B56919FF796DE29A87FB166616197234DF0A21F7CBE06621.pdf",
-     "data": "2026-07-31"
-    },
-    {
-     "titulo": "Edital nº 1 - Abertura",
-     "tipo": "edital_abertura",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/51EAF11F4EB58DBC644707FBC0A7DD43633179B6D5B5FAC04730521ACBA88B31.pdf",
-     "data": "2026-07-03"
     }
    ],
-   "total_documentos": 12,
-   "ultima_publicacao": "2026-12-01T19:00-03:00",
+   "total_documentos": 21,
+   "ultima_publicacao": "2026-12-09T19:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -8605,6 +8623,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado Preliminar da Perícia Médica",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-pericia-medica_alerj.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "Edital de convocação para Perícia Médica",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-pericia-medica-alerj.pdf",
@@ -8687,16 +8711,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-prorrogacao-prazo-interposicao-de-recurso.pdf",
      "data": "2026-02-12"
-    },
-    {
-     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva",
-     "tipo": "gabarito",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/alerj-2025-gabaritos-para-publicacao-especialista.pdf",
-     "data": "2026-02-10"
     }
    ],
-   "total_documentos": 68,
-   "ultima_publicacao": "2026-11-11T09:00-03:00",
+   "total_documentos": 69,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -13739,6 +13757,12 @@
     {
      "titulo": "COMUNICADO",
      "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu_comunicado_igor-gomes-livera-reyes.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-alessandra-gomes-de-oliveira__0.pdf",
      "data": "2026-11-06"
     },
@@ -13819,16 +13843,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu_comunicado_pedro-lemos-de-albuquerque.pdf",
      "data": "2026-08-25"
-    },
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu_comunicado_thabita-de-maria-sales-albuquerque-pereira_0.pdf",
-     "data": "2026-08-21"
     }
    ],
-   "total_documentos": 219,
-   "ultima_publicacao": "2026-11-06T09:00-03:00",
+   "total_documentos": 220,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -15051,6 +15069,18 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Comunicado - Inclusão Sub judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-09.12-agente-002-002.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-09.12.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "Comunicado - Inclusão sub judice",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-convocacao-04.12-003.pdf",
@@ -15127,22 +15157,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-agente-de-policia-judiciaria-cns201-tipo-3.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 4",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-agente-de-policia-judiciaria-cns201-tipo-4.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 1",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-delegado-de-policia-cns101-tipo-1.pdf",
-     "data": "2026-10-13"
     }
    ],
-   "total_documentos": 42,
-   "ultima_publicacao": "2026-12-04T09:00-03:00",
+   "total_documentos": 44,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -16355,6 +16373,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Portaria nº 765/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-765-26_exoneracao_paulo_natanael.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "Portaria nº 748/2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-748-convocacao-complementar-cfp-qppm.pdf",
@@ -16437,16 +16461,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-sub-judice-resultado-av-psicologica-matheus-ferreira-carvalho_0.pdf",
      "data": "2026-12-01"
-    },
-    {
-     "titulo": "Edital complementar de Resultado Final de concurso público em cumprimento a decisão judicial",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-complementar_assinado.pdf",
-     "data": "2026-11-23"
     }
    ],
-   "total_documentos": 185,
-   "ultima_publicacao": "2026-12-07T09:00-03:00",
+   "total_documentos": 186,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -17319,6 +17337,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Comunicado – Cumprimento de decisões judiciais",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-cumprimento-de-decisao-judicial_priscila-souza-silva-rocha.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "Resultado Definitivo Avaliação de Títulos - Convocação Complementar",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/955-macae-resultado-definitivo-avaliacao-de-titulos-convocacao-complementar-2026-12-02.pdf",
@@ -17401,16 +17425,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-cumprimento-de-decisao-judicial-professor-sub-judice-armando-jefferson-09.06.2025.pdf",
      "data": "2025-06-09"
-    },
-    {
-     "titulo": "COMUNICADO - Cumprimento de Decisão Judicial",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-cumprimento-de-decisao-judicial-professor-sub-judice-06.06.2025.pdf",
-     "data": "2025-06-09"
     }
    ],
-   "total_documentos": 106,
-   "ultima_publicacao": "2026-12-03T09:00-03:00",
+   "total_documentos": 107,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -20453,9 +20471,9 @@
    ],
    "documentos": [
     {
-     "titulo": "Resultado Preliminar da Prova Objetiva",
+     "titulo": "Resultado Preliminar da Prova Objetiva (atualizado em 09/12/2026)",
      "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/ses-to-resultado-preliminar-da-prova-objetiva.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/ses-to-resultado-preliminar-da-prova-objetiva_por-lotacao.pdf",
      "data": "2026-12-08"
     },
     {
@@ -22826,9 +22844,9 @@
      "data": "2026-07-30"
     },
     {
-     "titulo": "Resultado Final de Aprovados (Após Recursos) (retificado 30/10/2026)",
+     "titulo": "Resultado Final de Aprovados (Após Recursos) (retificado 09/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/123tjes_final-aprovados-2026-10-30.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/123tjes_final-aprovados-2026-12-02_retificado.pdf",
      "data": "2026-07-30"
     },
     {
@@ -23057,6 +23075,12 @@
    ],
    "documentos": [
     {
+     "titulo": "COMUNICADO - Inclusão Sub Judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-comunicado_cumprimento-de-decisao-judicial_poliana-ferreira-de-brito.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "COMUNICADO",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms_comunicado_ppp-fabiane-feltrin-dos-anjos-1-1.pdf",
@@ -23139,16 +23163,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms_comunicado_adrielly-acsa-de-araujo-pires.pdf",
      "data": "2026-06-26"
-    },
-    {
-     "titulo": "COMUNICADO - Inclusão Sub Judice",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms_comunicado_ppp-bruna-e-karina.pdf",
-     "data": "2026-06-26"
     }
    ],
-   "total_documentos": 69,
-   "ultima_publicacao": "2026-11-26T09:00-03:00",
+   "total_documentos": 70,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -24926,6 +24944,24 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Resultado Final de Aprovados após recursos - Pessoas com Deficiência",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/357_tjrn_resultado-final-aprovados-pcd-apos-recurso.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "Resultado Final de Aprovados após recursos - Candidatos Negros",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/357_tjrn_resultado-final-aprovados-negros-apos-recurso.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "Resultado Final de Aprovados após recurso",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/357_tjrn_resultado-final-aprovados-apos-recurso.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "Resultado Final de Aprovados - Pessoas com Deficiência",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/357_tjrn_resultado-final-aprovados-pcd-2026-11-17.pdf",
@@ -24996,28 +25032,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_resultados_germanna_e_pamella.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "Resultado Preliminar Avaliação de Títulos",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/357_tjrn-resultado-preliminar-avaliacao-de-titulos-2026-10-05.pdf",
-     "data": "2026-10-07"
-    },
-    {
-     "titulo": "Resultado Definitivo da Heteroidentificação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrn-resultado-definitivo-da-hetero.pdf",
-     "data": "2026-10-07"
-    },
-    {
-     "titulo": "Resultado Definitivo da Perícia Médica",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrn-resultado-definitivo-da-pericia-medica.pdf",
-     "data": "2026-10-07"
     }
    ],
-   "total_documentos": 70,
-   "ultima_publicacao": "2026-11-19T09:00-03:00",
+   "total_documentos": 73,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25235,6 +25253,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Edital Nº 0067/2026-DMAG - Cumprimento de Decisão Judicial",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_10415211_edital.pdf",
+     "data": "2026-12-09"
+    },
+    {
      "titulo": "Edital nº 0066/2026- DMAG - Edital de retificação das datas prováveis das Provas Discursivas",
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_10391844_edital.pdf",
@@ -25317,16 +25341,10 @@
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_10127032_edital-1.pdf",
      "data": "2026-10-08"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/98233-1.pdf",
-     "data": "2026-09-29"
     }
    ],
-   "total_documentos": 18,
-   "ultima_publicacao": "2026-12-07T09:00-03:00",
+   "total_documentos": 19,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25344,6 +25362,18 @@
    "remuneracao_maxima": null,
    "cargos": [],
    "documentos": [
+    {
+     "titulo": "Atividade Notarial e de Registro - Remoção",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-notario-2026-remocao-tipo-1.pdf",
+     "data": "2026-12-09"
+    },
+    {
+     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva Seletiva - Remoção",
+     "tipo": "gabarito",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-notario-2026-remocao-gabaritos-para-publicacao.pdf",
+     "data": "2026-12-09"
+    },
     {
      "titulo": "9ª Retificação",
      "tipo": "retificacao",
@@ -25421,22 +25451,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-notarial-resultado-preliminar-de-negros.pdf",
      "data": "2026-10-19"
-    },
-    {
-     "titulo": "Resultado preliminar de homologação de inscrições nas vagas destinadas aos indígenas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-notarial-resultado-preliminar-de-indigenas-1.pdf",
-     "data": "2026-10-19"
-    },
-    {
-     "titulo": "Resultado preliminar de indeferimento de inscrição na condição de pessoa com deficiência",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-notarial-resultado-preliminar-de-pcd-indeferidos.pdf",
-     "data": "2026-10-19"
     }
    ],
-   "total_documentos": 40,
-   "ultima_publicacao": "2026-12-03T09:00-03:00",
+   "total_documentos": 42,
+   "ultima_publicacao": "2026-12-09T09:00-03:00",
    "primeiro_visto": null
   },
   {
