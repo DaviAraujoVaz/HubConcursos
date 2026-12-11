@@ -2996,6 +2996,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 46 - Resultado final no curso de formação profissional e o resultado final no concurso público",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_ES_22_DELEGADO/arquivos/9204B6BFB1201EE8418EFBB6AF385E4BD579DF04A5DD8A4130AF387F7E5F0C4C.pdf",
+     "data": "2026-12-11"
+    },
+    {
      "titulo": "Edital nº 45 - Relação dos candidatos com a matrícula homologada no curso de formação profissional (Terceira Turma), referente à 5ª, 6ª, 7ª e 8ª chamadas",
      "tipo": "homologacao",
      "url": "https://cdn.cebraspe.org.br/concursos/PC_ES_22_DELEGADO/arquivos/65F81DC51E777F33DEEA29106ABC30803B1B181BDB498DB8671861776F33383A.pdf",
@@ -3078,16 +3084,10 @@
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/PC_ES_22_DELEGADO/arquivos/EA51E8A5DE64824864474623D8C2943A984F3268EBA020A6B1B41644F04DE61C.pdf",
      "data": "2026-07-02"
-    },
-    {
-     "titulo": "PROVA ORAL (APLICADO EM 23/11/2025) SUB JUDICE",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_ES_22_DELEGADO/arquivos/4660FD7673B54DB11804BDC41486FFA7C5B6C56A7783DC93BD3FF6FC95A7AB15.pdf",
-     "data": "2025-11-27"
     }
    ],
-   "total_documentos": 68,
-   "ultima_publicacao": "2026-09-15T10:00-03:00",
+   "total_documentos": 69,
+   "ultima_publicacao": "2026-12-11T09:30-03:00",
    "primeiro_visto": null
   },
   {
@@ -4019,6 +4019,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 15 – Resultado provisório na prova oral",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/76866E684DA547CA70D0D030CD58268D237062BDBA8CEF241CBC465F077DD4BA.pdf",
+     "data": "2026-12-11"
+    },
+    {
      "titulo": "PROVA ORAL - MALOTE 1 - PONTO 1",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/BA6CC648CF8A948D640B9FD2FD038A8FB149F1217E4D7D22A4701C6CD6622C0C.pdf",
@@ -4101,16 +4107,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
      "data": "2026-09-25"
-    },
-    {
-     "titulo": "Edital nº 11 – Retificação do Anexo I do Edital nº 1 – PGE/AL",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/A8CDFFD86E9214BF6198AB3E36D2A4D3E27190C89C33FF3B68A5AA58FD4471A5.pdf",
-     "data": "2026-09-25"
     }
    ],
-   "total_documentos": 35,
-   "ultima_publicacao": "2026-12-03T13:45-03:00",
+   "total_documentos": 36,
+   "ultima_publicacao": "2026-12-11T10:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -4264,6 +4264,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 136/2026 – Resultado final nos exames médicos e a convocação para a avaliação psicológica",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/PM_DF_25_CFO/arquivos/0DA09B80E418376FC39EC6CEA181880C14A8F2D699591FDCFB0591CA45BBFCCC.pdf",
+     "data": "2026-12-11"
+    },
+    {
      "titulo": "Edital nº 123/2026 – Inclusão de candidatos sub judice no resultado final no teste de aptidão física e de convocação para os exames médicos, divulgado por meio do item 1 do Edital nº 115/2026; bem como o resultado provisório nos exames médicos",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/PM_DF_25_CFO/arquivos/B8230F338B886367CA4112F0FBECEEDE8548A26EABD581E080EDC53F6BBDF145.pdf",
@@ -4346,16 +4352,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/PM_DF_25_CFO/arquivos/685494F9EF71F1305C3826D04333FEB1FA7676647783FD56F4522FD13CDBD5FD.pdf",
      "data": "2026-07-15"
-    },
-    {
-     "titulo": "Edital nº 101/2026 – Resultado provisório nas provas objetivas - conforme Diário Oficial do Distrito Federal",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/PM_DF_25_CFO/arquivos/442EB8B45A9D5FF032D4CFD3DF83831DFFF68E9BCB027479A180B472E666C5AB.pdf",
-     "data": "2026-07-15"
     }
    ],
-   "total_documentos": 51,
-   "ultima_publicacao": "2026-11-18T10:00-03:00",
+   "total_documentos": 52,
+   "ultima_publicacao": "2026-12-11T10:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -11246,6 +11246,12 @@
     {
      "titulo": "Resultado Final de Aprovados Retificado - Candidatos Sub Judice",
      "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserh-administrativa-sub-judice.pdf",
+     "data": "2026-12-11"
+    },
+    {
+     "titulo": "Resultado Final de Aprovados Retificado - Candidatos Sub Judice",
+     "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/area-administrativa-ebserh-20-10-2026.pdf",
      "data": "2026-10-20"
     },
@@ -11326,16 +11332,10 @@
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/area-administrativa-ebserh-10-11-2025.pdf",
      "data": "2025-11-10"
-    },
-    {
-     "titulo": "Resultado Definitivo de Títulos e Resultado Final de Aprovados - Retificado",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/area-administrativa-ebserh_retificacao-erika-laise.pdf",
-     "data": "2025-11-04"
     }
    ],
-   "total_documentos": 142,
-   "ultima_publicacao": "2026-10-20T09:00-03:00",
+   "total_documentos": 143,
+   "ultima_publicacao": "2026-12-11T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -12077,87 +12077,87 @@
      "data": "2026-08-13"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Macrorregião (Candidatos Quilombolas) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Macrorregião (Candidatos Quilombolas) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-geral-do-cargo-quilombolas-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-macrorregiao-quilombolas-2026-12-10-1.pdf",
      "data": "2026-07-01"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Macrorregião (Candidatos Indígenas) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Macrorregião (Candidatos Indígenas) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-macrorregiao-indigenas-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-macrorregiao-indigenas-2026-12-10-1.pdf",
      "data": "2026-07-01"
     },
     {
-     "titulo": "Resultado Final de Aprovados Macrorregião (Candidatos Negros) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados Macrorregião (Candidatos Negros) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-macrorregiao-negros-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-macrorregiao-negros-2026-12-10-1.pdf",
      "data": "2026-07-01"
     },
     {
-     "titulo": "Resultado Final de Aprovados Macrorregião - (Pessoas com Deficiência) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados Macrorregião - (Pessoas com Deficiência) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-macrorregiao-pcd-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-macrorregiao-pcd-2026-12-10-1.pdf",
      "data": "2026-07-01"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Macrorregião (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Macrorregião (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-macrorregiao-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-macrorregiao-2026-12-10-1.pdf",
      "data": "2026-07-01"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Candidatos Quilombolas) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Candidatos Quilombolas) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-geral-do-cargo-quilombolas-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-geral-do-cargo-quilombolas-2026-12-10-1.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Candidatos Indígenas) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Candidatos Indígenas) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-geral-do-cargo-indigenas-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-geral-do-cargo-indigenas-2026-12-10-1.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Candidatos Negros) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Candidatos Negros) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-geral-do-cargo-negros-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-geral-do-cargo-negros-2026-12-10-1.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Pessoas com Deficiência) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Geral do Cargo (Pessoas com Deficiência) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-geral-do-cargo-pcd-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-geral-do-cargo-pcd-2026-12-10-1.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Geral do Cargo (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados - Geral do Cargo (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-geral-do-cargo-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-geral-do-cargo-2026-12-10-1.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados (Candidatos Quilombolas) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados (Candidatos Quilombolas) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-quilombolas-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-quilombolas-2026-12-10-2.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados (Candidatos Indígenas) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados (Candidatos Indígenas) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-indigenas-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-indigenas-2026-12-10-1.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados (Candidatos Negros) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados (Candidatos Negros) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-negros-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-negros-2026-12-10-1.pdf",
      "data": "2026-06-22"
     },
     {
-     "titulo": "Resultado Final de Aprovados (Pessoas com Deficiência) (retificado em 02/09/2026)",
+     "titulo": "Resultado Final de Aprovados (Pessoas com Deficiência) (retificado em 11/12/2026)",
      "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481-ebserh-resultado-final-de-aprovados-pcd-2026-08-31.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/481_ebserh-resultado-final-de-aprovados-pcd-2026-12-10-1.pdf",
      "data": "2026-06-22"
     }
    ],
@@ -25715,6 +25715,42 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado preliminar dos pedidos de atendimento especial",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjsc26-juiz-resultado-preliminar-atendimento-especial.pdf",
+     "data": "2026-12-10"
+    },
+    {
+     "titulo": "Resultado preliminar de deferimento de inscrição na condição de pessoa com deficiência",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjsc26-juiz-resultado-preliminar-pcd-deferidos.pdf",
+     "data": "2026-12-10"
+    },
+    {
+     "titulo": "Resultado preliminar de homologação de inscrição na condição de candidatos quilombolas",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjsc26-juiz-resultado-preliminar-quilombolas.pdf",
+     "data": "2026-12-10"
+    },
+    {
+     "titulo": "Resultado preliminar de homologação de inscrição na condição de candidatos indígenas",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjsc26-juiz-resultado-preliminar-indigenas.pdf",
+     "data": "2026-12-10"
+    },
+    {
+     "titulo": "Resultado preliminar de homologação de inscrição na condição de candidatos negros (pretos e pardos)",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjsc26-juiz-resultado-preliminar-negros.pdf",
+     "data": "2026-12-10"
+    },
+    {
+     "titulo": "Resultado preliminar de homologação de inscrição",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjsc26-juiz-resultado-preliminar-de-inscricao.pdf",
+     "data": "2026-12-10"
+    },
+    {
      "titulo": "Resultado definitivo da análise dos pedidos de isenção – indeferido",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjsc_resultado-definitivo-de-isencao-indeferidos.pdf",
@@ -25751,8 +25787,8 @@
      "data": "2026-10-13"
     }
    ],
-   "total_documentos": 6,
-   "ultima_publicacao": "2026-11-23T09:00-03:00",
+   "total_documentos": 12,
+   "ultima_publicacao": "2026-12-10T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -27111,25 +27147,25 @@
     {
      "titulo": "Edital Enap nº 341, de 03 de dezembro de 2026: atualização da divulgação sub judice",
      "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_1053907_edital_341.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-341-de-03-de-dezembro-de-2026-atualizacao-da-divulgacao-sub-judice-1.pdf",
      "data": "2026-12-04"
     },
     {
      "titulo": "Edital Enap nº 340, de 03 de dezembro de 2026: recomposição de vagas remanescentes",
      "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_1053898_edital_340.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-340-de-03-de-dezembro-de-2026-recomposicao-de-vagas-remanescentes-1.pdf",
      "data": "2026-12-04"
     },
     {
      "titulo": "Edital Enap nº 301, de 06 de novembro de 2026: atualização da divulgação sub judice",
      "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-301-de-6-de-novembro-de-2026-edital-enap-no-301-de-6-de-novembro-de-2026-dou-imprensa-nacional.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-301-de-06-de-novembro-de-2026-atualizacao-da-divulgacao-sub-judice-1.pdf",
      "data": "2026-11-09"
     },
     {
      "titulo": "Edital Enap nº 300, de 06 de novembro de 2026: recomposição de vagas remanescentes",
      "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-300-de-6-de-novembro-de-2026-edital-enap-no-300-de-6-de-novembro-de-2026-dou-imprensa-nacional.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-300-de-06-de-novembro-de-2026-recomposicao-de-vagas-remanescentes-1.pdf",
      "data": "2026-11-09"
     },
     {
@@ -30127,6 +30163,12 @@
    ],
    "documentos": [
     {
+     "titulo": "DJE 11.12.2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-11.12.2026.pdf",
+     "data": "2026-12-11"
+    },
+    {
      "titulo": "DJE 09.12.2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-09.12.2026.pdf",
@@ -30209,16 +30251,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-09.11.2026.pdf",
      "data": "2026-11-10"
-    },
-    {
-     "titulo": "PORTARIA Nº 1655/2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-1655-2026-atualizacao-documentos-para-contratacao-dje-adm-4152.pdf",
-     "data": "2026-11-06"
     }
    ],
-   "total_documentos": 81,
-   "ultima_publicacao": "2026-12-10T09:00-03:00",
+   "total_documentos": 82,
+   "ultima_publicacao": "2026-12-11T09:00-03:00",
    "primeiro_visto": null
   },
   {
