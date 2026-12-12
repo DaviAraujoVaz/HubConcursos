@@ -506,6 +506,144 @@
   "remuneracao_unica": "8501.49",
   "erro": ""
  },
+ "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Ed_1_ANM_24_Concurso_Abertura_Atualizado_Ret_16.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-12T06:37-03:00",
+  "cargos": [
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: ADMINISTRAÇÃO",
+    "remuneracao": "10527.94",
+    "numero": 1
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: ADMINISTRAÇÃO, ECONOMIA, CONTABILIDADE E DIREITO",
+    "remuneracao": "10527.94",
+    "numero": 2
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: ARQUIVOLOGIA",
+    "remuneracao": "10527.94",
+    "numero": 3
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: CONTABILIDADE",
+    "remuneracao": "10527.94",
+    "numero": 4
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: DIREITO",
+    "remuneracao": "10527.94",
+    "numero": 5
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: ENGENHARIA CIVIL (COM ESPECIALIZAÇÃO EM SEGURANÇA DO TRABALHO)",
+    "remuneracao": "10527.94",
+    "numero": 6
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: ENGENHARIA ELÉTRICA (COM ESPECIALIZAÇÃO EM SEGURANÇA DO TRABALHO)",
+    "remuneracao": "10527.94",
+    "numero": 7
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: JORNALISMO, RELAÇÕES PÚBLICAS OU COMUNICAÇÃO ORGANIZACIONAL",
+    "remuneracao": "10527.94",
+    "numero": 8
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: PEDAGOGIA",
+    "remuneracao": "10527.94",
+    "numero": 9
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE PUBLICIDADE E PROPAGANDA, DESIGN GRÁFICO OU DESENHO INDUSTRIAL",
+    "remuneracao": "10527.94",
+    "numero": 10
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: QUALQUER ÁREA DE FORMAÇÃO",
+    "remuneracao": "10527.94",
+    "numero": 11
+   },
+   {
+    "nome": "ANALISTA ADMINISTRATIVO – ESPECIALIDADE: RELAÇÕES PÚBLICAS OU COMUNICAÇÃO ORGANIZACIONAL",
+    "remuneracao": "10527.94",
+    "numero": 12
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: COMUNICAÇÃO",
+    "remuneracao": "12828.38",
+    "numero": 13
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: DIREITO",
+    "remuneracao": "12828.38",
+    "numero": 14
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: DIREITO (FOCO DE ATUAÇÃO OUTORGA)",
+    "remuneracao": "12828.38",
+    "numero": 15
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: ECONOMIA OU CONTABILIDADE",
+    "remuneracao": "12828.38",
+    "numero": 16
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: ENGENHARIA AMBIENTAL, ENGENHARIA FLORESTAL OU BIOLOGIA",
+    "remuneracao": "12828.38",
+    "numero": 17
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: ENGENHARIA DE MINAS",
+    "remuneracao": "12828.38",
+    "numero": 18
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: ENGENHARIA DE MINAS (CORRECIONAL)",
+    "remuneracao": "12828.38",
+    "numero": 19
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: GEOLOGIA",
+    "remuneracao": "12828.38",
+    "numero": 20
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: GEOLOGIA, GEOGRAFIA, GEOFÍSICA, ENGENHARIA DE MINAS, AGRONÔMICA, FLORESTAL, CIVIL, AMBIENTAL, ARQUITETURA OU TECNOLOGIA DA INFORMAÇÃO",
+    "remuneracao": "12828.38",
+    "numero": 21
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: QUALQUER ÁREA DE FORMAÇÃO (FISCALIZAÇÃO E DISTRIBUIÇÃO DE RECEITAS)",
+    "remuneracao": "12828.38",
+    "numero": 22
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: QUALQUER ÁREA DE FORMAÇÃO (SUPORTE À GESTÃO, ESTRATÉGIA E GOVERNANÇA)",
+    "remuneracao": "12828.38",
+    "numero": 23
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: TECNOLOGIA DA INFORMAÇÃO – CIÊNCIA DE DADOS",
+    "remuneracao": "12828.38",
+    "numero": 24
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: TECNOLOGIA DA INFORMAÇÃO – GOVERNANÇA E INOVAÇÃO",
+    "remuneracao": "12828.38",
+    "numero": 25
+   },
+   {
+    "nome": "ESPECIALISTA EM RECURSOS MINERAIS – ESPECIALIDADE: TECNOLOGIA DA INFORMAÇÃO – OPERAÇÕES",
+    "remuneracao": "12828.38",
+    "numero": 26
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
  "https://cdn.cebraspe.org.br/concursos/ANSA_26/arquivos/3397F1DCADDD2BA46D4E3964782E9C6A14823842D931D58D0CD74549B2D689A9.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
