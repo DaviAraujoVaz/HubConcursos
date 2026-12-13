@@ -8281,7 +8281,7 @@
     {
      "titulo": "Resultado definitivo de homologação de inscrição nas vagas destinadas às pessoas quilombolas",
      "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-quilombolas_0.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-quilombolas_1.pdf",
      "data": "2026-12-11"
     },
     {
@@ -8299,7 +8299,7 @@
     {
      "titulo": "Resultado definitivo de homologação de inscrição",
      "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/inb_inscricoes-definitivas.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-de-homologacao-de-inscricoes_2.pdf",
      "data": "2026-12-11"
     },
     {
@@ -8341,7 +8341,7 @@
     {
      "titulo": "Resultado preliminar de homologação de inscrição",
      "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-homologacao-de-inscricoes_3.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-homologacao-de-inscricoes_5.pdf",
      "data": "2026-11-27"
     }
    ],
@@ -25702,6 +25702,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-cumprimento-de-liminar-lourenco-ferreira.pdf",
+     "data": "2026-12-12"
+    },
+    {
      "titulo": "Retificação dos Resultados Definitivos – Inclusão – Candidata Sub Judice",
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-resultados-definitivos-inclusao-daphine-guimaraes-1.pdf",
@@ -25784,16 +25790,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cronograma_30_11.pdf",
      "data": "2026-10-19"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de atendimentos especiais",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-notarial-resultado-preliminar-de-ae.pdf",
-     "data": "2026-10-19"
     }
    ],
-   "total_documentos": 44,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 45,
+   "ultima_publicacao": "2026-12-12T09:00-03:00",
    "primeiro_visto": null
   },
   {
