@@ -468,6 +468,69 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-14T11:10-03:00",
+  "cargos": [
+   {
+    "nome": "ASSISTENTE DE GESTÃO",
+    "remuneracao": "5000.00",
+    "numero": 1
+   },
+   {
+    "nome": "ASSISTENTE SOCIAL",
+    "remuneracao": "3750.00",
+    "numero": 2
+   },
+   {
+    "nome": "ENFERMEIRO",
+    "remuneracao": "7500.00",
+    "numero": 3
+   },
+   {
+    "nome": "MEDIADOR INTERCULTURAL",
+    "remuneracao": "4500.00",
+    "numero": 4
+   },
+   {
+    "nome": "MÉDICO",
+    "remuneracao": "17348.37",
+    "numero": 5
+   },
+   {
+    "nome": "NUTRICIONISTA",
+    "remuneracao": "6500.00",
+    "numero": 6
+   },
+   {
+    "nome": "PSICÓLOGO",
+    "remuneracao": "7500.00",
+    "numero": 7
+   },
+   {
+    "nome": "TÉCNICO DE ENFERMAGEM",
+    "remuneracao": "3300.00",
+    "numero": 8
+   },
+   {
+    "nome": "TÉCNICO DE ENFERMAGEM – VACINAÇÃO",
+    "remuneracao": "3300.00",
+    "numero": 9
+   },
+   {
+    "nome": "AUXILIAR ADMINISTRATIVO",
+    "remuneracao": "3000.00",
+    "numero": 10
+   },
+   {
+    "nome": "MOTORISTA",
+    "remuneracao": "2000.00",
+    "numero": 11
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
  "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/CBC0FE3C3F4F6C734CB23EB931B3F70A960B9D4C74BD29BEA4527F58297049EF.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
@@ -504,6 +567,13 @@
    }
   ],
   "remuneracao_unica": "8501.49",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/ED_1_2024_ANEEL_INFO_GERAIS_CF.PDF": {
+  "versao": 7,
+  "lido_em": "2026-12-14T11:10-03:00",
+  "cargos": [],
+  "remuneracao_unica": null,
   "erro": ""
  },
  "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Ed_1_ANM_24_Concurso_Abertura_Atualizado_Ret_16.pdf": {
@@ -647,6 +717,13 @@
  "https://cdn.cebraspe.org.br/concursos/ANSA_26/arquivos/3397F1DCADDD2BA46D4E3964782E9C6A14823842D931D58D0CD74549B2D689A9.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
+  "cargos": [],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/ED_1_2024_ANS_INFO_GERAIS_CF.PDF": {
+  "versao": 7,
+  "lido_em": "2026-12-14T11:10-03:00",
   "cargos": [],
   "remuneracao_unica": null,
   "erro": ""

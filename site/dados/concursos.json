@@ -428,6 +428,107 @@
    "primeiro_visto": null
   },
   {
+   "id": "cebraspe:AGSUS_26_SNF",
+   "titulo": "AGSUS 26 SNF",
+   "banca": "cebraspe",
+   "situacao": "previsto",
+   "esfera": "federal",
+   "areas": [
+    "Administrativa",
+    "Saúde"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/AGSUS_26_SNF",
+   "ano": 2026,
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "vagas": null,
+   "remuneracao_maxima": 17348.37,
+   "cargos": [
+    {
+     "nome": "ASSISTENTE DE GESTÃO",
+     "remuneracao": 5000.0,
+     "areas": []
+    },
+    {
+     "nome": "ASSISTENTE SOCIAL",
+     "remuneracao": 3750.0,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ENFERMEIRO",
+     "remuneracao": 7500.0,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "MEDIADOR INTERCULTURAL",
+     "remuneracao": 4500.0,
+     "areas": []
+    },
+    {
+     "nome": "MÉDICO",
+     "remuneracao": 17348.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "NUTRICIONISTA",
+     "remuneracao": 6500.0,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "PSICÓLOGO",
+     "remuneracao": 7500.0,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "TÉCNICO DE ENFERMAGEM",
+     "remuneracao": 3300.0,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "TÉCNICO DE ENFERMAGEM – VACINAÇÃO",
+     "remuneracao": 3300.0,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "AUXILIAR ADMINISTRATIVO",
+     "remuneracao": 3000.0,
+     "areas": [
+      "Administrativa"
+     ]
+    },
+    {
+     "nome": "MOTORISTA",
+     "remuneracao": 2000.0,
+     "areas": []
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital nº 1 – Abertura",
+     "tipo": "edital_abertura",
+     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf",
+     "data": "2026-12-14"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-14T10:24-03:00",
+   "primeiro_visto": "2026-12-14"
+  },
+  {
    "id": "cebraspe:ALPREV_26",
    "titulo": "ALAGOAS PREVIDÊNCIA",
    "banca": "cebraspe",
@@ -577,6 +678,126 @@
    "total_documentos": 46,
    "ultima_publicacao": "2026-12-10T16:05-03:00",
    "primeiro_visto": null
+  },
+  {
+   "id": "cebraspe:ANEEL_25_CF",
+   "titulo": "ANEEL 25 CF",
+   "banca": "cebraspe",
+   "situacao": "andamento",
+   "esfera": "federal",
+   "areas": [
+    "Regulação"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/ANEEL_25_CF",
+   "ano": 2025,
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "vagas": null,
+   "remuneracao_maxima": null,
+   "cargos": [
+    {
+     "nome": "Especialista em Regulação de Serviços Públicos de Energia / Qualquer área de conhecimento / ANEEL",
+     "remuneracao": null,
+     "areas": [
+      "Regulação"
+     ]
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital nº 14 - Informações sobre o link para matrícula no Curso de Formação – terceira turma, bem como os procedimentos e prazos para envio (via upload) da documentação",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/0FAF37088959A814EC9697A78610CB82ED6DF85C60F8B802C37E30D3632DE73C.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Edital nº 13 – Informações gerais sobre o Curso de Formação – terceira turma",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/FF3E05CA752831E319F802E8B7CE7F07C58730D05030947545BB5EDB3420F3E7.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "GABARITO DEFINITIVO – CURSO DE FORMAÇÃO – 2ª TURMA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/BEC8A35DC5987B9B5F7868B2545BB348E48AA149448DED08FD93712422F4CA5B.pdf",
+     "data": "2026-04-10"
+    },
+    {
+     "titulo": "Edital nº 12 – Resultado final do Curso de Formação – segunda turma",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/F38D657CAA1B5A470CA055D946ABFD6BE3D6BC8E24EDB1995F7BB4CED858B3BD.pdf",
+     "data": "2026-04-10"
+    },
+    {
+     "titulo": "Comunicado – Consulta aos gabaritos oficiais preliminares da prova objetiva e o caderno de prova, referentes ao curso de formação – segunda turma",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/0800B5D825F6E3E96B1F29F4B9518B996024284343D389DD1E97BA9B97B45EB5.pdf",
+     "data": "2026-03-23"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CURSO DE FORMAÇÃO – 2ª TURMA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/DD55431C96F97B092C2CB48C9CCE81FFED894130C0886BFA7F2C1BDA2F068C49.pdf",
+     "data": "2026-03-23"
+    },
+    {
+     "titulo": "Comunicado – Consulta individual ao local de realização da prova objetiva do Curso de Formação – segunda turma",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/65E6244D9250F82FDA5B6A7B5DFC94EB73A48BD209C7A3629AA123B247572291.pdf",
+     "data": "2026-03-12"
+    },
+    {
+     "titulo": "Comunicado – Informações sobre local e horário do curso de formação – segunda turma",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/1D34F08A2C3917E65030F65707888BEC7FF5993F50E97368B8D11DE6831F4D0C.pdf",
+     "data": "2026-02-19"
+    },
+    {
+     "titulo": "Relação dos candidatos matriculados no Curso de Formação – segunda turma",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/D551532860C8FB61D1555A6D1F1CC43BDD6936D8FE810999EB24A17415D22B3A.pdf",
+     "data": "2026-02-13"
+    },
+    {
+     "titulo": "Edital nº 11 – Informações sobre o link para matrícula, em segunda chamada, no Curso de Formação – segunda turma, bem como os procedimentos e prazos para envio (via upload) da documentação",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/A23BE367C8610FB6A12C88B899EC62E674153B251341EB6F96588F140971A2AA.pdf",
+     "data": "2026-02-03"
+    },
+    {
+     "titulo": "Edital nº 10 - Retificação das datas constantes dos subitens 1.1 e 2.1.4 do Edital nº 9",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/11DEF016EFF1C810E7B3CD4D5B788AABD621D617A1F2D524E9E4203143F948AA.pdf",
+     "data": "2026-01-23"
+    },
+    {
+     "titulo": "Edital nº 9 - Informações sobre o link para matrícula no Curso de Formação – segunda turma, bem como os procedimentos e prazos para envio (via upload) da documentação",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/85F9DF79A71963F05F50C39DE0CA934613A547D567C9C24947A6E3C4BFBCAE23.pdf",
+     "data": "2026-01-21"
+    },
+    {
+     "titulo": "Edital nº 8 – Informações gerais sobre o Curso de Formação – segunda turma",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/D96BABBA3620DE6141BF2F20ADC63A8EC71F4266FCF8439EF35D3F9AA429F00B.pdf",
+     "data": "2026-01-21"
+    },
+    {
+     "titulo": "GABARITO DEFINITIVO – CURSO DE FORMAÇÃO",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/Gab_Definitivo_063_ANEEL_CF_001_01.pdf",
+     "data": "2025-05-12"
+    },
+    {
+     "titulo": "Edital nº 7 – Resultado final do Curso de Formação",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/Ed_7_2025_ANEEL_Res_final_CFP.pdf",
+     "data": "2025-05-12"
+    }
+   ],
+   "total_documentos": 24,
+   "ultima_publicacao": "2026-12-14T10:15-03:00",
+   "primeiro_visto": "2026-12-14"
   },
   {
    "id": "cebraspe:ANM_24",
@@ -1163,6 +1384,126 @@
    "primeiro_visto": null
   },
   {
+   "id": "cebraspe:ANS_25_CF",
+   "titulo": "ANS 25 CF",
+   "banca": "cebraspe",
+   "situacao": "andamento",
+   "esfera": "federal",
+   "areas": [
+    "Regulação"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/ANS_25_CF",
+   "ano": 2025,
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "vagas": null,
+   "remuneracao_maxima": null,
+   "cargos": [
+    {
+     "nome": "Especialista em Regulação de Saúde Suplementar / Qualquer área de conhecimento",
+     "remuneracao": null,
+     "areas": [
+      "Regulação"
+     ]
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital nº 12 – informações sobre o link para matrícula no curso de formação – 3ª turma, bem como os procedimentos e os prazos para envio (via upload) da documentação",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/EB505D78419B0FE9E740E1857306E69696D45CF18B5F2C385932A8855EA726C5.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Edital nº 11 – Informações gerais sobre o Curso de Formação – 3ª turma",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/628D2CCAFD83923EC6C6940E27FC6160AC070B5F63C12A3EB603C139AA851387.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Justificativas de alterações de gabarito – Curso de formação - 2ª Turma (Gestante)",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/7CE38D1DDEA5601CBDBF2AECCE46BE6D3905F31A277276D482E243AEC8246FC5.pdf",
+     "data": "2026-04-23"
+    },
+    {
+     "titulo": "GABARITO DEFINITIVO – CURSO DE FORMAÇÃO – 2ª TURMA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/01BA0FB1A6B7FD987C715C23F8F8BDDE7E6ACC8940C1AD6A405D5EBE56008D78.pdf",
+     "data": "2026-04-23"
+    },
+    {
+     "titulo": "GABARITO DEFINITIVO – CURSO DE FORMAÇÃO – 2ª TURMA (GESTANTE)",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/7E40AA99506BB37664A85F369556933CFED536B44C01EC25FE352C6F1B3AA24A.pdf",
+     "data": "2026-04-23"
+    },
+    {
+     "titulo": "Edital nº 10 – Resultado final do Curso de Formação – 2ª turma",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/9970895CA8F192B6A20E8E43C7A4D4CCB393BD276C3C9936B8FF3DB59896ABA9.pdf",
+     "data": "2026-04-23"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CURSO DE FORMAÇÃO – 2ª TURMA (GESTANTE)",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/36388AA5D656DCE4B3AE0CCB961FA43756DDCBB404A530BA729FA9CFC699B879.pdf",
+     "data": "2026-04-15"
+    },
+    {
+     "titulo": "Comunicado – Consulta aos gabaritos oficiais preliminares da prova objetiva e o caderno de prova, referentes ao curso de formação – 2ª turma",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/C25C98DAE6CDCBD9458A0310B499B0E8608A48A976A4EEF2D732D9A69EDC6F15.pdf",
+     "data": "2026-03-23"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CURSO DE FORMAÇÃO – 2ª TURMA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/E3B2158BA77D0ACC74410A89756CE139E9867C491D19F0F3C511486032A96242.pdf",
+     "data": "2026-03-23"
+    },
+    {
+     "titulo": "Edital nº 9 – Retificação da data constante do subitem 1.5 do Edital nº 4",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/4333CB22CCD880F8EE7B18A0C330BA1F7C09EDC9BE35D185C3E218BCA4CFFDB1.pdf",
+     "data": "2026-03-12"
+    },
+    {
+     "titulo": "Edital nº 8 – Retificação da data constante do subitem 7.3 do Edital nº 4",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/D6CE179C782F0067FC66901B875E18EBDEF55E3AEC8387F977273B79391A6962.pdf",
+     "data": "2026-03-11"
+    },
+    {
+     "titulo": "Comunicado – Informações sobre local e horário do curso de formação – 2ª turma",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/0D21A613271E52B8009B9D469F1A1E64F952A7ED115FE9D2F59B0C2F42EC0289.pdf",
+     "data": "2026-02-19"
+    },
+    {
+     "titulo": "Relação dos candidatos matriculados no Curso de Formação – 2ª turma",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/0180520A586615A990B3BD6BFDF7483C11C01C7E18A745A6DE86061F21B10704.pdf",
+     "data": "2026-02-13"
+    },
+    {
+     "titulo": "Edital nº 7 – Informações sobre o link para matrícula, em segunda chamada, no Curso de Formação – 2ª turma, bem como os procedimentos e prazos para envio (via upload) da documentação",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/6DBFAD5CAA49E7C01E767311FB66AFF0ED172F06FBDCB92E168A02CF164716A4.pdf",
+     "data": "2026-02-03"
+    },
+    {
+     "titulo": "Edital nº 6 – Retificação das datas constantes dos subitens 1.1 e 2.1.4 do Edital nº 5",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/16247CC9D3F4E4D1DF8A3253A1D76ACFB77C3BE43297D57C0B138667CB4CE9F0.pdf",
+     "data": "2026-01-23"
+    }
+   ],
+   "total_documentos": 23,
+   "ultima_publicacao": "2026-12-14T10:00-03:00",
+   "primeiro_visto": "2026-12-14"
+  },
+  {
    "id": "cebraspe:ANTAQ_25_CF",
    "titulo": "ANTAQ 25 CF",
    "banca": "cebraspe",
@@ -1187,6 +1528,18 @@
     }
    ],
    "documentos": [
+    {
+     "titulo": "Edital nº 13 – Informações sobre o link para matrícula no curso de formação – terceira turma, bem como os procedimentos e prazos para envio (via upload) da documentação",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/DE563B2030A2685C9498A298BAAEE065E13024438A81B1D4274F641039168D27.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Edital nº 12 – Informações gerais sobre o Curso de Formação",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/6277FDCD3C0F21444ECBC434797B549E1BCAC1DD9786A40BA67D730D39D114D7.pdf",
+     "data": "2026-12-14"
+    },
     {
      "titulo": "GABARITO DEFINITIVO – CURSO DE FORMAÇÃO – 2ª TURMA",
      "tipo": "gabarito",
@@ -1264,22 +1617,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/ANTAQ_25_CF_Justificativas_de_alterações_de_gabarito.pdf",
      "data": "2025-05-19"
-    },
-    {
-     "titulo": "GABARITO DEFINITIVO – CURSO DE FORMAÇÃO",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/Gab_Definitivo_061_ANTAQ_001_01.PDF",
-     "data": "2025-05-12"
-    },
-    {
-     "titulo": "Edital nº 5 – Resultado final do Curso de Formação",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/Ed_5_2025_ANTAQ_Res_final_CFP.pdf",
-     "data": "2025-05-12"
     }
    ],
-   "total_documentos": 22,
-   "ultima_publicacao": "2026-04-10T12:11-03:00",
+   "total_documentos": 24,
+   "ultima_publicacao": "2026-12-14T10:51-03:00",
    "primeiro_visto": null
   },
   {
@@ -5456,7 +5797,7 @@
    ],
    "documentos": [
     {
-     "titulo": "Quantitativo de inscritos por sistema de concorrência",
+     "titulo": "Quantitativo de inscritos por sistema de concorrência - Atualizado",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_AL_26/arquivos/17DE3B4848D75DD1619C189D76061240957101F24E999D1FE89A16DA11AAF226.pdf",
      "data": "2026-12-11"
@@ -28240,6 +28581,36 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva",
+     "tipo": "gabarito",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-20263-gabaritos-para-publicacao.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contador-cns001-tipo-1_0.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contador-cns001-tipo-2_0.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Tipo 3",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contador-cns001-tipo-3_0.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Tipo 4",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contador-cns001-tipo-4_0.pdf",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "Resultado definitivo dos pedidos de atendimento especial",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc_atendimento-especial_definitivo.pdf",
@@ -28300,8 +28671,8 @@
      "data": "2026-10-05"
     }
    ],
-   "total_documentos": 10,
-   "ultima_publicacao": "2026-11-19T09:00-03:00",
+   "total_documentos": 15,
+   "ultima_publicacao": "2026-12-14T09:00-03:00",
    "primeiro_visto": null
   },
   {
