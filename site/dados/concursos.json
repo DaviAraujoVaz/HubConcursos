@@ -333,6 +333,18 @@
    ],
    "documentos": [
     {
+     "titulo": "CURRÍCULOS DOS INTEGRANTES DA COMISSÃO RECURSAL, CONFORME EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 99/2026, E SUAS ALTERAÇÕES",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/CA74D27E521A8F203A646E40E1446C579B0CE6B4B247111B47034F33C6D94259.pdf",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Edital nº 6 – Resultado provisório no procedimento de confirmação complementar à autodeclaração dos candidatos negros (pretos e pardos), no procedimento de verificação documental complementar dos candidatos indígenas e quilombolas e o resultado provisório no procedimento de análise documental para a caracterização da deficiência",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/B489AF1B98126F64C5715CCCDCA160F6EF71517EFBE69A1D68ACC65A961729DD.pdf",
+     "data": "2026-12-15"
+    },
+    {
      "titulo": "Justificativas de alterações de gabarito",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/48F64F1C846DE68EAA49BDBF7C767C3DAFDEB31674B81DC89F7E7BDB922AC8F1.pdf",
@@ -409,22 +421,10 @@
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/79C6C401A7648781BB164232433DDC87F2031330938D90F928DE5CDD693DD457.pdf",
      "data": "2026-10-27"
-    },
-    {
-     "titulo": "Edital nº 4 - Orientações para a realização da prova objetiva on-line",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/AA100A0A3671C6CAEF0B7B67E5C5E107891925F2CC46ECA387F1AAE3203AA86E.pdf",
-     "data": "2026-10-20"
-    },
-    {
-     "titulo": "Comunicado - Link específico para o envio da Imagem legível da documentação de identificação",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/4A12FB1F2DFF8EBC6F980A7C7031D8EF5443AC46867CD18FE6D3CDB15E71EBE2.pdf",
-     "data": "2026-09-11"
     }
    ],
-   "total_documentos": 20,
-   "ultima_publicacao": "2026-12-04T10:40-03:00",
+   "total_documentos": 22,
+   "ultima_publicacao": "2026-12-15T10:46-03:00",
    "primeiro_visto": null
   },
   {
@@ -1002,6 +1002,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 21 – Convocação para a segunda etapa – curso de formação (segunda turma)",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/9FB02A546A68E6CC11B8A43825AC547344F2953274DE91EA114387B38B6EEB3A.pdf",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "Edital nº 21 – Convocação para a segunda etapa – curso de formação (segunda turma) - Sem efeito",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/9654277B7AAE6E0F1A4DD66B9FECA74EB3F21A6DEC8BB85B09573796A9F0B920.pdf",
@@ -1084,16 +1090,10 @@
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Ed_13_ANM_24_Res_prov_tit.pdf",
      "data": "2025-05-28"
-    },
-    {
-     "titulo": "Edital nº 12 – Retificação de texto do Edital nº 11",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Ed_12_ANM_24_Ret.pdf",
-     "data": "2025-05-20"
     }
    ],
-   "total_documentos": 135,
-   "ultima_publicacao": "2026-12-11T15:05-03:00",
+   "total_documentos": 136,
+   "ultima_publicacao": "2026-12-14T15:55-03:00",
    "primeiro_visto": "2026-12-12"
   },
   {
@@ -2776,7 +2776,7 @@
    "id": "cebraspe:DPE_RN_26_DEFENSOR",
    "titulo": "DPE RN 26 DEFENSOR",
    "banca": "cebraspe",
-   "situacao": "previsto",
+   "situacao": "aberto",
    "esfera": "estadual",
    "areas": [
     "Jurídica"
@@ -3267,6 +3267,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Justificativas de alterações de gabarito – Curso de Formação – 3ª Turma",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/B5332F8503C6FE6303E47AB6B3E176BC096DCEE527A9FD7E4F0DA5C19FB74910.pdf",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "GABARITO DEFINITIVO – CURSO DE FORMAÇÃO – 3ª TURMA",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/218CB0D8C6FD2750ED972E6870491FAB0181BDAEA6387A390D694C0B14A6643D.pdf",
@@ -3349,16 +3355,10 @@
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/47202830559A40677B005ED730F21B11E4E7F8A6A52FE315DCA391CA66DAB563.pdf",
      "data": "2025-12-10"
-    },
-    {
-     "titulo": "Edital nº 17 – Relação dos candidatos com a matrícula homologada no curso de formação – Segunda turma",
-     "tipo": "homologacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/D3ABF1E77A91ABCBF717D323DF69B90C623CC95E960A1A50949E324D09FB8937.pdf",
-     "data": "2025-12-05"
     }
    ],
-   "total_documentos": 49,
-   "ultima_publicacao": "2026-12-08T09:06-03:00",
+   "total_documentos": 50,
+   "ultima_publicacao": "2026-12-14T15:41-03:00",
    "primeiro_visto": null
   },
   {
@@ -11096,6 +11096,30 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital de convocação para a reaplicação do procedimento de verificação documental complementar para Pessoas Quilombolas na cidade de Salvador/BA",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/14.12-edital-de-convocacao-quilombola-reaplicacao-003.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Edital de convocação para a reaplicação do procedimento de verificação documental complementar para Pessoas Indígenas na cidade de Salvador/BA",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/14.12-edital_convocacao-indigenas-reaplicacao-003.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Edital de convocação para a reaplicação do procedimento de verificação documental complementar para Pessoas Pretas e Pardas na cidade de Salvador/BA",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/14.12-edital_convocacao-negros-reaplicacao-ba-003.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Edital de convocação para reaplicação da Avaliação Biopsicossocial na cidade de Salvador/BA",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/14.12_edital_convocacao-avaliacao-biopsicossocial_reaplicacao_ba_.pdf",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "COMUNICADO",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/01.12-comunicado.pdf",
@@ -11160,34 +11184,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-processamento-cns013-tipo-1.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 1",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-administracao-e-governanca-cns011-tipo-1.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 2",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-administracao-e-governanca-cns011-tipo-2.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 3",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-administracao-e-governanca-cns011-tipo-3.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 4",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-administracao-e-governanca-cns011-tipo-4.pdf",
-     "data": "2026-10-13"
     }
    ],
-   "total_documentos": 75,
-   "ultima_publicacao": "2026-12-01T09:00-03:00",
+   "total_documentos": 79,
+   "ultima_publicacao": "2026-12-14T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -15751,6 +15751,12 @@
     {
      "titulo": "Comunicado - Inclusão Sub judice",
      "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-14.12-1.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub judice",
+     "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-09.12-agente-002-002.pdf",
      "data": "2026-12-09"
     },
@@ -15831,16 +15837,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-agente-de-policia-judiciaria-cns201-tipo-2.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 3",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-agente-de-policia-judiciaria-cns201-tipo-3.pdf",
-     "data": "2026-10-13"
     }
    ],
-   "total_documentos": 44,
-   "ultima_publicacao": "2026-12-09T09:00-03:00",
+   "total_documentos": 45,
+   "ultima_publicacao": "2026-12-14T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -23620,6 +23620,12 @@
    ],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cumprimento-de-liminar-issisnaiara-cristina-de-lima-coelho.pdf",
+     "data": "2026-12-15"
+    },
+    {
      "titulo": "Resultado Definitivo da Heteroidentificação",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-heteroidentificacao-tjgo_0.pdf",
@@ -23702,16 +23708,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/476_tjgo-resultado-preliminar-prova-pratica-sub-judice-2026-10-07-v2.pdf",
      "data": "2026-10-09"
-    },
-    {
-     "titulo": "Resultado Preliminar da Prova Prática",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/476_tjgo-resultado-prova-pratica.pdf",
-     "data": "2026-09-25"
     }
    ],
-   "total_documentos": 77,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 78,
+   "ultima_publicacao": "2026-12-15T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25402,6 +25402,18 @@
     {
      "titulo": "Comunicado - Inclusão Sub Judice",
      "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-rj-comunicado-thalita-cristina-ferreira-martins-1.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-rj-comunicado_thiago-nicolau-da-silva-1.pdf",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-filipe-de-melo-analista-2-liminar.pdf",
      "data": "2026-11-30"
     },
@@ -25476,22 +25488,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-francisco-de-assis-martelini-junior-resultado-final.pdf",
      "data": "2026-06-18"
-    },
-    {
-     "titulo": "AVISO TJ Nº 198/2026",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/aviso-tj-n-198-2026-resultado-final-do-lxii-cp-e-homologacao.pdf",
-     "data": "2026-06-12"
-    },
-    {
-     "titulo": "Resultado Final de Aprovados - Candidatos com Hipossuficiência Econômica",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/397-tjrj-analista-resultado-final-de-aprovados-hipossuficiente.pdf",
-     "data": "2026-06-12"
     }
    ],
-   "total_documentos": 130,
-   "ultima_publicacao": "2026-11-30T09:00-03:00",
+   "total_documentos": 132,
+   "ultima_publicacao": "2026-12-14T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25933,6 +25933,36 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva",
+     "tipo": "gabarito",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-0068.2026-dmag-gabarito.pdf",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Tipo 1",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-de-direito-substituto-cns100-tipo-1.pdf",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Tipo 2",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-de-direito-substituto-cns100-tipo-2.pdf",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Tipo 3",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-de-direito-substituto-cns100-tipo-3.pdf",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Tipo 4",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-de-direito-substituto-cns100-tipo-4.pdf",
+     "data": "2026-12-15"
+    },
+    {
      "titulo": "Comunicado – Cumprimento de Decisão Judicial",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-cumprimento-de-decisao-judicial.pdf",
@@ -25991,40 +26021,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-0054-2026-dmag.pdf",
      "data": "2026-11-09"
-    },
-    {
-     "titulo": "Edital Nº 0053/2026 - DMAG - Edital de resultado do julgamento dos recursos interpostos contra as inscrições preliminares não homologadas e atendimentos especiais indeferidos",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-0053-2026-dmag.pdf",
-     "data": "2026-11-09"
-    },
-    {
-     "titulo": "Edital retificativo Nº 0045/2026-DMAG",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_10143682_edital.pdf",
-     "data": "2026-11-04"
-    },
-    {
-     "titulo": "Edital de convocação para a sessão de julgamento dos recursos do resultado da homologação das inscrições preliminares e dos pedidos de atendimento especial",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei_10218549_edital-1.pdf",
-     "data": "2026-11-03"
-    },
-    {
-     "titulo": "Resultado Preliminar de Inscrições",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sei-8.2026.7030_000283-0.pdf",
-     "data": "2026-10-23"
-    },
-    {
-     "titulo": "Resultado Definitivo da análise dos pedidos de isenção da taxa de inscrição",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrs-resultado-definitivo-isencao.pdf",
-     "data": "2026-10-14"
     }
    ],
-   "total_documentos": 21,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 26,
+   "ultima_publicacao": "2026-12-15T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -30873,6 +30873,18 @@
    ],
    "documentos": [
     {
+     "titulo": "DJE 15.12.2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-adm-4176.pmd_.pdf",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "DJE 14.12.2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-adm-4175.pmd_.pdf",
+     "data": "2026-12-15"
+    },
+    {
      "titulo": "DJE 11.12.2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-11.12.2026.pdf",
@@ -30949,22 +30961,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-11.11.2026.pdf",
      "data": "2026-11-11"
-    },
-    {
-     "titulo": "DJE 10.11.2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-10.11.2026.pdf",
-     "data": "2026-11-10"
-    },
-    {
-     "titulo": "DJE 09.11.2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-09.11.2026.pdf",
-     "data": "2026-11-10"
     }
    ],
-   "total_documentos": 82,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 84,
+   "ultima_publicacao": "2026-12-15T09:00-03:00",
    "primeiro_visto": null
   },
   {
