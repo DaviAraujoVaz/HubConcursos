@@ -4274,6 +4274,13 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital-01-2025-pcpi-delegado-consolidado-8a-retificacao.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-16T05:36-03:00",
+  "cargos": [],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
  "https://conhecimento.fgv.br/sites/default/files/concursos/edital-01-2026-abertura-do-concurso-publico-crp-05.pdf": {
   "versao": 7,
   "lido_em": "2026-11-12T16:55-03:00",
@@ -4605,6 +4612,104 @@
    {
     "nome": "Técnico do Ministério Público – Área: Notificação e Atos Intimatórios",
     "remuneracao": "5853.42",
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital-02-2025-pcpi-oficial-investigador-e-peritos-consolidado-6a-retificacao.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-16T05:36-03:00",
+  "cargos": [
+   {
+    "nome": "OFICIAL INVESTIGADOR – PcD’s",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL – Perito Criminal – Informática Forense",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL – Perito Criminal - Geologia Forense",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL – Perito Criminal – Engenharia de Agrimensura/Agronomia, Engenharia Florestal/Engenharia Ambiental/ Biologia",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL – Perito Criminal – Medicina Veterinária",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL – Perito Criminal – Engenharia Mecânica/Mecatrônica",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL – Perito Criminal – Engenharia Elétrica/Física",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL – Perito Criminal – Contabilidade/Economia",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL / ESPECIALIDADES – Perito Criminal – Informática Forense",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL / ESPECIALIDADES – Perito Criminal - Geologia Forense",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL / ESPECIALIDADES – Perito Criminal – Medicina Veterinária",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL / ESPECIALIDADES – Perito Criminal – Biomedicina/ Farmácia/Bioquímica, Biologia, Química/Engenharia Química/ Química Industrial",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL / ESPECIALIDADES – Perito Criminal – Engenharia Mecânica / Mecatrônica",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL / ESPECIALIDADES – Perito Criminal – Engenharia Elétrica/Física",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL / ESPECIALIDADES – Perito Criminal – Contabilidade/Economia",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO MÉDICO-LEGISTA – Perito Médico Legista / Psiquiatria",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO MÉDICO-LEGISTA – Perito Médico Legista / Patologia",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "PERITO OFICIAL CRIMINAL ODONTOLEGISTA – PcD’s",
+    "remuneracao": null,
     "numero": null
    }
   ],
