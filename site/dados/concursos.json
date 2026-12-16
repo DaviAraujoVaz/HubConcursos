@@ -1553,6 +1553,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 14 – Retificação da data constante do subitem 1.5 do Edital n º 12",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/F505B269FDA20F85FD92BE75DEA13ADB985ADA5EA1E0083EB9E9D7731CC4201B.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "Edital nº 13 – Informações sobre o link para matrícula no curso de formação – terceira turma, bem como os procedimentos e prazos para envio (via upload) da documentação",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/DE563B2030A2685C9498A298BAAEE065E13024438A81B1D4274F641039168D27.pdf",
@@ -1635,16 +1641,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/D1DBCCE393A4B4F43324181FE941556FC4D7BA63C9A881ADDE2BAF28BC5F1270.pdf",
      "data": "2026-01-21"
-    },
-    {
-     "titulo": "Justificativas de alterações de gabarito",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/ANTAQ_25_CF_Justificativas_de_alterações_de_gabarito.pdf",
-     "data": "2025-05-19"
     }
    ],
-   "total_documentos": 24,
-   "ultima_publicacao": "2026-12-14T10:51-03:00",
+   "total_documentos": 25,
+   "ultima_publicacao": "2026-12-16T12:02-03:00",
    "primeiro_visto": null
   },
   {
@@ -3211,6 +3211,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 10 – Resultado provisório na avaliação de títulos",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/FAPEAL_26/arquivos/4BF67A2F4DFC8C23C9A0514C077555CB971D134443D9F22AADAED3601F7E2169.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "Edital nº 9 – Resultado final na avaliação biopsicossocial, o resultado final no procedimento de verificação da veracidade da autodeclaração dos candidatos negros, indígenas e quilombolas, o resultado final dos candidatos aprovados conforme item 10 do edital de abertura e a convocação para a avaliação de títulos",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/FAPEAL_26/arquivos/AD038DE0CF9BCBEB7A977CD69A81AE7933E4B089560CF13BB12D6451E461B3A8.pdf",
@@ -3293,16 +3299,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/FAPEAL_26/arquivos/9293D66E91C0AA6348D4778FFA359DB17A93287FC43D973D3B8C40FC266A6853.pdf",
      "data": "2026-09-23"
-    },
-    {
-     "titulo": "PADRÃO DEFINITIVO DE RESPOSTA – PROVA DISCURSIVA – CARGO 4",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/FAPEAL_26/arquivos/41217A3F7B389E61846779A11A098CF2168B10DFEEDAC0A333BFEE580905018C.pdf",
-     "data": "2026-09-23"
     }
    ],
-   "total_documentos": 39,
-   "ultima_publicacao": "2026-11-27T10:00-03:00",
+   "total_documentos": 40,
+   "ultima_publicacao": "2026-12-16T10:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -4026,7 +4026,7 @@
    "id": "cebraspe:PC_PE_26",
    "titulo": "PC PE 26",
    "banca": "cebraspe",
-   "situacao": "aberto",
+   "situacao": "andamento",
    "esfera": "estadual",
    "areas": [
     "Policial"
@@ -4062,6 +4062,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Comunicado - Link de consulta à situação final da solicitação de isenção de taxa de inscrição foi devidamente atualizado",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/05FDABED916844207CBD3389B334BF03C32629BAF4E79170257DC3D9253DB3A3.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "Edital nº 3 - Retificação dos subitens 2.2, 5.1.10, 5.1.12.1, 11.11.4.1 a 11.11.4.10 e 20.9 do Edital nº 1, bem como a inclusão das alíneas “a” a “f” no inciso IV do subitem 10.16, no referido edital",
      "tipo": "retificacao",
      "url": "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/95BF4127E54CA73F44CAB3305F87A4E6480E25D7D7E1B580AC64F98E0A48824A.pdf",
@@ -4086,8 +4092,8 @@
      "data": "2026-10-02"
     }
    ],
-   "total_documentos": 4,
-   "ultima_publicacao": "2026-11-11T15:00-03:00",
+   "total_documentos": 5,
+   "ultima_publicacao": "2026-12-16T16:50-03:00",
    "primeiro_visto": null
   },
   {
@@ -6311,6 +6317,199 @@
    "primeiro_visto": null
   },
   {
+   "id": "cebraspe:SES_DF_26_ESPECIALISTA",
+   "titulo": "Secretaria de Estado de Saúde do Distrito Federal",
+   "banca": "cebraspe",
+   "situacao": "previsto",
+   "esfera": "distrital",
+   "areas": [
+    "Administrativa",
+    "Comunicação",
+    "Contabilidade e Economia",
+    "Jurídica",
+    "Saúde",
+    "TI"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA",
+   "ano": 2026,
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "vagas": 322,
+   "remuneracao_maxima": 4191.37,
+   "cargos": [
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ADMINISTRADOR",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Administrativa"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ANALISTA DE SISTEMAS",
+     "remuneracao": 4191.37,
+     "areas": [
+      "TI"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ASSISTENTE SOCIAL",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: BIBLIOTECÁRIO",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: BIÓLOGO",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: BIOMÉDICO",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: CONTADOR",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Contabilidade e Economia"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: DIREITO E LEGISLAÇÃO",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Jurídica"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ECONOMISTA",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Contabilidade e Economia"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: EDUCADOR FÍSICO",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ESTATÍSTICO",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Contabilidade e Economia"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FARMACÊUTICO BIOQUÍMICO – FARMÁCIA",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FARMACÊUTICO BIOQUÍMICO – LABORATÓRIO",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FÍSICO – MEDICINA NUCLEAR",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FÍSICO – RADIODIAGNÓSTICO",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FÍSICO – RADIOTERAPIA",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FISIOTERAPEUTA",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FONOAUDIÓLOGO",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: MÉDICO VETERINÁRIO",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: NUTRICIONISTA",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: PSICÓLOGO",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: QUÍMICO",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: TÉCNICO EM ASSUNTOS EDUCACIONAIS",
+     "remuneracao": 4191.37,
+     "areas": []
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: TÉCNICO EM COMUNICAÇÃO SOCIAL",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Comunicação"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: TERAPEUTA OCUPACIONAL",
+     "remuneracao": 4191.37,
+     "areas": [
+      "Saúde"
+     ]
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital nº 1 - Abertura",
+     "tipo": "edital_abertura",
+     "url": "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf",
+     "data": "2026-12-16"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-16T11:45-03:00",
+   "primeiro_visto": "2026-12-16"
+  },
+  {
    "id": "cebraspe:TCE_AC_26",
    "titulo": "Concurso para provimento do cargo efetivo de Conselheiro Substituto (Auditor) do TCE/AC",
    "banca": "cebraspe",
@@ -6940,9 +7139,9 @@
      "data": "2026-11-23"
     },
     {
-     "titulo": "Quantitativo de inscritos por sistema de concorrência",
+     "titulo": "Quantitativo de inscritos por sistema de concorrência - Atualizado",
      "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/17DE3B4848D75DD1619C189D76061240957101F24E999D1FE89A16DA11AAF226.pdf",
+     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/8750457D8BE405E64CD379D087B60B689A03B8E77E80860CAA08EE41D5CCDF0B.pdf",
      "data": "2026-11-13"
     },
     {
@@ -7481,6 +7680,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 29 – Resultado final na avaliação de títulos",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/98C78790DDF8F546CAA17859EE5E1E3DFC0493995187D92896D378FED1C90F81.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "Edital nº 28 – Resultado provisório na prova oral",
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/54B6AAA76A3474682D9613EB93E4AE32E327491079F2F413FBE934E066D6C6D8.pdf",
@@ -7563,16 +7768,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/B6116509A90758C176C544C09BBF7A9766029FA246DF889BEBA5B3DB681C56D5.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "PROVA ORAL - MALOTE 2 - PONTO 4",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/E157EAD662D2CBDEBD8F3B7D2A6D059F4DC708CD3BAA265A101DF8635D5EEC15.pdf",
-     "data": "2026-10-13"
     }
    ],
-   "total_documentos": 55,
-   "ultima_publicacao": "2026-12-10T10:00-03:00",
+   "total_documentos": 56,
+   "ultima_publicacao": "2026-12-16T15:50-03:00",
    "primeiro_visto": null
   },
   {
@@ -15847,6 +16046,12 @@
     {
      "titulo": "Comunicado - Inclusão Sub judice",
      "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-16.12-delegado_.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub judice",
+     "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-15.12.pdf",
      "data": "2026-12-15"
     },
@@ -15927,16 +16132,10 @@
      "tipo": "gabarito",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpr2026-gabaritos-para-publicacao.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "Tipo 1",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-agente-de-policia-judiciaria-cns201-tipo-1.pdf",
-     "data": "2026-10-13"
     }
    ],
-   "total_documentos": 46,
-   "ultima_publicacao": "2026-12-15T09:00-03:00",
+   "total_documentos": 47,
+   "ultima_publicacao": "2026-12-16T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -17021,6 +17220,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Portaria nº 784/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-784-2026-gamp-dgp_eliminados_cfo_2a-etapa.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "Portaria nº 770/2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-770.26_cfo_hanair.pdf",
@@ -17103,16 +17308,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-551-dj-cfo-leal.pdf",
      "data": "2026-09-09"
-    },
-    {
-     "titulo": "Edital de Resultado Final da Avaliação Médica e Odontológica de Candidato Sub Judice",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/01-edital-de-resultado-final-da-avaliacao-medica-e-odontologica-de-candidato-sub-judice-candidato-joao-emanuel-roque.pdf",
-     "data": "2026-09-04"
     }
    ],
-   "total_documentos": 91,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 92,
+   "ultima_publicacao": "2026-12-16T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -18546,6 +18745,50 @@
    "total_documentos": 60,
    "ultima_publicacao": "2026-09-30T09:00-03:00",
    "primeiro_visto": null
+  },
+  {
+   "id": "fgv:concursos/prefparintins",
+   "titulo": "Concurso Público para Prefeitura Municipal de Parintins",
+   "banca": "fgv",
+   "situacao": "andamento",
+   "esfera": "municipal",
+   "areas": [
+    "Educação",
+    "Saúde"
+   ],
+   "url": "https://conhecimento.fgv.br/concursos/prefparintins",
+   "ano": 2026,
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "vagas": null,
+   "remuneracao_maxima": null,
+   "cargos": [
+    {
+     "nome": "Professor Educação Infantil – Zona Rural e Zona Urbana",
+     "remuneracao": null,
+     "areas": [
+      "Educação"
+     ]
+    },
+    {
+     "nome": "Psicólogo",
+     "remuneracao": null,
+     "areas": [
+      "Saúde"
+     ]
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital",
+     "tipo": "edital_abertura",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins.pdf",
+     "data": "2026-12-15"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-15T09:00-03:00",
+   "primeiro_visto": "2026-12-16"
   },
   {
    "id": "fgv:concursos/prefsjceducacao25",
@@ -22173,9 +22416,21 @@
    "cargos": [],
    "documentos": [
     {
-     "titulo": "Resultado Final de Aprovados - Pessoas Negras (Pretas e Pardas) - Reaplicação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/02_tce-pe-resultado-final-de-aprovados-reaplicacao_negros.pdf",
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/16.12-rodrigo-comunicado.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/16.12-comunicado.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Resultado Final de Aprovados - Pessoas Negras (Pretas e Pardas) - Reaplicação (retificado em 16/12/2026)",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/02_tce-pe-resultado-final-de-aprovados-reaplicacao_negros-retificado-16122026.pdf",
      "data": "2026-12-08"
     },
     {
@@ -22185,9 +22440,9 @@
      "data": "2026-12-08"
     },
     {
-     "titulo": "Resultado Final de Aprovados - Reaplicação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/01_tce-pe-resultado-final-de-aprovados-reaplicacao_ampla.pdf",
+     "titulo": "Resultado Final de Aprovados - Reaplicação (retificado em 16/12/2026)",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/01_tce-pe-resultado-final-de-aprovados-reaplicacao_ampla_retificado-16122026.pdf",
      "data": "2026-12-08"
     },
     {
@@ -22249,22 +22504,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/20.10-edital-de-convocacao-discursiva-tce-pe-002.pdf",
      "data": "2026-10-20"
-    },
-    {
-     "titulo": "Resultado Definitivo Prova Objetiva - Reaplicação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/20.10-resultado-definitivo-objetiva-tce-reaplicacao-1.pdf",
-     "data": "2026-10-20"
-    },
-    {
-     "titulo": "Resultado Preliminar Prova Objetiva - Reaplicação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-tce-reaplicacao.pdf",
-     "data": "2026-10-06"
     }
    ],
-   "total_documentos": 111,
-   "ultima_publicacao": "2026-12-08T09:00-03:00",
+   "total_documentos": 113,
+   "ultima_publicacao": "2026-12-16T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -23716,6 +23959,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado da Terceira Etapa",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-da-terceira-etapa-assinado.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "COMUNICADO",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cumprimento-de-liminar-issisnaiara-cristina-de-lima-coelho.pdf",
@@ -23798,16 +24047,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_sessao-publica-de-divulgacao-de-julgamento-de-recursos-contra-a-prova-pratica-assinado.pdf",
      "data": "2026-10-23"
-    },
-    {
-     "titulo": "Resultado Preliminar da Prova Prática (Sub Judice)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/476_tjgo-resultado-preliminar-prova-pratica-sub-judice-2026-10-07-v2.pdf",
-     "data": "2026-10-09"
     }
    ],
-   "total_documentos": 78,
-   "ultima_publicacao": "2026-12-15T09:00-03:00",
+   "total_documentos": 79,
+   "ultima_publicacao": "2026-12-16T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25610,6 +25853,12 @@
     {
      "titulo": "Comunicado - Inclusão Sub Judice",
      "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-rj-comunicado_thiago-nicolau-da-silva.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub Judice",
+     "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-filipe-de-melo-tecnico-2-liminar.pdf",
      "data": "2026-11-30"
     },
@@ -25690,16 +25939,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-lucas-gabriel-monteiro.pdf",
      "data": "2026-05-14"
-    },
-    {
-     "titulo": "Resultado Preliminar da Heteroidentificação dos Candidatos Negros",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/aviso-tj-no-157-2026-resultado-preliminar-do-procedimento-de-heteroidentificacao-candidatos-negros-taj.pdf",
-     "data": "2026-05-08"
     }
    ],
-   "total_documentos": 73,
-   "ultima_publicacao": "2026-11-30T09:00-03:00",
+   "total_documentos": 74,
+   "ultima_publicacao": "2026-12-16T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -30969,6 +31212,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Convocação para a Avaliação Biopsicossocial (Sub Judice)",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-biopsicossocial-subjudice-pedrogustavosarnadas.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "DJE 15.12.2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-adm-4176.pmd_.pdf",
@@ -31051,16 +31300,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-12.11.2026.pdf",
      "data": "2026-11-12"
-    },
-    {
-     "titulo": "DJE 11.11.2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-11.11.2026.pdf",
-     "data": "2026-11-11"
     }
    ],
-   "total_documentos": 84,
-   "ultima_publicacao": "2026-12-15T09:00-03:00",
+   "total_documentos": 85,
+   "ultima_publicacao": "2026-12-16T09:00-03:00",
    "primeiro_visto": null
   },
   {

@@ -2737,6 +2737,139 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-16T18:05-03:00",
+  "cargos": [
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ADMINISTRADOR",
+    "remuneracao": "4191.37",
+    "numero": 1
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ANALISTA DE SISTEMAS",
+    "remuneracao": "4191.37",
+    "numero": 2
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ASSISTENTE SOCIAL",
+    "remuneracao": "4191.37",
+    "numero": 3
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: BIBLIOTECÁRIO",
+    "remuneracao": "4191.37",
+    "numero": 4
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: BIÓLOGO",
+    "remuneracao": "4191.37",
+    "numero": 5
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: BIOMÉDICO",
+    "remuneracao": "4191.37",
+    "numero": 6
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: CONTADOR",
+    "remuneracao": "4191.37",
+    "numero": 7
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: DIREITO E LEGISLAÇÃO",
+    "remuneracao": "4191.37",
+    "numero": 8
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ECONOMISTA",
+    "remuneracao": "4191.37",
+    "numero": 9
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: EDUCADOR FÍSICO",
+    "remuneracao": "4191.37",
+    "numero": 10
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: ESTATÍSTICO",
+    "remuneracao": "4191.37",
+    "numero": 11
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FARMACÊUTICO BIOQUÍMICO – FARMÁCIA",
+    "remuneracao": "4191.37",
+    "numero": 12
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FARMACÊUTICO BIOQUÍMICO – LABORATÓRIO",
+    "remuneracao": "4191.37",
+    "numero": 13
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FÍSICO – MEDICINA NUCLEAR",
+    "remuneracao": "4191.37",
+    "numero": 14
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FÍSICO – RADIODIAGNÓSTICO",
+    "remuneracao": "4191.37",
+    "numero": 15
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FÍSICO – RADIOTERAPIA",
+    "remuneracao": "4191.37",
+    "numero": 16
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FISIOTERAPEUTA",
+    "remuneracao": "4191.37",
+    "numero": 17
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: FONOAUDIÓLOGO",
+    "remuneracao": "4191.37",
+    "numero": 18
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: MÉDICO VETERINÁRIO",
+    "remuneracao": "4191.37",
+    "numero": 19
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: NUTRICIONISTA",
+    "remuneracao": "4191.37",
+    "numero": 20
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: PSICÓLOGO",
+    "remuneracao": "4191.37",
+    "numero": 21
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: QUÍMICO",
+    "remuneracao": "4191.37",
+    "numero": 22
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: TÉCNICO EM ASSUNTOS EDUCACIONAIS",
+    "remuneracao": "4191.37",
+    "numero": 23
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: TÉCNICO EM COMUNICAÇÃO SOCIAL",
+    "remuneracao": "4191.37",
+    "numero": 24
+   },
+   {
+    "nome": "ESPECIALISTA EM SAÚDE – ESPECIALIDADE: TERAPEUTA OCUPACIONAL",
+    "remuneracao": "4191.37",
+    "numero": 25
+   }
+  ],
+  "remuneracao_unica": "4191.37",
+  "erro": ""
+ },
  "https://cdn.cebraspe.org.br/concursos/TCE_AC_26/arquivos/8384D11A6845FEBC73B179E59BEBB764046E268FD6FA7E51349F6B7BABED6943.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
@@ -9408,6 +9541,24 @@
    },
    {
     "nome": "PERITO OFICIAL CRIMINAL ODONTOLEGISTA – PcD’s",
+    "remuneracao": null,
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-16T18:05-03:00",
+  "cargos": [
+   {
+    "nome": "Professor Educação Infantil – Zona Rural e Zona Urbana",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Psicólogo",
     "remuneracao": null,
     "numero": null
    }
