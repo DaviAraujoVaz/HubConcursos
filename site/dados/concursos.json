@@ -3454,6 +3454,48 @@
    ],
    "documentos": [
     {
+     "titulo": "CAPA DE PROVAS OBJETIVAS E DISCURSIVA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/66A6F869FAAFA2F853D53868C16635723EC515B7D01696B8F34CDFF7F83DC1CD.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/5A84644957AADC448D34ABC8774DBDCFB9334AEF7F888794F6C97B0A108F87A7.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/B4569E730FC128A1AB875BDAD2E75F70EAF95C5A80491D22EA2C04EC74D3FC3A.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/9CBBD472478A7BB37D897ED8FF10BA0938E84AB0A20FF5917C164B3C82E258EB.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/9713E10643E09F9FE3770F2ED6CF09DD1E14ABC1454BBE8B85C40193C173F176.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/EBB330F9E530CAD9C22BC2A43C86182F44573988C9563E8B09B1960652E0AB76.pdf",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/0E1CAA60083E55DC74A26B268308B2283D10FF4B657D32C9D5904827CF369076.pdf",
+     "data": "2026-12-16"
+    },
+    {
      "titulo": "PROVA DISCURSIVA – CARGO 1",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/E0A923BC1F50E5A3A2D899351E4D9EBED536B0E18FCD5CEE63D612BB02C52BB6.pdf",
@@ -3500,52 +3542,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/276D91EEE6BFE2F21CDBF4519020FB430AB1075E87113D4380AD8E36E59F14D1.pdf",
      "data": "2026-10-22"
-    },
-    {
-     "titulo": "Relação provisória dos candidatos com a inscrição deferida para concorrer às vagas reservadas às pessoas com deficiência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/09136359A35C620AF39465961C739B8A9D2DD0993C611EDF9645FD78CA42C536.pdf",
-     "data": "2026-10-02"
-    },
-    {
-     "titulo": "Relação provisória de candidatas que tiveram a solicitação de atendimento especializado para lactantes deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/55C304BD136FB8A0AB7BF1864A1B02320F38199D317242A74EA029169A31D440.pdf",
-     "data": "2026-10-02"
-    },
-    {
-     "titulo": "Edital nº 4 - Retificação da relação final dos candidatos com a solicitação de isenção da taxa de inscrição deferida, divulgada por meio do Edital nº 3 – PCAL",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/CD85E7D3BDDF018AF4517B2CD07D02FDC041761D27E50E45A7A961F24DE77E6F.pdf",
-     "data": "2026-09-17"
-    },
-    {
-     "titulo": "Edital nº 3 - Relação final dos candidatos com a solicitação de isenção da taxa de inscrição deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/C50650F2F5415638197991BA2A4606574355768B0653607F0A163D26954E229F.pdf",
-     "data": "2026-09-10"
-    },
-    {
-     "titulo": "Edital nº 2 - Relação provisória dos candidatos com a solicitação de isenção da taxa de inscrição deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/59D8CA129D74535F381B238EE634A172B49D02378DE130DB629922F9F2A62BD4.pdf",
-     "data": "2026-08-26"
-    },
-    {
-     "titulo": "Respostas às impugnações",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/6A49DD474DE7CB4EDA830AD57223EB8C7B374F37523380F4FA81145C63D879FE.pdf",
-     "data": "2026-07-30"
-    },
-    {
-     "titulo": "Edital nº 1 - Abertura",
-     "tipo": "edital_abertura",
-     "url": "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/5D5AD5B60F3E7BDD8865B1E3FB9965D652ADB351313D202E409B68BE1CEEFCC5.pdf",
-     "data": "2026-07-03"
     }
    ],
-   "total_documentos": 15,
-   "ultima_publicacao": "2026-12-08T19:00-03:00",
+   "total_documentos": 22,
+   "ultima_publicacao": "2026-12-16T19:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -4034,7 +4034,7 @@
    "url": "https://www.cebraspe.org.br/concursos/PC_PE_26",
    "ano": 2026,
    "inscricoes_inicio": "2026-10-15T00:00-03:00",
-   "inscricoes_fim": "2026-12-16T18:00-03:00",
+   "inscricoes_fim": "2026-12-16T23:59-03:00",
    "vagas": 1315,
    "remuneracao_maxima": 13560.0,
    "cargos": [
@@ -4061,6 +4061,12 @@
     }
    ],
    "documentos": [
+    {
+     "titulo": "Comunicado - Prorrogação do período para inscrição no concurso, bem como para envio de documentação para fins de solicitação de atendimento especializado, para o envio de laudo para concorrer como pessoa com deficiência e para o envio de documentação para fins de desempate de notas",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/6AB9FD3B421CE3049FC7E3734D09C96CAA9EB20F863341408100853473A88486.pdf",
+     "data": "2026-12-16"
+    },
     {
      "titulo": "Comunicado - Link de consulta à situação final da solicitação de isenção de taxa de inscrição foi devidamente atualizado",
      "tipo": "comunicado",
@@ -4092,8 +4098,8 @@
      "data": "2026-10-02"
     }
    ],
-   "total_documentos": 5,
-   "ultima_publicacao": "2026-12-16T16:50-03:00",
+   "total_documentos": 6,
+   "ultima_publicacao": "2026-12-16T18:25-03:00",
    "primeiro_visto": null
   },
   {
