@@ -1550,6 +1550,79 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-18T19:00-03:00",
+  "cargos": [
+   {
+    "nome": "Direito,…",
+    "remuneracao": "21901.70",
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": "21901.70",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-18T19:00-03:00",
+  "cargos": [],
+  "remuneracao_unica": "7917.97",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-18T19:00-03:00",
+  "cargos": [
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 1 (CIÊNCIAS CONTÁBEIS OU CIÊNCIAS ECONÔMICAS)",
+    "remuneracao": "17694.68",
+    "numero": 1
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 2 (ENGENHARIAS ELÉTRICA, ELETRÔNICA, DE REDES DE COMUNICAÇÃO OU DE TELECOMUNICAÇÕES)",
+    "remuneracao": "17694.68",
+    "numero": 2
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 3 (ANÁLISE DE SISTEMAS, CIÊNCIAS DA COMPUTAÇÃO, ENGENHARIA DA COMPUTAÇÃO, INFORMÁTICA, TECNOLOGIA DE PROCESSAMENTO DE DADOS OU SISTEMAS DE INFORMAÇÃO)",
+    "remuneracao": "17694.68",
+    "numero": 3
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 4 (ENGENHARIA AGRONÔMICA, AGRONOMIA, MEDICINA VETERINÁRIA, ZOOLOGIA OU ZOOTECNIA)",
+    "remuneracao": "17694.68",
+    "numero": 4
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 5 (ENGENHARIA DE TRÁFEGO, EDUCAÇÃO E GESTÃO NO TRÂNSITO E TRANSPORTE, FÍSICA, ENGENHARIA DE TRANSPORTES OU ENGENHARIA DE SEGURANÇA NO TRABALHO)",
+    "remuneracao": "17694.68",
+    "numero": 5
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 6 (ENGENHARIA QUÍMICA, ENGENHARIA DE ALIMENTOS, QUÍMICA, QUÍMICA INDUSTRIAL, FARMÁCIA OU BIOQUÍMICA)",
+    "remuneracao": "17694.68",
+    "numero": 6
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 7 (ENGENHARIA CIVIL OU ARQUITETURA)",
+    "remuneracao": "17694.68",
+    "numero": 7
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 11 (FONOAUDIOLOGIA)",
+    "remuneracao": "17694.68",
+    "numero": 8
+   },
+   {
+    "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 14 (MEDICINA LEGAL)",
+    "remuneracao": "17694.68",
+    "numero": 9
+   }
+  ],
+  "remuneracao_unica": "17694.68",
+  "erro": ""
+ },
  "https://cdn.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26/arquivos/7B8E014BA8ECDE585BEC37F451D357C924D81B31AD756ABEEA27E2C8EA1826EE.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",

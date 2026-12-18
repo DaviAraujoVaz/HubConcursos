@@ -2304,6 +2304,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Comunicado - Prorrogação da divulgação do edital de resultado final na sindicância de vida pregressa e investigação social, de resultado final na primeira etapa do concurso público e de convocação para a matrícula no programa de formação profissional",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/C733DEC2324DF9E79527EC287088AE55F577269C8CA99A935A8F5D78441635B0.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Edital nº 23 - Retificação de data constante do subitem 2.1 do Edital nº 22 – CD/PLF, de 24 de novembro de 2026",
      "tipo": "retificacao",
      "url": "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/BC9069EF133475E4A6A3CFDF982B3A0C9C49353034D8FC4C0429B55E1C330660.pdf",
@@ -2386,16 +2392,10 @@
      "tipo": "retificacao",
      "url": "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/F6FB9C84E70FEEC267CDAFD4028756488A11DF1156A1EFBD5CAA9AFD2DD69724.pdf",
      "data": "2026-07-31"
-    },
-    {
-     "titulo": "Edital nº 11 - Retificação do subitem 3.8 do Edital nº 10 – CDPLF, de 17 de julho de 2026",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/87DBCE8CE17207A790B1B2D16E94FCEEA49CF773A4E8FF58ADFB67CF04B7B2C7.pdf",
-     "data": "2026-07-23"
     }
    ],
-   "total_documentos": 40,
-   "ultima_publicacao": "2026-11-27T11:02-03:00",
+   "total_documentos": 41,
+   "ultima_publicacao": "2026-12-18T11:40-03:00",
    "primeiro_visto": null
   },
   {
@@ -2449,98 +2449,98 @@
    ],
    "documentos": [
     {
+     "titulo": "CAPA DA PROVA OBJETIVA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/33F6B0DF67C07ACC0061A5E462EFCAF5430D8A79F834C4A1FB660A302F6B3E76.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "CAPA DA PROVA DISCURSIVA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/AB6D4B78379712858A653C7FE8F127D8E8706CA30DC0D64C0F2C90E505B63B04.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/2FC018D7788215B4D897906B226D5A8791625562C3F9F31DEA151C75CA0DCB2B.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS COMPLEMENTARES PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/85A1CAB648F73C1EB375B6E64F5E14F2A4DAE70BA4722534E1D3FB4E4B15B024.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/32A2A190AAEDC6EBB6AA14DB1215EE9306B53A555EDBAD0DBFAA52DDA0DBF698.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/6302F3703622B0AF76A492177643CE788AF6EEF2226169C67EB3526DD40FDE2C.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/2EF09A566BBB6580DA606D39C1CA3DEFA3F1A16BB400C0E3B7FAB84A641AFA00.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/5B1E673EDB5538EA9E18A376A14373DA5223FA13F17367745B78E38B6EE394E5.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/093DCE994AA2E7718337E49F381EFBB5CF655BFBFF325DDA5BCF9ED341D41706.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS COMPLEMENTARES PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/A9BC529546C9EE8F926E2CEFAAE350D3E7129583BE417AD98A675818361D6F65.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/7DF6B8C406DB837941965A2AF2D96291428F362B54A3DF8DA57AFFC2E413C2E3.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/256EC665FAF62312B8061DF9F576D3402000F44B0212BF69D5EF111A007D5F88.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/C5282515AA072617D97F1567266D9DA5CF18A088CD05724613BFF7D1D9CAFEF4.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/B3FF4F8645807075ACF15853F9F0AC3FA30BBF2471BF101940BDDC1B6FAF2C0F.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Comunicado - Prorrogação do prazo para interpor recursos contra os gabaritos oficiais preliminares das provas objetivas, bem como apresentar razões para manutenção do gabarito e(ou), ainda, interpor recursos contra o padrão de respostas da prova discursiva",
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/4D7DF5446637048F3385701048B9FA641DB0AA5004F4C38CE24026296AB7EAA2.pdf",
      "data": "2026-12-17"
-    },
-    {
-     "titulo": "PROVA DISCURSIVA – CARGO 1",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/5F2254BF855375F61C00E4251879D281B6E0841DF4DF5BE6E62DA19BC3B517EF.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "PROVA DISCURSIVA – CARGO 2",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/9E2C08C437F7B8854FDB127B411031E459BB3EEE96C503AFC0DE4DAACC4C3334.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "PROVA DISCURSIVA – CARGO 3",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/DE5360B042B048810028011596276435CEA9FF53A01713AF4B7118DDEF83381F.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "PROVA DISCURSIVA – CARGO 4",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/A2D38DC48F7538B4B32DD5708B0F8075EA6391FBD03D953C83811C00B921206A.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "PADRÃO PRELIMINAR DE RESPOSTAS – PROVA DISCURSIVA – CARGO 1",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/27DDB4FAA508D3A21A01184FF46D801F24F421A333C3CA3ED000445642ED315B.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "PADRÃO PRELIMINAR DE RESPOSTAS – PROVA DISCURSIVA – CARGO 2",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/27248E25BD2C45EDC2C71F760A7FA4F331CFFF250C687E9FABCE91651E1FCC92.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "PADRÃO PRELIMINAR DE RESPOSTAS – PROVA DISCURSIVA – CARGO 3",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/15CB25837F4D75A2432B680A3C4FB593B9856D9175F325FFF27332FBD13F5C91.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "PADRÃO PRELIMINAR DE RESPOSTAS – PROVA DISCURSIVA – CARGO 4",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/D5977235023A1153108A6F8A256B22DAB045C585D6A027E5D7D309CDF476CEE3.pdf",
-     "data": "2026-12-15"
-    },
-    {
-     "titulo": "Quantitativo de inscritos por sistema de concorrência - Atualizado",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/68523C499911198A1B8EDB5C87F75BC296FF2D6321E0A5A4FB7A99C0DA7D6D2B.pdf",
-     "data": "2026-12-08"
-    },
-    {
-     "titulo": "Edital nº 6 – Consulta aos locais de aplicação das provas objetivas e da prova discursiva",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/8F5DACF3155199D4EF02DD128723D764F9A3CD68C561832A14AEE524827B27CF.pdf",
-     "data": "2026-12-02"
-    },
-    {
-     "titulo": "Edital nº 5 – Retificação do subitem 6.4.1.3 do Edital nº 1 – CGU – AFFC, de 8 de outubro de 2026, e suas alterações, e a inclusão, no referido edital, dos subitens 8.11.5.2.5 a 8.11.5.2.8.2 e 8.11.6.1",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/4DE977F5608C32F1E318C570AA93F880288284CA0F7EF84ABC49DF392120FE37.pdf",
-     "data": "2026-12-01"
-    },
-    {
-     "titulo": "Edital nº 4 – Convocação dos candidatos inscritos ao Cargo 1: Auditor Federal de Finanças e Controle (AFFC) – Especialidade: Auditoria para a indicação da sua opção de lotação, de acordo com os subitens 4.1 e 6.4.1 do Edital nº 1",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/2163FC938B0EFD78E3910E9BBDA9D670D8B8189687A47C10B02A107A3BFE32AF.pdf",
-     "data": "2026-11-26"
-    },
-    {
-     "titulo": "Edital nº 3 – Retificação do subitem 13.14 do Edital nº 1",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/73234D1D0E80CD1BBF1DCDDF568C6DE78C7CE7E6FDD42386520B685E49290810.pdf",
-     "data": "2026-11-06"
-    },
-    {
-     "titulo": "Edital nº 2 – Retificação do subitem 6.2.4 e do Anexo I – Cronograma Previsto do Edital nº 1",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/8CC969EF9F81DD9088CC93655FE2734C95419BE8A9285A887D96D915605D867C.pdf",
-     "data": "2026-10-15"
     }
    ],
-   "total_documentos": 18,
-   "ultima_publicacao": "2026-12-17T19:05-03:00",
+   "total_documentos": 32,
+   "ultima_publicacao": "2026-12-18T19:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -4264,6 +4264,168 @@
    "primeiro_visto": null
   },
   {
+   "id": "cebraspe:PC_TO_26_DELEGADO",
+   "titulo": "PC TO 26 DELEGADO",
+   "banca": "cebraspe",
+   "situacao": "previsto",
+   "esfera": "estadual",
+   "areas": [
+    "Jurídica",
+    "Policial"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_DELEGADO",
+   "ano": 2026,
+   "inscricoes_inicio": "2027-01-11T00:00-03:00",
+   "inscricoes_fim": "2027-02-01T18:00-03:00",
+   "vagas": 69,
+   "remuneracao_maxima": 21901.7,
+   "cargos": [
+    {
+     "nome": "Direito,…",
+     "remuneracao": 21901.7,
+     "areas": [
+      "Jurídica"
+     ]
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital nº 1 - Abertura",
+     "tipo": "edital_abertura",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf",
+     "data": "2026-12-18"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-18T10:00-03:00",
+   "primeiro_visto": "2026-12-18"
+  },
+  {
+   "id": "cebraspe:PC_TO_26_OFICIAL",
+   "titulo": "PC TO 26 OFICIAL",
+   "banca": "cebraspe",
+   "situacao": "previsto",
+   "esfera": "estadual",
+   "areas": [
+    "Policial"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_OFICIAL",
+   "ano": 2026,
+   "inscricoes_inicio": "2027-01-11T00:00-03:00",
+   "inscricoes_fim": "2027-02-01T18:00-03:00",
+   "vagas": 323,
+   "remuneracao_maxima": 7917.97,
+   "cargos": [],
+   "documentos": [
+    {
+     "titulo": "Edital nº 1 - Abertura",
+     "tipo": "edital_abertura",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "data": "2026-12-18"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-18T10:00-03:00",
+   "primeiro_visto": "2026-12-18"
+  },
+  {
+   "id": "cebraspe:PC_TO_26_PERITO",
+   "titulo": "PC TO 26 PERITO",
+   "banca": "cebraspe",
+   "situacao": "previsto",
+   "esfera": "estadual",
+   "areas": [
+    "Contabilidade e Economia",
+    "Engenharia",
+    "Policial",
+    "Saúde",
+    "TI"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_PERITO",
+   "ano": 2026,
+   "inscricoes_inicio": "2027-01-11T00:00-03:00",
+   "inscricoes_fim": "2027-02-01T18:00-03:00",
+   "vagas": 60,
+   "remuneracao_maxima": 17694.68,
+   "cargos": [
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 1 (CIÊNCIAS CONTÁBEIS OU CIÊNCIAS ECONÔMICAS)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Contabilidade e Economia"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 2 (ENGENHARIAS ELÉTRICA, ELETRÔNICA, DE REDES DE COMUNICAÇÃO OU DE TELECOMUNICAÇÕES)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Engenharia",
+      "TI"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 3 (ANÁLISE DE SISTEMAS, CIÊNCIAS DA COMPUTAÇÃO, ENGENHARIA DA COMPUTAÇÃO, INFORMÁTICA, TECNOLOGIA DE PROCESSAMENTO DE DADOS OU SISTEMAS DE INFORMAÇÃO)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Engenharia",
+      "TI"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 4 (ENGENHARIA AGRONÔMICA, AGRONOMIA, MEDICINA VETERINÁRIA, ZOOLOGIA OU ZOOTECNIA)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Engenharia",
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 5 (ENGENHARIA DE TRÁFEGO, EDUCAÇÃO E GESTÃO NO TRÂNSITO E TRANSPORTE, FÍSICA, ENGENHARIA DE TRANSPORTES OU ENGENHARIA DE SEGURANÇA NO TRABALHO)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Engenharia"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 6 (ENGENHARIA QUÍMICA, ENGENHARIA DE ALIMENTOS, QUÍMICA, QUÍMICA INDUSTRIAL, FARMÁCIA OU BIOQUÍMICA)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Engenharia"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 7 (ENGENHARIA CIVIL OU ARQUITETURA)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Engenharia"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 11 (FONOAUDIOLOGIA)",
+     "remuneracao": 17694.68,
+     "areas": [
+      "Saúde"
+     ]
+    },
+    {
+     "nome": "PERITO OFICIAL DE POLÍCIA CIVIL – ÁREA 14 (MEDICINA LEGAL)",
+     "remuneracao": 17694.68,
+     "areas": []
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital nº 1 - Abertura",
+     "tipo": "edital_abertura",
+     "url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf",
+     "data": "2026-12-18"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-18T10:00-03:00",
+   "primeiro_visto": "2026-12-18"
+  },
+  {
    "id": "cebraspe:PERICIA_OFICIAL_MA_26",
    "titulo": "Perícia Oficial de Natureza Criminal do Maranhão",
    "banca": "cebraspe",
@@ -5594,6 +5756,66 @@
    ],
    "documentos": [
     {
+     "titulo": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVA – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/C442A4791EAAC9147052B73DC2E44B1B825BB1A77239A3BF8261396D86E4274B.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVA – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/E69EE9BC06EA9192599C58FA032B7EFD43FA13AC149C6563A35FFDB89063F67D.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS GERAIS PARA O CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/DA4EE1346A88C556A317A1E982D5732D30DFDB83CFA9FA6D4BC1B9801CAEA1EC.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS GERAIS PARA O CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/CCF8559563884A037B3FCC98A571E29B802ADC724134F9076BA04BE563E8C9D9.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS - CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/2FFE8617B6AB84CDFBBECD899707F6001313C0A6B4FBB07071E2A02CF7CFDA1C.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/2941659B3E2A2B191EF658DFCBB5FA118652DABEB15BC01426270981A71D04CB.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS GERAIS PARA O CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/25D27D8C6181D2071D93C611C91DB1AA30EC840D3AD714EA4F8C9FBE4096B038.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS GERAIS PARA O CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/118B995B18410BB4455BA07408C0ECB90CA921E03F6CB1CFD7AA05B7D7C6516E.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS - CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/E3744DC115044A2E6A6EEF230372CF94138C2F12D7FB94CD0FE236322632060B.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/9F5234CD5B14661D8828D3080A297761D775CCA11E351B5A4CA634D7803593EE.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "PROVA DISCURSIVA – CARGO 1",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/80D4B5EB1980A4CBE4B10F4CA7B87B1386B06AC41517BB8D832B3AAD8D473290.pdf",
@@ -5622,58 +5844,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/17DE3B4848D75DD1619C189D76061240957101F24E999D1FE89A16DA11AAF226.pdf",
      "data": "2026-12-08"
-    },
-    {
-     "titulo": "Edital nº 3 - Locais de aplicação das provas objetivas e da prova discursiva",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/7472E3EEB0D2DEAA7C51B668050D4B77EA458AD64B897D2D640AD1F8EE498E29.pdf",
-     "data": "2026-11-27"
-    },
-    {
-     "titulo": "Relação final dos candidatos com a inscrição deferida para concorrer às vagas reservadas às pessoas com deficiência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/C9466AB0829E6387757BD1BF823B11A7659160E0B4D99A15325D70D51783B56E.pdf",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "Relação provisória dos candidatos com a inscrição deferida para concorrer às vagas reservadas às pessoas com deficiência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/A293405D8E1C502CC64586A899B1D5FD3249F9C5318CA99C2ECB590ED71B2BE6.pdf",
-     "data": "2026-10-14"
-    },
-    {
-     "titulo": "Edital nº 2 - Retificação de datas constante do Anexo I – Cronograma Previsto do Edital nº 1 – SEAP/MA – Inspetor e Monitor",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/8CADBDA48CC9DE5839E311C138294BE928DE39EB4176715B03DAF764D8C466D3.pdf",
-     "data": "2026-09-24"
-    },
-    {
-     "titulo": "Comunicado - Prazo para o pagamento da taxa de arrecadação",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/D5CA1CD8579246C6E8BD1D74676A1D2D732084EB694941BF1A3FC9012943642E.pdf",
-     "data": "2026-09-22"
-    },
-    {
-     "titulo": "Comunicado – Indisponibilidade de Documento de Arrecadação de Receitas Estaduais (DARE)",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/CB9F18DF136889BF78A5ED44A87D36DF6DF37381E696EF89FDEBCB469D2BC05F.pdf",
-     "data": "2026-08-05"
-    },
-    {
-     "titulo": "Edital nº 1 – Abertura, conforme retificações",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/F4128FEF48467ECD44F454AF1C39E7723829034486E0BE2BF1D1B803914B8742.pdf",
-     "data": "2026-07-21"
-    },
-    {
-     "titulo": "Edital nº 1 - Abertura",
-     "tipo": "edital_abertura",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/C71C65D760BE4B840499E08A82681558C961C7A4B0CA9946B042E45A98C59CA9.pdf",
-     "data": "2026-07-21"
     }
    ],
-   "total_documentos": 13,
-   "ultima_publicacao": "2026-12-15T19:00-03:00",
+   "total_documentos": 23,
+   "ultima_publicacao": "2026-12-18T19:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -7238,6 +7412,18 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 30 – Exclusão da condição de sub judice de candidata constante do Edital nº 25 – TJBA NOTÁRIOS, de 16 de novembro de 2026 e do Edital nº 26 – TJBA NOTÁRIOS, de 2 de dezembro de 2026, passando a vigorar como candidata regular",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/1DCD81F9ABC1F815F596049A6600A0B408FC4875B91E67EDC537928AB513FC44.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Edital nº 29 – Retificação do Anexo II – Lista de Serventias do Edital nº 1",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/BDB5BAA646E1952A9AF68A1CC428A3DF253EF9DD6094D229A05DDAD27D576C92.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Edital nº 28 – Inclusão de candidata sub judice na convocação para a prova oral, divulgada por meio do subitem 2.1.1.5 do Edital nº 26",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/ED70298D807DB67CB50B9D34683D0C323FFBEECB9FB2D3FB1226D945C766C7B3.pdf",
@@ -7314,22 +7500,10 @@
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/62F18AA1F5DEB2A193B9DBC5A8325A10076D19400446DF468F069DC0B95DDBE1.pdf",
      "data": "2026-10-08"
-    },
-    {
-     "titulo": "Edital nº 18 – Convocação de candidatos sub judice para o exame psicotécnico e para o envio de laudos neurológico e psiquiátrico",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/A69E2D80F9030FF2F2E4C3459C315ED5AFA613D69E829398DA9160CACEFFB42A.pdf",
-     "data": "2026-10-07"
-    },
-    {
-     "titulo": "Edital nº 17 – Resultado final na comprovação dos requisitos para a outorga de delegações; resultado final na avaliação biopsicossocial; resultado final no procedimento de heteroidentificação presencial (2ª etapa) dos candidatos que tiveram as fotos indeferidas na 1ª etapa; resultado final no procedimento de heteroidentificação complementar à autodeclaração para concorrer às serventias reservadas aos candidatos indígenas e quilombolas; e convocação para o exame psicotécnico e para o envio de laudos neurológico e psiquiátrico",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/8EF1E906548AFD40C5675C142FB5AA30226A6E9C00EE8CC5FB204C974DF47705.pdf",
-     "data": "2026-09-30"
     }
    ],
-   "total_documentos": 55,
-   "ultima_publicacao": "2026-12-17T18:25-03:00",
+   "total_documentos": 57,
+   "ultima_publicacao": "2026-12-18T10:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -13300,6 +13474,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital de convocação para o Teste de Aptidão Física (TAF) e aferição de altura",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-de-convocacao-taf-renato-luiz-moreira-de-sousa.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Convocação para a Avaliação Psicotécnica, Exame Médico e Perícia Médica",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/minuta-de-convocacao-renato-luiz-moreira-de-sousa.docx.pdf",
@@ -13382,16 +13562,10 @@
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/5a-retificacao-09.07.25.pdf",
      "data": "2025-07-09"
-    },
-    {
-     "titulo": "Resultado Preliminar da Perícia Médica na Medicina do Trabalho",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-pericia-medica-na-medicina-do-trabalho.pdf",
-     "data": "2025-07-03"
     }
    ],
-   "total_documentos": 73,
-   "ultima_publicacao": "2026-02-09T09:00-03:00",
+   "total_documentos": 74,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -15700,6 +15874,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpi_comunicado_inclusao_delegado-18.12.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Comunicação de fatos supervenientes - Investigação Social",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/modelo_comunicacao_fatos_supervenientes.pdf",
@@ -15782,16 +15962,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_pcpi_resultado_av_psicologica_subjudice_edital1.pdf",
      "data": "2026-12-02"
-    },
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_pcpi_delegado_av_psicologica_joacilia.pdf",
-     "data": "2026-11-11"
     }
    ],
-   "total_documentos": 94,
-   "ultima_publicacao": "2026-12-15T09:00-03:00",
+   "total_documentos": 95,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -16070,6 +16244,18 @@
     {
      "titulo": "Comunicado - Inclusão Sub judice",
      "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-agentes.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-18.12-delegado_.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub judice",
+     "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-17.12-delegado_.pdf",
      "data": "2026-12-17"
     },
@@ -16144,22 +16330,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-13.11.pdf",
      "data": "2026-11-13"
-    },
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_pcpr.pdf",
-     "data": "2026-11-11"
-    },
-    {
-     "titulo": "Comunicado - Inclusão Sub Judice",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/giovanni.pdf",
-     "data": "2026-10-20"
     }
    ],
-   "total_documentos": 48,
-   "ultima_publicacao": "2026-12-17T09:00-03:00",
+   "total_documentos": 50,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -17244,6 +17418,18 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Portaria nº 797/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-797-26-convoca-cfo.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Portaria nº 796/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-796-26-reconvoca-hanair.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Portaria nº 789/2026",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portariandeg-789-26-inclusao_cfo.pdf",
@@ -17320,22 +17506,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/03-edital-complementar-de-resultado-final-de-concurso-publico-de-candidado-aprovado-no-cfo-2025-candidata-hanair-assinado.pdf",
      "data": "2026-09-16"
-    },
-    {
-     "titulo": "Edital de Resultado Final de Investigação Social e da Vida Pregressa de Candidato Sub Judice",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/02-edital-de-resultado-final-de-investigacao-social-e-de-vida-pregressa-de-candidato-sub-judice-candidata-hanair-assinado.pdf",
-     "data": "2026-09-16"
-    },
-    {
-     "titulo": "Portaria nº 567/2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-567-26-elevacao.pdf",
-     "data": "2026-09-15"
     }
    ],
-   "total_documentos": 94,
-   "ultima_publicacao": "2026-12-17T09:00-03:00",
+   "total_documentos": 96,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -17371,6 +17545,12 @@
     }
    ],
    "documentos": [
+    {
+     "titulo": "Portaria nº 800/2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/27526558.pdf",
+     "data": "2026-12-18"
+    },
     {
      "titulo": "Portaria nº 791/2026",
      "tipo": "outro",
@@ -17454,16 +17634,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-742_eliminacoes_cfp_qppm.pdf",
      "data": "2026-12-02"
-    },
-    {
-     "titulo": "Edital de convocação de candidato sub judice para preenchimento do formulário de Investigação Social",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/01-edital-de-convocacao-para-preencher-formulario-da-investigacao-social-assinado-matheus-ferreira-carvalho.pdf",
-     "data": "2026-12-01"
     }
    ],
-   "total_documentos": 192,
-   "ultima_publicacao": "2026-12-17T09:00-03:00",
+   "total_documentos": 193,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -18960,6 +19134,18 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Retificação do Resultado Definitivo da Análise dos Pedidos de Atendimentos Especiais – Candidato Sub Judice",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-atendimentos-especiais-weslley-coelho.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Retificação dos Resultados Definitivos – Inclusão – Candidata Sub Judice",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-resultados-definitivos-inclusao-valeska-freitas-1.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "COMUNICADO",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-prorrogacao_check-in_abdi.pdf",
@@ -19036,22 +19222,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-pcd-indeferidos-1.pdf",
      "data": "2026-11-19"
-    },
-    {
-     "titulo": "Resultado preliminar de deferimento de inscrição na condição de pessoa com deficiência",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-pcd-deferidos-1.pdf",
-     "data": "2026-11-19"
-    },
-    {
-     "titulo": "Resultado preliminar de homologação de inscrição nas vagas destinadas às pessoas quilombolas",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-quilombolas-1.pdf",
-     "data": "2026-11-19"
     }
    ],
-   "total_documentos": 26,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 28,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -19356,6 +19530,12 @@
    ],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-resultado-pericia-jimmy-dionisio-dos-santos.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Especialista em Políticas Públicas e Gestão Governamental – EPPGG",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-de-especialista-em-politicas-publicas-e-gestao-governamental-modulo-3-mod03-tipo-1_0.pdf",
@@ -19438,16 +19618,10 @@
      "tipo": "gabarito",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sead_se-gabarito-preliminar_modulo-5.pdf",
      "data": "2026-03-20"
-    },
-    {
-     "titulo": "Especialista em Políticas Públicas e Gestão Governamental – EPPGG",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-de-especialista-em-politicas-publicas-e-gestao-governamental-modulo-5-mod05-tipo-1.pdf",
-     "data": "2026-03-20"
     }
    ],
-   "total_documentos": 76,
-   "ultima_publicacao": "2026-12-15T09:00-03:00",
+   "total_documentos": 77,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -23251,6 +23425,48 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Demanda de candidatos por vaga",
+     "tipo": "inscritos",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-definitivo-demanda-de-candidatos-por-vaga.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo dos pedidos de atendimento especial",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-definitivo-atendimento-especial.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição nas vagas destinadas aos candidatos quilombolas",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-definitivo-candidatos-quilombolas.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição nas vagas destinadas aos candidatos indígenas",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-definitivo-candidatos-indigenas.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição nas vagas destinadas aos candidatos negros",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-definitivo-candidatos-negros.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de deferimento de inscrição na condição de pessoa com deficiência",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-definitivo-pcd-deferido.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-resultado-definitivo-de-inscricao.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Resultado preliminar dos pedidos de atendimento especial",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap26-resultado-preliminar-atendimento-especial_0.pdf",
@@ -23297,40 +23513,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-resultado-definitivo-da-analise-dos-pedidos-de-isencao-deferido.pdf",
      "data": "2026-11-13"
-    },
-    {
-     "titulo": "2ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-tjap.pdf",
-     "data": "2026-11-13"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição (candidatos indeferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-resultado-preliminar-da-analise-dos-pedidos-de-isencao-indeferido.pdf",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição (candidatos deferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap-resultado-preliminar-da-analise-dos-pedidos-de-isencao-deferido.pdf",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "1ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-tjap_.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "Edital (retificado em 13/11/2026)",
-     "tipo": "edital_abertura",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap.versao-final.13.11.pdf",
-     "data": "2026-10-05"
     }
    ],
-   "total_documentos": 13,
-   "ultima_publicacao": "2026-12-03T09:00-03:00",
+   "total_documentos": 20,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -24035,6 +24221,18 @@
    ],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cumprimento-de-liminar-convocacao-prova-oral-issisnaiara-cristina-de-lima-assinado.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Relação dos candidatos por dia para a Prova Oral",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/relacao-dos-candidatos-por-dia-para-a-prova-oral.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Convocação da 4ª Etapa – Prova Oral",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-convocacao-prova-oral-assinado.pdf",
@@ -24111,22 +24309,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-informacoes-exames-medicos-psicotecnicos-heteroidentificacao-1-assinado.pdf",
      "data": "2026-10-29"
-    },
-    {
-     "titulo": "Convocação para a Inscrição Definitiva e Entrega dos Títulos",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-para-a-inscricao-definitiva-e-entrega-dos-titulos-1-2.pdf",
-     "data": "2026-10-28"
-    },
-    {
-     "titulo": "Resultado Definitivo da Prova Prática",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/-4547896-tjgo-resultado-definitivo-prova-pratica-2026-10-23.pdf",
-     "data": "2026-10-28"
     }
    ],
-   "total_documentos": 80,
-   "ultima_publicacao": "2026-12-17T09:00-03:00",
+   "total_documentos": 82,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -24303,6 +24489,18 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital Nº 24/2026 - Do resultado da Prova Oral",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-24.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Edital Nº 23/2026 – Do cumprimento de decisão judicial e divulgação das Notas de Sentenças",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-23.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Edital Nº 22/2026 – De divulgação do resultado do julgamento da Inscrição Definitiva, dos Exames Médicos e Psicotécnicos, da Sindicância e das orientações para a arguição da Prova Oral",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-22-2026.pdf",
@@ -24379,22 +24577,10 @@
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/publ-ed-14-2026-resultado-inscricao-definitiva-e-convocacao-exames-medicos.pdf",
      "data": "2026-10-01"
-    },
-    {
-     "titulo": "EDITAL Nº 13/2026 – De cumprimento de decisão judicial e convocacão para a Inscrição Definitiva (candidatos sub judice)",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/publ-ed-13-26-sub-judice.pdf",
-     "data": "2026-09-16"
-    },
-    {
-     "titulo": "Relação de exames de saúde a serem entregues durante a avaliação médica da Terceira Etapa",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/relacao-de-exames-de-saude.pdf",
-     "data": "2026-08-17"
     }
    ],
-   "total_documentos": 59,
-   "ultima_publicacao": "2026-12-10T09:00-03:00",
+   "total_documentos": 61,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25239,6 +25425,54 @@
    ],
    "documentos": [
     {
+     "titulo": "Demanda de candidatos por vaga",
+     "tipo": "inscritos",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-demanda-de-candidatos-por-vaga.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo dos pedidos de atendimento especial",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-atendimento-especial.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição nas vagas destinadas a quilombolas",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-candidatos-quilombolas.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição nas vagas destinadas às pessoas indígenas",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-candidatos-indigenas.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição nas vagas destinadas às pessoas pretas ou pardas",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-candidatos-negros.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de indeferimento de inscrição na condição de pessoa com deficiência",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-pcd-indeferido.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de deferimento de inscrição na condição de pessoa com deficiência",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-pcd-deferido.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Resultado definitivo de homologação de inscrição",
+     "tipo": "homologacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-homologacao-de-inscricao.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Resultado preliminar dos pedidos de atendimento especial",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-analise-dos-pedidos-de-atendimentos-especiais_4.pdf",
@@ -25279,58 +25513,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-homologacao-de-inscricoes_4.pdf",
      "data": "2026-12-03"
-    },
-    {
-     "titulo": "Resultado definitivo da análise dos pedidos de isenção da taxa de inscrição (candidatos indeferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-resultado-definitivo-da-analise-dos-pedidos-de-isencao-indeferido.pdf",
-     "data": "2026-11-18"
-    },
-    {
-     "titulo": "Resultado definitivo da análise dos pedidos de isenção da taxa de inscrição (candidatos deferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-resultado-definitivo-da-analise-dos-pedidos-de-isencao-deferido.pdf",
-     "data": "2026-11-18"
-    },
-    {
-     "titulo": "3ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/06.11-extrato-3a-retificacao-do-edital-tjpb.pdf",
-     "data": "2026-11-12"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição (candidatos indeferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-resultado-preliminar-da-analise-dos-pedidos-de-isencao-indeferido.pdf",
-     "data": "2026-11-05"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição (candidatos deferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-resultado-preliminar-da-analise-dos-pedidos-de-isencao-deferido.pdf",
-     "data": "2026-11-05"
-    },
-    {
-     "titulo": "2ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/29.10-extrato-2a-retificacao-do-edital-tjpb.pdf",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "1ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/extrato-1a-retificacao-do-edital-tjpb.pdf",
-     "data": "2026-10-26"
-    },
-    {
-     "titulo": "Edital (retificado em 12/11/2026)",
-     "tipo": "edital_abertura",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-tjpb_11.11.pdf",
-     "data": "2026-10-20"
     }
    ],
-   "total_documentos": 15,
-   "ultima_publicacao": "2026-12-03T09:00-03:00",
+   "total_documentos": 23,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -27810,6 +27996,12 @@
     {
      "titulo": "Inclusão sub judice",
      "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/trf5-comunicado-inclusao-sub-judice_davidson.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Inclusão sub judice",
+     "tipo": "outro",
      "url": "http://conhecimento.fgv.br/sites/default/files/concursos/inclusao-sub-judice.pdf",
      "data": "2026-12-17"
     },
@@ -27890,16 +28082,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/trf5-resultado-definitivo-de-pcd-deferido.pdf",
      "data": "2026-11-05"
-    },
-    {
-     "titulo": "Resultado definitivo de homologação de inscrição",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/trf5-resultado-definitivo-de-inscricao.pdf",
-     "data": "2026-11-05"
     }
    ],
-   "total_documentos": 31,
-   "ultima_publicacao": "2026-12-17T09:00-03:00",
+   "total_documentos": 32,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -28240,6 +28426,18 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Edital Enap nº 374, de 17 de dezembro de 2026: atualização da divulgação sub judice",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-374-de-17-de-dezembro-de-2026-edital-de-divulgacao-sub-judice.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Edital Enap n° 373, de 17 de dezembro de 2026: recomposição de vagas remanescentes e provimento de vagas adicionais",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-373-de-17-de-dezembro-de-2026.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Edital Enap nº 341, de 03 de dezembro de 2026: atualização da divulgação sub judice",
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-enap-no-341-de-03-de-dezembro-de-2026-atualizacao-da-divulgacao-sub-judice-1.pdf",
@@ -28316,22 +28514,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curriculos_reduzidos_cpnu2_quilombola-1.pdf",
      "data": "2026-07-22"
-    },
-    {
-     "titulo": "Resultado Definitivo da Classificação Final após a realização da Fase 5, Fase 6 e Segunda Etapa: Edital Enap nº 207, de 2 de julho de 2026",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_resultadodefinitivodaclassificacaofinal_fases5-6-e-2a-etapa_vf.pdf",
-     "data": "2026-07-03"
-    },
-    {
-     "titulo": "Anexo do Edital Enap nº 207, de 2 de julho de 2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/anexo-resultadodefinitivodaclassificacaofinal_fases5-6-e-2a-etapa-1-1.pdf",
-     "data": "2026-07-03"
     }
    ],
-   "total_documentos": 195,
-   "ultima_publicacao": "2026-12-04T09:00-03:00",
+   "total_documentos": 197,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
