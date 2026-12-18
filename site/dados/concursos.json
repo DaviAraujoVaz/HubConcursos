@@ -6234,6 +6234,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 8 – Retificação da remuneração e da jornada de trabalho referentes ao Cargo 1: Assistente em Saúde – Especialidade: Radiologia",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_26/arquivos/E0E80EDDC1807E3A05555F8F77AE729CFBF9E329928361365B4F49CD19CB7BD8.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Justificativas de alterações de gabarito",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_26/arquivos/D717FEE7D42BC7F71DDC471A8C531B76E77F6C8D42F653483C94F5A2755E4023.pdf",
@@ -6316,16 +6322,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_26/arquivos/7B698ED9651ECD47AE0749BD5DF7F332AE13527F99C702D40475202337523B2A.pdf",
      "data": "2026-12-08"
-    },
-    {
-     "titulo": "GABARITO DEFINITIVO – CONHECIMENTOS ESPECÍFICOS – CARGO 12",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_26/arquivos/8A5D752CD650E847867C8CF4EE4871076F4C3C12D1C79253A362C5E60F0BE811.pdf",
-     "data": "2026-12-08"
     }
    ],
-   "total_documentos": 57,
-   "ultima_publicacao": "2026-12-15T14:18-03:00",
+   "total_documentos": 58,
+   "ultima_publicacao": "2026-12-18T09:10-03:00",
    "primeiro_visto": null
   },
   {
@@ -6545,6 +6545,18 @@
    ],
    "documentos": [
     {
+     "titulo": "Relação final dos candidatos com a inscrição deferida para concorrer na condição de pessoa com deficiência",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_26/arquivos/4C7C7BAA34604A08757D6FA38A9CA98E3E7BEB027C0D54D37B8C56A990C99625.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "Relação final das candidatas com a solicitação de atendimento especializado como lactante deferida",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_26/arquivos/E2153A286E1570201117007D738B2513917FCC38A646C6F8A4CC82DD6EDBE257.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Relação provisória das candidatas com a solicitação de atendimento especializado como lactante deferida",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_26/arquivos/185C97B4FD5D87B77200F7479791567CE1EBFE486C8A91DDC7119DC0D9CDC859.pdf",
@@ -6611,8 +6623,8 @@
      "data": "2026-06-02"
     }
    ],
-   "total_documentos": 11,
-   "ultima_publicacao": "2026-12-01T10:00-03:00",
+   "total_documentos": 13,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -19276,6 +19288,34 @@
    "primeiro_visto": null
   },
   {
+   "id": "fgv:concursos/rfb26",
+   "titulo": "Concurso Público para a Receita Federal do Brasil",
+   "banca": "fgv",
+   "situacao": "andamento",
+   "esfera": "federal",
+   "areas": [
+    "Fiscal"
+   ],
+   "url": "https://conhecimento.fgv.br/concursos/rfb26",
+   "ano": 2026,
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "vagas": null,
+   "remuneracao_maxima": null,
+   "cargos": [],
+   "documentos": [
+    {
+     "titulo": "Edital",
+     "tipo": "edital_abertura",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+     "data": "2026-12-18"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
+   "primeiro_visto": "2026-12-18"
+  },
+  {
    "id": "fgv:concursos/seadap22",
    "titulo": "Concurso Público para a Secretaria de Estado da Administração - SEAD-AP",
    "banca": "fgv",
@@ -31260,6 +31300,18 @@
    ],
    "documentos": [
     {
+     "titulo": "DJE 18.12.2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-adm-4179.pmd_.pdf",
+     "data": "2026-12-18"
+    },
+    {
+     "titulo": "DJE 17.12.2026",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-adm-4178.pmd_.pdf",
+     "data": "2026-12-18"
+    },
+    {
      "titulo": "Convocação para a Avaliação Biopsicossocial (Sub Judice)",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-biopsicossocial-subjudice-pedrogustavosarnadas.pdf",
@@ -31336,22 +31388,10 @@
      "tipo": "outro",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-16.11.2026.pdf",
      "data": "2026-11-16"
-    },
-    {
-     "titulo": "DJE 13.11.2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-13.11.2026.pdf",
-     "data": "2026-11-13"
-    },
-    {
-     "titulo": "DJE 12.11.2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dje-12.11.2026.pdf",
-     "data": "2026-11-12"
     }
    ],
-   "total_documentos": 85,
-   "ultima_publicacao": "2026-12-16T09:00-03:00",
+   "total_documentos": 87,
+   "ultima_publicacao": "2026-12-18T09:00-03:00",
    "primeiro_visto": null
   },
   {
