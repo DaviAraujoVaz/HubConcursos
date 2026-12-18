@@ -28338,6 +28338,18 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado definitivo da análise dos pedidos de isenção da taxa de inscrição (candidatos indeferidos)",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/crp-definitivo-isencao-indeferida.pdf",
+     "data": "2026-12-17"
+    },
+    {
+     "titulo": "Resultado definitivo da análise dos pedidos de isenção da taxa de inscrição (candidatos deferidos)",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/crp-definitivo-isencao-deferida.pdf",
+     "data": "2026-12-17"
+    },
+    {
      "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição (candidatos indeferidos)",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/crp-resultado-preliminar-de-isencao-indeferidos.pdf",
@@ -28374,8 +28386,8 @@
      "data": "2026-11-12"
     }
    ],
-   "total_documentos": 6,
-   "ultima_publicacao": "2026-12-03T09:00-03:00",
+   "total_documentos": 8,
+   "ultima_publicacao": "2026-12-17T09:00-03:00",
    "primeiro_visto": "2026-11-12"
   },
   {
