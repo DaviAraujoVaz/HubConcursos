@@ -31246,6 +31246,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Comunicado Oficial FGV",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-oficial-fgv-aprovado-huem-direx-1.pdf",
+     "data": "2026-12-20"
+    },
+    {
      "titulo": "Resultado definitivo dos pedidos de atendimento especial",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rm-resultado-definitivo-da-analise-dos-pedidos-de-atendimentos-especiais.pdf",
@@ -31328,16 +31334,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rm-resultado-preliminar-de-homologacao-de-inscricoes.pdf",
      "data": "2026-11-27"
-    },
-    {
-     "titulo": "Cronograma previsto (atualizado em 27/11/2026)",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cronograma-ativ-huem-res-med-e-res-multi_at.pdf",
-     "data": "2026-11-05"
     }
    ],
-   "total_documentos": 22,
-   "ultima_publicacao": "2026-12-08T09:00-03:00",
+   "total_documentos": 23,
+   "ultima_publicacao": "2026-12-20T09:00-03:00",
    "primeiro_visto": null
   },
   {
