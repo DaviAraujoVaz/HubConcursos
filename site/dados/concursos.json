@@ -16242,6 +16242,18 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/_comunicado-pcpr-docx-3.pdf",
+     "data": "2026-12-19"
+    },
+    {
+     "titulo": "Comunicado - Inclusão Sub judice",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-19.12-delegado-3.pdf",
+     "data": "2026-12-19"
+    },
+    {
      "titulo": "Comunicado - Inclusão Sub judice",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-agentes.pdf",
@@ -16318,22 +16330,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpr2026-resultado-prova-objetiva_reprocessamento-v2.pdf",
      "data": "2026-11-13"
-    },
-    {
-     "titulo": "Gabarito Oficial Definitivo da Prova Objetiva",
-     "tipo": "gabarito",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritos-definitivos-v3.pdf",
-     "data": "2026-11-13"
-    },
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-pcpr-13.11.pdf",
-     "data": "2026-11-13"
     }
    ],
-   "total_documentos": 50,
-   "ultima_publicacao": "2026-12-18T09:00-03:00",
+   "total_documentos": 52,
+   "ultima_publicacao": "2026-12-19T09:00-03:00",
    "primeiro_visto": null
   },
   {
