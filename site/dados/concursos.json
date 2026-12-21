@@ -729,6 +729,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 15 – Retificação da data constante do subitem 2.1.6.1 do Edital nº 14",
+     "tipo": "retificacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/0083A30C8276540860470181EE2703E9A760739BF4DF9493B3D40A2D7D77029D.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Edital nº 14 - Informações sobre o link para matrícula no Curso de Formação – terceira turma, bem como os procedimentos e prazos para envio (via upload) da documentação",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/0FAF37088959A814EC9697A78610CB82ED6DF85C60F8B802C37E30D3632DE73C.pdf",
@@ -811,16 +817,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/Gab_Definitivo_063_ANEEL_CF_001_01.pdf",
      "data": "2025-05-12"
-    },
-    {
-     "titulo": "Edital nº 7 – Resultado final do Curso de Formação",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/Ed_7_2025_ANEEL_Res_final_CFP.pdf",
-     "data": "2025-05-12"
     }
    ],
-   "total_documentos": 24,
-   "ultima_publicacao": "2026-12-14T10:15-03:00",
+   "total_documentos": 25,
+   "ultima_publicacao": "2026-12-21T10:00-03:00",
    "primeiro_visto": "2026-12-14"
   },
   {
@@ -1119,6 +1119,67 @@
    "total_documentos": 136,
    "ultima_publicacao": "2026-12-14T15:55-03:00",
    "primeiro_visto": "2026-12-12"
+  },
+  {
+   "id": "cebraspe:ANPD_26",
+   "titulo": "ANPD 26",
+   "banca": "cebraspe",
+   "situacao": "previsto",
+   "esfera": "",
+   "areas": [
+    "Jurídica",
+    "Regulação",
+    "TI"
+   ],
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "ano": 2026,
+   "inscricoes_inicio": "2026-12-28T00:00-03:00",
+   "inscricoes_fim": "2027-01-25T18:00-03:00",
+   "vagas": 50,
+   "remuneracao_maxima": 17726.42,
+   "cargos": [
+    {
+     "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DADOS E REGULAÇÃO",
+     "remuneracao": 17726.42,
+     "areas": [
+      "Regulação"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DIREITO",
+     "remuneracao": 17726.42,
+     "areas": [
+      "Jurídica",
+      "Regulação"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: QUALQUER FORMAÇÃO",
+     "remuneracao": 17726.42,
+     "areas": [
+      "Regulação"
+     ]
+    },
+    {
+     "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: TECNOLOGIA DA INFORMAÇÃO",
+     "remuneracao": 17726.42,
+     "areas": [
+      "Regulação",
+      "TI"
+     ]
+    }
+   ],
+   "documentos": [
+    {
+     "titulo": "Edital nº 1 – Abertura",
+     "tipo": "edital_abertura",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf",
+     "data": "2026-12-21"
+    }
+   ],
+   "total_documentos": 1,
+   "ultima_publicacao": "2026-12-21T12:00-03:00",
+   "primeiro_visto": "2026-12-21"
   },
   {
    "id": "cebraspe:ANSA_26",
@@ -5965,6 +6026,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 7 – Resultado final na prova discursiva, convocação para a avaliação biopsicossocial dos candidatos que solicitaram concorrer às vagas reservadas às pessoas com deficiência e a convocação para o procedimento de verificação da veracidade da autodeclaração dos candidatos negros, indígenas e quilombolas",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/754EE3477E264D7DE7B1AE7C530E76E654307EBDA99D022E424A779768D89F88.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Justificativas de alterações de gabarito",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/88414D23CEFC9360B72D5B73574F77C727069DB06286345F4B2E3D55C743E8B4.pdf",
@@ -6047,16 +6114,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/66351A078EED5691B2F5CEEB1CE2627E84F1DE6EEE95B9F0790B2C290AC61D7D.pdf",
      "data": "2026-11-25"
-    },
-    {
-     "titulo": "Edital nº 6 - Resultado final nas provas objetivas e o resultado provisório na prova discursiva",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/0E50029B082C5AA272D50390135EB89530037AAB26B8F4C76AD289A9B91D8826.pdf",
-     "data": "2026-11-25"
     }
    ],
-   "total_documentos": 45,
-   "ultima_publicacao": "2026-12-02T12:15-03:00",
+   "total_documentos": 46,
+   "ultima_publicacao": "2026-12-21T11:42-03:00",
    "primeiro_visto": null
   },
   {
@@ -9089,6 +9150,12 @@
    ],
    "documentos": [
     {
+     "titulo": "3ª Retificação",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-3-inb.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Relação de candidatos por cargo e localidade",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/inb_inscricoes-definitivas-quantidade-de-inscritos.pdf",
@@ -9171,16 +9238,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-negros-pretos-e-pardos.pdf",
      "data": "2026-11-27"
-    },
-    {
-     "titulo": "Resultado preliminar de homologação de inscrição",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-de-homologacao-de-inscricoes_5.pdf",
-     "data": "2026-11-27"
     }
    ],
-   "total_documentos": 23,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 24,
+   "ultima_publicacao": "2026-12-21T09:00-03:00",
    "primeiro_visto": "2026-11-06"
   },
   {
@@ -17576,9 +17637,9 @@
      "data": "2026-12-10"
     },
     {
-     "titulo": "Portaria nº 765/2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-765-26_exoneracao_paulo_natanael.pdf",
+     "titulo": "Portaria nº 765/2026 (retificado em 21/12/2026)",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-765-26_exoneracao_paulo_natanael_removed-1.pdf",
      "data": "2026-12-09"
     },
     {
@@ -17618,9 +17679,9 @@
      "data": "2026-12-03"
     },
     {
-     "titulo": "Portaria nº 744/2026",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-744_convocacao_subjudice_cfp_qppm.pdf",
+     "titulo": "Portaria nº 744/2026 (retificado em 21/12/2026)",
+     "tipo": "retificacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-no-744_convocacao_subjudice_cfp_qppm_removed.pdf",
      "data": "2026-12-02"
     },
     {

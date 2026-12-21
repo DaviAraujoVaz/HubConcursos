@@ -714,6 +714,34 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-21T12:27-03:00",
+  "cargos": [
+   {
+    "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DADOS E REGULAÇÃO",
+    "remuneracao": "17726.42",
+    "numero": 1
+   },
+   {
+    "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DIREITO",
+    "remuneracao": "17726.42",
+    "numero": 2
+   },
+   {
+    "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: QUALQUER FORMAÇÃO",
+    "remuneracao": "17726.42",
+    "numero": 3
+   },
+   {
+    "nome": "ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: TECNOLOGIA DA INFORMAÇÃO",
+    "remuneracao": "17726.42",
+    "numero": 4
+   }
+  ],
+  "remuneracao_unica": "17726.42",
+  "erro": ""
+ },
  "https://cdn.cebraspe.org.br/concursos/ANSA_26/arquivos/3397F1DCADDD2BA46D4E3964782E9C6A14823842D931D58D0CD74549B2D689A9.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
@@ -9814,6 +9842,29 @@
  "https://conhecimento.fgv.br/sites/default/files/concursos/minuta-edital-inb-2026-versao-final-retificado-2.pdf": {
   "versao": 7,
   "lido_em": "2026-11-11T16:37-03:00",
+  "cargos": [
+   {
+    "nome": "Administrador",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Engenheiro de Segurança do Trabalho",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Técnico Técnico em Radioproteção",
+    "remuneracao": null,
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/minuta-edital-inb-2026-versao-final-retificado-3.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-21T12:27-03:00",
   "cargos": [
    {
     "nome": "Administrador",
