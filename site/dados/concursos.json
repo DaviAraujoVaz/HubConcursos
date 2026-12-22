@@ -357,6 +357,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 7 – Reabertura do período de período para que o candidato possa visualizar as razões de sua não qualificação como pessoa com deficiência no procedimento de análise documental para a caracterização da deficiência; interpor recurso contra o resultado provisório no procedimento de análise documental para a caracterização da deficiência",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/BC85D38196871F3D9A18F92E1A2A90438141EEF928E1D64199D7729BCA4AC521.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "CURRÍCULOS DOS INTEGRANTES DA COMISSÃO RECURSAL, CONFORME EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 99/2026, E SUAS ALTERAÇÕES",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/CA74D27E521A8F203A646E40E1446C579B0CE6B4B247111B47034F33C6D94259.pdf",
@@ -439,16 +445,10 @@
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/7DFE8D8152D4A1760A5BE334D561E8107B7ADF82F97E779926BE71C951628E80.pdf",
      "data": "2026-11-05"
-    },
-    {
-     "titulo": "Comunicado - Consulta individual e interposição de recursos",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/79C6C401A7648781BB164232433DDC87F2031330938D90F928DE5CDD693DD457.pdf",
-     "data": "2026-10-27"
     }
    ],
-   "total_documentos": 22,
-   "ultima_publicacao": "2026-12-15T10:46-03:00",
+   "total_documentos": 23,
+   "ultima_publicacao": "2026-12-21T20:30-03:00",
    "primeiro_visto": null
   },
   {
@@ -1026,6 +1026,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 22 – Convocação para a segunda etapa – curso de formação – segunda turma (segunda chamada)",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/E642CC31FB9A7F9B105AE500029966F5EA54C10154C2E900501AC9F0670819B4.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Edital nº 21 – Convocação para a segunda etapa – curso de formação (segunda turma)",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/9FB02A546A68E6CC11B8A43825AC547344F2953274DE91EA114387B38B6EEB3A.pdf",
@@ -1108,16 +1114,10 @@
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Ed_14_ANM_24_Res_final_tit_final_primeira_etapa.pdf",
      "data": "2025-06-11"
-    },
-    {
-     "titulo": "Edital nº 13 – Resultado provisório na avaliação de títulos",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Ed_13_ANM_24_Res_prov_tit.pdf",
-     "data": "2025-05-28"
     }
    ],
-   "total_documentos": 136,
-   "ultima_publicacao": "2026-12-14T15:55-03:00",
+   "total_documentos": 137,
+   "ultima_publicacao": "2026-12-21T16:05-03:00",
    "primeiro_visto": "2026-12-12"
   },
   {
@@ -5728,6 +5728,30 @@
    ],
    "documentos": [
     {
+     "titulo": "PROVA DISCURSIVA – CARGOS DE 1 A 5",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/8A6A3EDD3C9C1C40E61469AD25F4702C946839A1FD0CC85695227699F78A0AE0.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "PROVA DISCURSIVA – CARGOS 6 E 7",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/36174540F5B7C93D3F61D9F24A641567759BE22200587F979EC87674B96B76DD.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "PADRÃO PRELIMINAR DE RESPOSTA – PROVA DISCURSIVA – CARGOS DE 1 A 5",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/8AFBEB51A025E8A986C20A2EF85A730BF9FD9249CEF32C613AC845901A9D59B6.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "PADRÃO PRELIMINAR DE RESPOSTA – PROVA DISCURSIVA – CARGOS 6 E 7",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/3D546EED32FE9FE54653D7BB6A59D31000C0BEC6C716AA372E4D5120140214E7.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Quantitativo de inscritos por sistema de concorrência",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/17DE3B4848D75DD1619C189D76061240957101F24E999D1FE89A16DA11AAF226.pdf",
@@ -5782,8 +5806,8 @@
      "data": "2026-07-21"
     }
    ],
-   "total_documentos": 9,
-   "ultima_publicacao": "2026-12-11T15:30-03:00",
+   "total_documentos": 13,
+   "ultima_publicacao": "2026-12-21T19:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -7695,6 +7719,18 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 35 – Normas de realização da prova oral",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/0E87DF6E916CDF37119102E2BFE5E7F4ACF3C196F0732A41DBFB2DEDB2D5E3B1.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "Comunicado - Prorrogação do prazo para enviar, via upload, imagens legíveis da documentação referente à comprovação dos requisitos para a outorga de delegações — inscrição definitiva — e à avaliação de títulos",
+     "tipo": "comunicado",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/5D8D12EAA81AF413DA767DB7EDE08B5E2C290CF1ED86924406EFC6B599BA284F.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Edital nº 34 - resultado final na prova escrita e prática, a convocação para upload dos documentos da outorga de delegações, para a avaliação de títulos e para o desempate de notas; a convocação para a avaliação biopsicossocial dos candidatos que solicitaram concorrer como pessoa com deficiência; a relação de candidatos que tiveram as fotos deferidas na 1ª etapa do procedimento de heteroidentificação e a convocação dos candidatos indeferidos na 1ª etapa para a realização do procedimento de heteroidentificação presencial (2ª etapa)",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/4D436770269BCA9E04BED71CFC987603E07835FF3D040DBA9ED64B5265F3BEED.pdf",
@@ -7771,22 +7807,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/B803C0415E15BB9D01D87E43F76099BAEA608098684340C37DCD0C1A1C896498.pdf",
      "data": "2026-10-01"
-    },
-    {
-     "titulo": "Edital nº 28 - Resultado final na prova objetiva de seleção, os gabaritos oficiais definitivos e a convocação para a prova escrita e prática",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/968BCEC724DAEC0D5EE918A02F365625E9DA8C943069A384363963BB419B34C3.pdf",
-     "data": "2026-10-01"
-    },
-    {
-     "titulo": "PROVA OBJETIVA DE SELEÇÃO - PROVIMENTO",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/E8790E73E144A9BDAF6B0FC269782453E9217B3E5CBF4C89F3B67E91D228EED5.pdf",
-     "data": "2026-09-11"
     }
    ],
-   "total_documentos": 41,
-   "ultima_publicacao": "2026-12-17T15:37-03:00",
+   "total_documentos": 43,
+   "ultima_publicacao": "2026-12-21T17:55-03:00",
    "primeiro_visto": null
   },
   {
@@ -12478,6 +12502,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Edital de Convocação para a Heteroidentificação Presencial - Candidato Sub judice",
+     "tipo": "convocacao",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-ebserh-hetero-negro-adm-subjudice-21122026.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Resultado Final de Aprovados Retificado - Candidatos Sub Judice",
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserh-administrativa-sub-judice.pdf",
@@ -12560,16 +12590,10 @@
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/area-administrativa-ebserh-13-11-2025.pdf",
      "data": "2025-11-14"
-    },
-    {
-     "titulo": "Resultado Final de Aprovados Retificado - Candidatos Sub Judice",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/area-administrativa-ebserh-10-11-2025.pdf",
-     "data": "2025-11-10"
     }
    ],
-   "total_documentos": 143,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
+   "total_documentos": 144,
+   "ultima_publicacao": "2026-12-21T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -19195,6 +19219,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Comunicado oficial",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_reaplicacao_abdi.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Retificação do Resultado Definitivo da Análise dos Pedidos de Atendimentos Especiais – Candidato Sub Judice",
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-atendimentos-especiais-weslley-coelho.pdf",
@@ -19277,16 +19307,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-analise-dos-pedidos-de-atendimentos-especiais-1.pdf",
      "data": "2026-11-19"
-    },
-    {
-     "titulo": "Resultado preliminar de indeferimento de inscrição na condição de pessoa com deficiência",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-pcd-indeferidos-1.pdf",
-     "data": "2026-11-19"
     }
    ],
-   "total_documentos": 28,
-   "ultima_publicacao": "2026-12-18T09:00-03:00",
+   "total_documentos": 29,
+   "ultima_publicacao": "2026-12-21T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -25528,9 +25552,9 @@
      "data": "2026-12-18"
     },
     {
-     "titulo": "Resultado definitivo de homologação de inscrição",
+     "titulo": "Resultado definitivo de homologação de inscrição (retificado em 21/12/2026)",
      "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-homologacao-de-inscricao.pdf",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpb-definitivo-homologacao-de-inscricao-retificado.pdf",
      "data": "2026-12-18"
     },
     {
@@ -31419,6 +31443,48 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva",
+     "tipo": "gabarito",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/huem-2026-gabaritos-para-publicacao_res_multi.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "Enfermagem",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rmulpf001-residencia-multiprofissional-enfermagem-rmulpf001-tipo-1.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "Farmácia",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rmulpf002-residencia-multiprofissional-farmacia-rmulpf002-tipo-1.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "Fisioterapia",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rmulpf003-residencia-multiprofissional-fisioterapia-rmulpf003-tipo-1.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "Fonoaudiologia",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rmulpf006-residencia-multiprofissional-fonoaudiologia-rmulpf006-tipo-1.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "Nutrição",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rmulpf004-residencia-multiprofissional-nutricao-rmulpf004-tipo-1.pdf",
+     "data": "2026-12-21"
+    },
+    {
+     "titulo": "Serviço Social",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rmulpf005-residencia-multiprofissional-servico-social-rmulpf005-tipo-1.pdf",
+     "data": "2026-12-21"
+    },
+    {
      "titulo": "Resultado definitivo dos pedidos de atendimento especial",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/multi-resultado-definitivo-da-analise-dos-pedidos-de-atendimentos-especiais.pdf",
@@ -31465,46 +31531,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-da-analise-dos-pedidos-de-isencao-residencia-multi-indeferido.pdf",
      "data": "2026-11-05"
-    },
-    {
-     "titulo": "Resultado definitivo da análise dos pedidos de isenção da taxa de inscrição (candidatos deferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-da-analise-dos-pedidos-de-isencao-residencia-multi-deferido.pdf",
-     "data": "2026-11-05"
-    },
-    {
-     "titulo": "2ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-de-edital-2-huem-coremu-2026-2027.pdf",
-     "data": "2026-11-05"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição (candidatos indeferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-analise-dos-pedidos-de-isencao-indeferido-1.pdf",
-     "data": "2026-10-23"
-    },
-    {
-     "titulo": "Resultado preliminar da análise dos pedidos de isenção da taxa de inscrição (candidatos deferidos)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-analise-dos-pedidos-de-isencao-deferido-1.pdf",
-     "data": "2026-10-23"
-    },
-    {
-     "titulo": "1 ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao-de-edital-1-huem-coremu-2026-2027-16.10.pdf",
-     "data": "2026-10-21"
-    },
-    {
-     "titulo": "Edital (retificado em 05/11/2026)",
-     "tipo": "edital_abertura",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-coremu-huem-no-01-processo-2027-retificado2.pdf",
-     "data": "2026-09-24"
     }
    ],
-   "total_documentos": 14,
-   "ultima_publicacao": "2026-12-08T09:00-03:00",
+   "total_documentos": 21,
+   "ultima_publicacao": "2026-12-21T09:00-03:00",
    "primeiro_visto": null
   },
   {
