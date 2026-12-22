@@ -9667,6 +9667,24 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_retificado-em-22.12.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-22T20:09-03:00",
+  "cargos": [
+   {
+    "nome": "Professor Educação Infantil – Zona Rural e Zona Urbana",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Psicólogo",
+    "remuneracao": null,
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
  "https://conhecimento.fgv.br/sites/default/files/concursos/edital_sp_aguas_versao-final-revisao-comissao-retificacao-1-17.12.26.pdf": {
   "versao": 7,
   "lido_em": "2026-12-17T19:07-03:00",
