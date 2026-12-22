@@ -4880,6 +4880,30 @@
    ],
    "documentos": [
     {
+     "titulo": "Portaria DIREN-ANP/PF Nº 815, DE 16 DE DEZEMBRO DE 2026 - Homologação do resultado final de aprovados no LXIII CURSO DE FORMAÇÃO PROFISSIONAL DE AGENTE DE POLÍCIA FEDERAL (página 4)",
+     "tipo": "homologacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/049BB30C51EAC0C8856E43AC57CB9DA52F9B2498E72E68943654F469A07476CE.pdf",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Portaria DIREN-ANP/PF Nº 815, DE 16 DE DEZEMBRO DE 2026 - Homologação do resultado final de aprovados no LXIII CURSO DE FORMAÇÃO PROFISSIONAL DE AGENTE DE POLÍCIA FEDERAL (página 3)",
+     "tipo": "homologacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/32F56D2BCDC1F94A290751DFAA16316C23F98EFBDF9CCFD6906BD602DC4C7B2C.pdf",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Portaria DIREN-ANP/PF Nº 815, DE 16 DE DEZEMBRO DE 2026 - Homologação do resultado final de aprovados no LXIII CURSO DE FORMAÇÃO PROFISSIONAL DE AGENTE DE POLÍCIA FEDERAL (página 2)",
+     "tipo": "homologacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/B501079A3BA495962CF3D9535F89D3996AC7D7F2791DF9FA76D127876335DAB6.pdf",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Portaria DIREN-ANP/PF Nº 815, DE 16 DE DEZEMBRO DE 2026 - Homologação do resultado final de aprovados no LXIII CURSO DE FORMAÇÃO PROFISSIONAL DE AGENTE DE POLÍCIA FEDERAL (página 1)",
+     "tipo": "homologacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/BF4F84FACBD885FD278879E451B9F2DC11DB2D591966D470F417FA355D7CE166.pdf",
+     "data": "2026-12-22"
+    },
+    {
      "titulo": "Edital nº 50 - Resultado final na avaliação psicológica, somente para o cargo de Agente de Polícia Federal",
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/CAB45F5977C38F50BAE9533739239B63256E0763D594E230FB000E63BFD98996.pdf",
@@ -4944,34 +4968,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/4FAF96137BB5E45C1BCFF5FA486AE037D5F7EF6B7537BD1E1A33DD85F25232D5.pdf",
      "data": "2026-08-31"
-    },
-    {
-     "titulo": "Edital nº 44 - Convocação, em terceira chamada, para matrícula no Curso de Formação Profissional – segunda turma, somente para o cargo de Agente de Polícia Federal",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/ABCC378DC243DF33F95D5D3D042EFCA85E84ED5BAC2CB30B1B31D4FC4042643E.pdf",
-     "data": "2026-08-28"
-    },
-    {
-     "titulo": "Edital nº 43 - Convocação, em segunda chamada, para matrícula no Curso de Formação Profissional – segunda turma, somente para o cargo de Agente de Polícia Federal",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/6881C09BA6AA385382C32C81E6294746D6314E9D2B0F8D892A56AC250BB23C08.pdf",
-     "data": "2026-08-17"
-    },
-    {
-     "titulo": "Edital nº 42 - Resultado final na avaliação psicológica, exceto para o cargo de Agente de Polícia Federal",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/1E0F81E52D8CA55FFE17F71A63942AE959826ADC24AD0366D07B2027C98D4F3D.pdf",
-     "data": "2026-08-07"
-    },
-    {
-     "titulo": "Edital nº 4 – Convocação de candidatos sub judice para matrícula no CFP e para a atualização da Ficha de Informações Confidenciais – FIC, referentes aos concursos públicos regidos pelo Edital nº 1/2012 – DGP/DPF, de 14 de março de 2012, e suas alterações, e pelo Edital nº 1 – DGP/PF, de 15 de janeiro de 2021.",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/3183068855B20D8A63585E5BF28624A662F922E1791FE6948C68763A4713C13C.pdf",
-     "data": "2026-08-05"
     }
    ],
-   "total_documentos": 156,
-   "ultima_publicacao": "2026-12-04T09:10-03:00",
+   "total_documentos": 160,
+   "ultima_publicacao": "2026-12-22T10:50-03:00",
    "primeiro_visto": null
   },
   {
@@ -5562,6 +5562,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 46 – Resultado provisório na prova oral",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/E295C2F15B08E8A1A6EEFFC5F1BF8499BDF12E99B5055047FF94523D7216F15C.pdf",
+     "data": "2026-12-22"
+    },
+    {
      "titulo": "PROVA ORAL",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/539DC690DD2D5E1E0460604E54508FCF52FAA3B40DDC9DD88E352A05AA194767.pdf",
@@ -5644,16 +5650,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/D5650E06FF8A37573BF626E8D3F8205B50E4DADDB9ACF6D97F1C0277F6EC7F21.pdf",
      "data": "2026-07-24"
-    },
-    {
-     "titulo": "GABARITO DEFINITIVO - PROVA PREAMBULAR (OBJETIVA)",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/1BE27D4EA11F046AAA86501155F9A0AC9B37440CEC17AFA0FD69121A61D21C10.pdf",
-     "data": "2026-07-17"
     }
    ],
-   "total_documentos": 24,
-   "ultima_publicacao": "2026-12-08T18:30-03:00",
+   "total_documentos": 25,
+   "ultima_publicacao": "2026-12-22T10:40-03:00",
    "primeiro_visto": null
   },
   {
@@ -7497,6 +7497,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 31 – SUSPENSÃO do concurso público",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/68920C9DC3E34F255EF6C7D7DE370FD37220D6FE5B44F0B9AC05144DF2199532.pdf",
+     "data": "2026-12-22"
+    },
+    {
      "titulo": "Edital nº 30 – Exclusão da condição de sub judice de candidata constante do Edital nº 25 – TJBA NOTÁRIOS, de 16 de novembro de 2026 e do Edital nº 26 – TJBA NOTÁRIOS, de 2 de dezembro de 2026, passando a vigorar como candidata regular",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/1DCD81F9ABC1F815F596049A6600A0B408FC4875B91E67EDC537928AB513FC44.pdf",
@@ -7579,16 +7585,10 @@
      "tipo": "edital_abertura",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/FF0F2E3433AF527E81486DD8B21C94E0B4230E9D55EE2F3F4C0EB9B16A482302.pdf",
      "data": "2026-10-13"
-    },
-    {
-     "titulo": "Edital nº 19 - Resultado final na comprovação dos requisitos para a outorga de delegações, divulgado por meio do subitem 1.1.1.1 do Edital nº 17, bem como a convocação de candidato sub judice para o exame psicotécnico e para o envio de laudos neurológico e psiquiátrico",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/62F18AA1F5DEB2A193B9DBC5A8325A10076D19400446DF468F069DC0B95DDBE1.pdf",
-     "data": "2026-10-08"
     }
    ],
-   "total_documentos": 57,
-   "ultima_publicacao": "2026-12-18T10:00-03:00",
+   "total_documentos": 58,
+   "ultima_publicacao": "2026-12-22T10:25-03:00",
    "primeiro_visto": null
   },
   {
