@@ -34,6 +34,48 @@
    ],
    "documentos": [
     {
+     "titulo": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVA",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/99A9A4BA6B23E88B6302609B912BF983DBC3DD3BB4B04E928B3C166256F06325.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/FF27DA938232C62025AEA5303928B1EF7A9E87E423044C609B23866FBF0C4C0C.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/06A1665EA5A05F5C023ED37F49C5BADEDDDCF236BC8ABB9E50F5853014760AD3.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/3F25A3E8551B14AC4E6C3BA7DCD62AEC54E663ECBEA1CDCEA5AB8AED57D91F4E.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/C94C1D002B4034AC7C36872EF24E19221B9D1F81ADA9DBD17977D1CE5DE7D457.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/EFADB340F8AF5690A3BAC62E239254F1D8A32D0EFB19D7B4B468629868A993FC.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/41FAC34AE25050830BD6F4EBEFC6FCABC0FB39689405A5DA9F3057687BF47000.pdf",
+     "data": "2026-12-23"
+    },
+    {
      "titulo": "PROVA DISCURSIVA – CARGO 1",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/B7B16231A5D8F91CA4A2BCE6C2C5B1E123A7AC9FB854E4A0E6FBC8D193C8475D.pdf",
@@ -80,46 +122,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/D0E4261D08E28645EC7344DD145452C0112262C816B9FE5CDA2568DD514776D1.pdf",
      "data": "2026-11-23"
-    },
-    {
-     "titulo": "Relação provisória dos candidatas que tiveram a solicitação de atendimento especializado para lactantes deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/13BD77A0B48626AFB68426B041B89F0207A3EF4A603F6A2C76089B2399747ADD.pdf",
-     "data": "2026-11-05"
-    },
-    {
-     "titulo": "Relação provisória dos candidatos com a inscrição deferida para concorrer às vagas reservadas às pessoas com deficiência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/489413FE9884B74BB357A6046EF45ADBD8D69ABB25B5B8957378E061A5B5FEC4.pdf",
-     "data": "2026-11-05"
-    },
-    {
-     "titulo": "Edital nº 3 - Resultado final na isenção",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/A9A9D2EBEBD3C9D477D8E605921EDE0A2479F9CCBBF6DD124FA1BB30395692EC.pdf",
-     "data": "2026-10-20"
-    },
-    {
-     "titulo": "Edital nº 2 - Relação provisória dos candidatos com a solicitação de isenção da taxa de inscrição deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/C6B8155110788FC0EF8B160793EA26CFC342B6B5A561D4461C0A3A2C17F9C97E.pdf",
-     "data": "2026-10-05"
-    },
-    {
-     "titulo": "Respostas às impugnações, conforme estabelecido no subitem 1.5 do Edital nº 1 - ADEAL",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/3E3C4900613E9E9FC571EF17CE4B64DEFF5D67149F87419BBD978853F08F6EC2.pdf",
-     "data": "2026-09-14"
-    },
-    {
-     "titulo": "Edital nº 1 – Abertura",
-     "tipo": "edital_abertura",
-     "url": "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/B77102106228ED45E12CC18C9A22A1E3B2230241E995BF594F69AE88A34D1AF1.pdf",
-     "data": "2026-08-24"
     }
    ],
-   "total_documentos": 14,
-   "ultima_publicacao": "2026-12-15T19:00-03:00",
+   "total_documentos": 21,
+   "ultima_publicacao": "2026-12-23T19:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -5454,6 +5460,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 10 - Resultado provisório na avaliação de saúde, o resultado provisório na avaliação biopsicossocial e o resultado provisório no procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/4DFD1B322E24350C19171D1B0E85AEACAB15062458CC4F07CB448DD6B1507D1F.pdf",
+     "data": "2026-12-23"
+    },
+    {
      "titulo": "Comunicado – Edital de resultado provisório na avaliação de saúde, de resultado provisório na avaliação biopsicossocial dos candidatos que solicitaram concorrer às vagas reservadas às pessoas com deficiência e de resultado provisório no procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros",
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/54156FC235176C2056C866931EDAAE6241C5F46DBD84E6E47AD873362CF96681.pdf",
@@ -5536,16 +5548,10 @@
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/533184F95C22B028E01DA8B4E49749BD052E9F42D76B4CCEF2F28E7191CE8CC5.pdf",
      "data": "2026-10-02"
-    },
-    {
-     "titulo": "Edital nº 7 – Locais e horários",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/8515D055B73C244F8F23383A100743FB9D36B08954BFDDF2A1BF0A565D774346.pdf",
-     "data": "2026-09-30"
     }
    ],
-   "total_documentos": 28,
-   "ultima_publicacao": "2026-12-22T19:00-03:00",
+   "total_documentos": 29,
+   "ultima_publicacao": "2026-12-23T14:50-03:00",
    "primeiro_visto": null
   },
   {
@@ -5740,86 +5746,98 @@
    ],
    "documentos": [
     {
-     "titulo": "PROVA DISCURSIVA – CARGOS DE 1 A 5",
+     "titulo": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVA – CARGOS DE NÍVEL SUPERIOR",
      "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/8A6A3EDD3C9C1C40E61469AD25F4702C946839A1FD0CC85695227699F78A0AE0.pdf",
-     "data": "2026-12-21"
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/CE16A39B989F83D8E83BC788C35F268ECE24230532D4CD21EACE3C93BF166224.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "PROVA DISCURSIVA – CARGOS 6 E 7",
+     "titulo": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVA – CARGOS DE NÍVEL MÉDIO",
      "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/36174540F5B7C93D3F61D9F24A641567759BE22200587F979EC87674B96B76DD.pdf",
-     "data": "2026-12-21"
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/D01F05C05148E1EAB7901A422506B1E25FC8A1F1109FFDB2BE87A753939B7E29.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "PADRÃO PRELIMINAR DE RESPOSTA – PROVA DISCURSIVA – CARGOS DE 1 A 5",
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS GERAIS PARA OS CARGOS 1, 3, 4 E 5",
      "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/8AFBEB51A025E8A986C20A2EF85A730BF9FD9249CEF32C613AC845901A9D59B6.pdf",
-     "data": "2026-12-21"
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/7B5CE9A9ACF96C28DAE66DB360BA2E1ED6387DFE514F2CB4C18B6A2920C72C62.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "PADRÃO PRELIMINAR DE RESPOSTA – PROVA DISCURSIVA – CARGOS 6 E 7",
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS GERAIS PARA O CARGO 2",
      "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/3D546EED32FE9FE54653D7BB6A59D31000C0BEC6C716AA372E4D5120140214E7.pdf",
-     "data": "2026-12-21"
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/9746E1BE15B89B812C3BE3F57A2B35865F9EAC47C2D83D1D0067CFFA834A80CB.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Quantitativo de inscritos por sistema de concorrência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/17DE3B4848D75DD1619C189D76061240957101F24E999D1FE89A16DA11AAF226.pdf",
-     "data": "2026-12-11"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS GERAIS PARA OS CARGOS 6 E 7",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/61AFAFB76E7AD0DC770B43132B616D034E0B5E28B9549AD70591EE272DCA7000.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Edital nº 4 - Locais de aplicação das provas objetivas e da prova discursiva",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/9A9EE6200C0A3F307BFDF8A9EF803B7C0F1D4E5111A749591E2414064456CBDB.pdf",
-     "data": "2026-12-04"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/20827996E5CCF2D9D37B70CF68A73E5EDDC1CDF4FC956CD0FF0BA796DF13B893.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Edital nº 3 - Retificação da descrição sumária das atividades do cargo de Especialista à Assistência Penitenciária – Direito",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/CFE9F75DBE8B4B76E508533DE453B2F6B29C0F85C63701308800F66FA6352F7B.pdf",
-     "data": "2026-11-27"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/29074B041CA5AE1222315AB50347B7AB7C219CE81D0930E7302FDD94007D4D29.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Relação final dos candidatos com a inscrição deferida para concorrer às vagas reservadas às pessoas com deficiência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/7B3BA122202CBB56C76F5CAE785E8BB3247E88E5839B05BD70F7253BBFF2D0B4.pdf",
-     "data": "2026-11-19"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/6140BB891F71CC5BBBBB99571BCFE44316486DFC8E9CD672A090ACF12AAE67DA.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Relação provisória dos candidatos com a inscrição deferida para concorrer às vagas reservadas às pessoas com deficiência",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/4D1CDD87DC4DCDA5F1F14F2C5B18B1373112D25CA7BC3D30546C852F39EE0769.pdf",
-     "data": "2026-11-03"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/9D9C23655F39A3BB78C2B3D333B9D0B41D91DB71ED1FB8034E31467D0F7F4165.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Comunicado – Indisponibilidade de Documento de Arrecadação de Receitas Estaduais (DARE)",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/7ECD82AE8F764C3B4FF373BB8160939646443232E98BC53AAC09D72B8BE400D9.pdf",
-     "data": "2026-08-05"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/156CAD06D25A75DD9E05093FEC491C2BDCA4652878AA0AD898941D828DF33A58.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Edital nº 2 - Retificação da jornada de trabalho dos cargos de Especialista à Assistência Penitenciária, divulgada por meio do subitem 2.1 do Edital nº 1 – SEAP/MA – Especialista e Assistente, de 21 de julho de 2026",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/9DFDCAB67DB82CE5AB324AEF5B18BB26B19C44EC7B577623BC6407A713D61615.pdf",
-     "data": "2026-07-30"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/81A92B6DBD48EB8A7AEB42B9B88FFD75C7F3E878927B9FAA493A2CABF63DFBBA.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Edital nº 1 – Abertura, conforme retificações",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/2AD9FF6E260C6445CF3D832A7DE4E5609F4E8E685A47BEE53AED429DF3BD9DFF.pdf",
-     "data": "2026-07-21"
+     "titulo": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS – CARGO 7",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/94077FAD471FFACD5405D3C0B04EFDF83791D810D802C70FA69A3F0C21F58FF3.pdf",
+     "data": "2026-12-23"
     },
     {
-     "titulo": "Edital nº 1 - Abertura",
-     "tipo": "edital_abertura",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/2E00582C96F52C181E4CE8AB71EF3F3DAD375257C7DAE2511DC3451733E334A4.pdf",
-     "data": "2026-07-21"
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS GERAIS PARA OS CARGOS 1, 3, 4 E 5",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/2C532FE25F0CB509336BB875145B9D62DEAF5CAFEC75F9D4ED81F3CE6202F206.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS GERAIS PARA O CARGO 2",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/B12057F10AAD3699C6C17EE463DA5C776BE310F96B2CF3D0E9412474C5DD4F90.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "GABARITO PRELIMINAR – CONHECIMENTOS GERAIS PARA OS CARGOS 6 E 7",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/8AD48F2096B94FBEF631749F03015476230FFB054857C471F5A0E695031FD773.pdf",
+     "data": "2026-12-23"
     }
    ],
-   "total_documentos": 13,
-   "ultima_publicacao": "2026-12-21T19:00-03:00",
+   "total_documentos": 35,
+   "ultima_publicacao": "2026-12-23T19:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -7386,6 +7404,30 @@
    ],
    "documentos": [
     {
+     "titulo": "GABARITO DEFINITIVO - PROVA OBJETIVA (P1)",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/0B030FC69DF68A39654131F6435A1015B1067F616357E80E335DD2EFFBAD494D.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "GABARITO DEFINITIVO - PROVA OBJETIVA (P2)",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/9B9968C4D6D888A4FE7C182CA1BD31517EEBA071E61D1FECC01AE6A8DFC6483F.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "GABARITO DEFINITIVO - PROVA OBJETIVA (P3)",
+     "tipo": "gabarito",
+     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/CB590A36D53770009557DF5200F989E5FF38CFDAC8CA35F9DEEF63D38C812F53.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Edital nº 4 – Resultado provisório nas provas objetivas",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/604591D73CF19B1EEBD29075D60781EA80AB672CEA2FA85D0487CBBEFD5DD4F9.pdf",
+     "data": "2026-12-23"
+    },
+    {
      "titulo": "PROVA DISCURSIVA (P4)",
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/EB57267927052959482506C24E09BFD4D70E8D2400B34CA98E27EE83BAF5CB43.pdf",
@@ -7450,34 +7492,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/F70726AD73D9C7F224A8E0C544B3319B67B33D79DA5AC18535D710BB43D7D7FA.pdf",
      "data": "2026-10-29"
-    },
-    {
-     "titulo": "Comunicado - Prorrogação do prazo para interposição de recurso contra o indeferimento da inscrição e envio de documentos",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/69746990F13A769980B604F1F62D796BA5673E6D790C3D51E125FD179BEAD698.pdf",
-     "data": "2026-10-16"
-    },
-    {
-     "titulo": "Comunicado – Envio de documentação complementar à comprovação de que a sua inscrição possa ser deferida e retificação da relação provisória dos candidatos com a inscrição deferida",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/3FB457A3F427066638F6D2FBD1D822AE16C1893E3A252D38BDE88BB81EB9CB36.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "Relação provisória dos candidatos com a inscrição deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/14A91C7E00BCDC7401387FFAB7AB2723D557702081977EA9692651AD50E76BA1.pdf",
-     "data": "2026-10-09"
-    },
-    {
-     "titulo": "Edital nº 2 - Retificação da alínea “a” do subitem 10.1 do Edital nº 1, bem como a renumeração de tópicos de Direito Previdenciário, constantes dos conhecimentos específicos ao cargo",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/5CB46AAAA40D34A100FD4FC47162F1A1DE432F92456E8098F2FB11523DBA7876.pdf",
-     "data": "2026-07-30"
     }
    ],
-   "total_documentos": 18,
-   "ultima_publicacao": "2026-11-24T19:00-03:00",
+   "total_documentos": 22,
+   "ultima_publicacao": "2026-12-23T11:43-03:00",
    "primeiro_visto": null
   },
   {
@@ -7731,6 +7749,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado do sorteio da ordem de arguição da prova oral",
+     "tipo": "resultado",
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/62EDE6F0524C3A22387B592F1620724330083826699B4DE67D59BB5C59B70CB3.pdf",
+     "data": "2026-12-23"
+    },
+    {
      "titulo": "Edital nº 35 – Normas de realização da prova oral",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/0E87DF6E916CDF37119102E2BFE5E7F4ACF3C196F0732A41DBFB2DEDB2D5E3B1.pdf",
@@ -7813,16 +7837,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/AC049C45E817444A5C57213E5850F5D6B78D57B4D6F4AE912D60F0FE472AFE2B.pdf",
      "data": "2026-10-01"
-    },
-    {
-     "titulo": "GABARITO DEFINITIVO - PROVA OBJETIVA DE SELEÇÃO - REMOÇÃO",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS/arquivos/B803C0415E15BB9D01D87E43F76099BAEA608098684340C37DCD0C1A1C896498.pdf",
-     "data": "2026-10-01"
     }
    ],
-   "total_documentos": 43,
-   "ultima_publicacao": "2026-12-21T17:55-03:00",
+   "total_documentos": 44,
+   "ultima_publicacao": "2026-12-23T18:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -9807,308 +9825,6 @@
    "primeiro_visto": null
   },
   {
-   "id": "fgv:concursos/alerj2025/1",
-   "titulo": "Concurso Público para a Assembleia Legislativa do Estado do Rio de Janeiro (ALERJ) - Especialista Legislativo",
-   "banca": "fgv",
-   "situacao": "andamento",
-   "esfera": "estadual",
-   "areas": [
-    "Administrativa",
-    "Comunicação",
-    "Legislativo",
-    "Saúde"
-   ],
-   "url": "https://conhecimento.fgv.br/concursos/alerj2025/1",
-   "ano": 2025,
-   "inscricoes_inicio": null,
-   "inscricoes_fim": null,
-   "vagas": null,
-   "remuneracao_maxima": null,
-   "cargos": [
-    {
-     "nome": "Especialista Legislativo – Nível IV Assistência Social",
-     "remuneracao": null,
-     "areas": [
-      "Saúde"
-     ]
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Saúde (Enfermagem)",
-     "remuneracao": null,
-     "areas": [
-      "Saúde"
-     ]
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Medicina",
-     "remuneracao": null,
-     "areas": []
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Controle Interno e Auditoria",
-     "remuneracao": null,
-     "areas": []
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Relações Públicas (Institucionais)",
-     "remuneracao": null,
-     "areas": [
-      "Comunicação"
-     ]
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Comunicação Social",
-     "remuneracao": null,
-     "areas": [
-      "Comunicação"
-     ]
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Elaboração Legislativa",
-     "remuneracao": null,
-     "areas": []
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Recursos Humanos",
-     "remuneracao": null,
-     "areas": []
-    },
-    {
-     "nome": "Especialista Legislativo – Nível IV Orçamento e Finanças",
-     "remuneracao": null,
-     "areas": []
-    },
-    {
-     "nome": "Especialista Administração",
-     "remuneracao": null,
-     "areas": [
-      "Administrativa"
-     ]
-    },
-    {
-     "nome": "Legislativo – Nível IV Geral Especialista Legislativo –…",
-     "remuneracao": null,
-     "areas": []
-    }
-   ],
-   "documentos": [
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-alerj-11.12.pdf",
-     "data": "2026-12-11"
-    },
-    {
-     "titulo": "Resultado Preliminar da Perícia Médica",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-pericia-medica_alerj.pdf",
-     "data": "2026-12-09"
-    },
-    {
-     "titulo": "Edital de convocação para Perícia Médica",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-pericia-medica-alerj.pdf",
-     "data": "2026-11-11"
-    },
-    {
-     "titulo": "3ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/3-retificacao-alerj-especialista-legislativo.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "Resultado Definitivo da Heteroidentificação dos Candidatos Indígenas",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/alerj-especialista-resultado-indigenas_0.pdf",
-     "data": "2026-07-08"
-    },
-    {
-     "titulo": "Resultado Definitivo da Heteroidentificação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/alerj-especialista-resultado-definitivo-heteroidentificacao.pdf",
-     "data": "2026-07-08"
-    },
-    {
-     "titulo": "Resultado Preliminar da Heteroidentificação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/alerj-especialista-resultado-preliminar-heteroidentificacao.pdf",
-     "data": "2026-06-12"
-    },
-    {
-     "titulo": "Resultado da Heteroidentificação dos Candidatos Indígenas",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/alerj-especialista-resultado-indigenas.pdf",
-     "data": "2026-06-12"
-    },
-    {
-     "titulo": "Edital de Convocação para a Heteroidentificação – Especialista Legislativo - Nível III (atualizado em 19/05/2026)",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-heteroidentificacao-especialista-nivel-iii_0.pdf",
-     "data": "2026-05-18"
-    },
-    {
-     "titulo": "Edital de Convocação para a Heteroidentificação",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-heteroidentificacao-especialista-1.pdf",
-     "data": "2026-05-14"
-    },
-    {
-     "titulo": "Resultado Definitivo da Prova Discursiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/415_alerj-resultado-definitivo-prova-discursiva-2026-05-07.pdf",
-     "data": "2026-05-08"
-    },
-    {
-     "titulo": "Resultado Preliminar da Prova Discursiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/415_alerj-resultado-discursiva-preliminar.pdf",
-     "data": "2026-04-14"
-    },
-    {
-     "titulo": "Resultado da Prova Objetiva Após Recursos",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/415_alerj-especialista-resultado-objetiva-definitivo-2026-03-05_0.pdf",
-     "data": "2026-03-26"
-    },
-    {
-     "titulo": "Resultado da Prova Objetiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/415_alerj-especialista-resultado-objetiva-definitivo-2026-03-05.pdf",
-     "data": "2026-03-06"
-    },
-    {
-     "titulo": "Gabarito Oficial Definitivo da Prova Objetiva",
-     "tipo": "gabarito",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/especialista-alerj-gabarito-definitivo.pdf",
-     "data": "2026-03-06"
-    }
-   ],
-   "total_documentos": 70,
-   "ultima_publicacao": "2026-12-11T09:00-03:00",
-   "primeiro_visto": null
-  },
-  {
-   "id": "fgv:concursos/alerj2025/2",
-   "titulo": "Concurso Público para a Assembleia Legislativa do Estado do Rio de Janeiro (ALERJ) - Procurador Legislativo",
-   "banca": "fgv",
-   "situacao": "andamento",
-   "esfera": "estadual",
-   "areas": [
-    "Jurídica",
-    "Legislativo"
-   ],
-   "url": "https://conhecimento.fgv.br/concursos/alerj2025/2",
-   "ano": 2025,
-   "inscricoes_inicio": null,
-   "inscricoes_fim": null,
-   "vagas": null,
-   "remuneracao_maxima": 44008.52,
-   "cargos": [
-    {
-     "nome": "Procurador Legislativo",
-     "remuneracao": null,
-     "areas": [
-      "Jurídica"
-     ]
-    }
-   ],
-   "documentos": [
-    {
-     "titulo": "Resultado Definitivo da Avaliação de Títulos",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/424-alerj-procurador_resultado-definitivo-titulos-2026-07-30.pdf",
-     "data": "2026-08-10"
-    },
-    {
-     "titulo": "Resultado Definitivo da Prova Oral",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/424-alerj-procurador_resultado-definitivo-prova-oral-2026-08-05.pdf",
-     "data": "2026-08-07"
-    },
-    {
-     "titulo": "Resultado Preliminar da Prova Oral",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/424_alerj-procurador-resultado-preliminar-prova-oral-2026-07-20.pdf",
-     "data": "2026-07-22"
-    },
-    {
-     "titulo": "Resultado Preliminar da Avaliação de Títulos",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/424-alerj-procurador_resultado-preliminar-titulos-2026-07-06.pdf",
-     "data": "2026-07-17"
-    },
-    {
-     "titulo": "COMUNICADO - Banca Examinadora Prova Oral",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-alerj-banca-examinadora_1107.pdf",
-     "data": "2026-07-11"
-    },
-    {
-     "titulo": "Resultado Definitivo da Heteroidentificação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/alerj-procurador-resultado-definitivo-heteroidentificacao.pdf",
-     "data": "2026-07-08"
-    },
-    {
-     "titulo": "Convocação para Avaliação de Títulos",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-av-titulos-procurador.pdf",
-     "data": "2026-06-12"
-    },
-    {
-     "titulo": "Convocação para Prova Oral (retificado em 19/06/2026)",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-prova-oral-retificada_0.pdf",
-     "data": "2026-06-12"
-    },
-    {
-     "titulo": "Resultado Preliminar da Heteroidentificação",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/alerj-procurador-resultado-preliminar-heteroidentificacao.pdf",
-     "data": "2026-06-12"
-    },
-    {
-     "titulo": "Resultado Definitivo da Prova Discursiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/424_alerj-procurador-resultado-definitivo-prova-discursiva.pdf",
-     "data": "2026-06-09"
-    },
-    {
-     "titulo": "Procurador Legislativo",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/procurador-legislativo-2-cns401-tipo-1.pdf",
-     "data": "2026-05-19"
-    },
-    {
-     "titulo": "Resultado Preliminar da Prova Discursiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/424_alerj-procurador-resultado-preliminar-prova-discursiva.pdf",
-     "data": "2026-05-15"
-    },
-    {
-     "titulo": "Edital de Convocação para a Heteroidentificação",
-     "tipo": "convocacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao-heteroidentificacao-procurador_0.pdf",
-     "data": "2026-05-14"
-    },
-    {
-     "titulo": "Resultado da Prova Objetiva Após Recursos",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/424_alerj-procurador-resultado-definitivo-prova-objetiva-2026-03-05_0.pdf",
-     "data": "2026-03-20"
-    },
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-material-consulta-regimento-interno-alerj.pdf",
-     "data": "2026-03-18"
-    }
-   ],
-   "total_documentos": 42,
-   "ultima_publicacao": "2026-08-10T09:00-03:00",
-   "primeiro_visto": null
-  },
-  {
    "id": "fgv:concursos/alero25",
    "titulo": "Concurso Público para a Assembleia Legislativa do Estado de Rondônia",
    "banca": "fgv",
@@ -11686,6 +11402,30 @@
    ],
    "documentos": [
     {
+     "titulo": "Resultado Preliminar da Confirmação Complementar à Autodeclaração para Pessoas Pretas e Pardas",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dataprev26-resultado-preliminar-confirmacao-complementar-a-autodeclaracao-para-pessoas-pretas-e-pardas.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Resultado Preliminar da Verificação Documental Complementar para Pessoas Indígenas",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dataprev26-resultado-preliminar-verificacao-documental-complementar-para-pessoas-indigenas.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Resultado Preliminar da Verificação Documental Complementar para Pessoas Quilombolas",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dataprev26-resultado-preliminar-verificacao-documental-complementar-para-pessoas-quilombolas.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Resultado Preliminar da Avaliação Biopsicossocial",
+     "tipo": "resultado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dataprev26-resultado-preliminar-avaliacao-biopsicossocial.pdf",
+     "data": "2026-12-23"
+    },
+    {
      "titulo": "Edital de convocação para a reaplicação do procedimento de verificação documental complementar para Pessoas Quilombolas na cidade de Salvador/BA",
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/14.12-edital-de-convocacao-quilombola-reaplicacao-003.pdf",
@@ -11750,34 +11490,10 @@
      "tipo": "convocacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-edital_convocacao-avaliacao-biopsicossocial-dataprev.pdf",
      "data": "2026-11-18"
-    },
-    {
-     "titulo": "Resultado da Prova Objetiva (atualizado em 04/12/2026)",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/01_objetiva_definitivo_ampla-dataprev.pdf",
-     "data": "2026-11-18"
-    },
-    {
-     "titulo": "2ª Retificação",
-     "tipo": "retificacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/extrato-2a-retificacao-tac-e-avaliacoes.pdf",
-     "data": "2026-11-04"
-    },
-    {
-     "titulo": "Gabarito Oficial Preliminar da Prova Objetiva",
-     "tipo": "gabarito",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/dataprev2026-gabaritos-para-publicacao.pdf",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "ANALISTA DE PROCESSAMENTO",
-     "tipo": "outro",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-processamento-cns013-tipo-1.pdf",
-     "data": "2026-10-13"
     }
    ],
-   "total_documentos": 79,
-   "ultima_publicacao": "2026-12-14T09:00-03:00",
+   "total_documentos": 83,
+   "ultima_publicacao": "2026-12-23T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -15522,6 +15238,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-oj-henrique-freire-hostalacio-leonel-delegado-2024.pdf",
+     "data": "2026-12-23"
+    },
+    {
      "titulo": "Aviso nº 494/DRS/ACADEPOL/PCMG/2026 de 22/10/2026 - Classificação Atualizada dos Candidatos Aprovados em decorrência de ordens judiciais",
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/494-26-classificacao-atualizada-delegado-de-policia-substituto-22-10-2026.pdf",
@@ -15604,16 +15326,10 @@
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-decisao-judicial-definitivo-av-psic-e-preliminar-titulos-vinicius-augusto-ribeiro-caldas-delegado-2024-1.pdf",
      "data": "2026-07-02"
-    },
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-classificacao-eliel-martins-campos-concurso-delegado.pdf",
-     "data": "2026-06-17"
     }
    ],
-   "total_documentos": 118,
-   "ultima_publicacao": "2026-10-22T09:00-03:00",
+   "total_documentos": 119,
+   "ultima_publicacao": "2026-12-23T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -16339,6 +16055,12 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "Prova Discursiva - Delegado de Polícia",
+     "tipo": "outro",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns401-delegado-de-policia-cns401-tipo-1.pdf",
+     "data": "2026-12-23"
+    },
+    {
      "titulo": "COMUNICADO",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/_comunicado-pcpr-docx-3.pdf",
@@ -16421,16 +16143,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpr2026-resultado-definitivo-prova-objetiva.pdf",
      "data": "2026-11-27"
-    },
-    {
-     "titulo": "Resultado Preliminar da Prova Objetiva",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpr2026-resultado-prova-objetiva_reprocessamento-v2.pdf",
-     "data": "2026-11-13"
     }
    ],
-   "total_documentos": 52,
-   "ultima_publicacao": "2026-12-19T09:00-03:00",
+   "total_documentos": 53,
+   "ultima_publicacao": "2026-12-23T09:00-03:00",
    "primeiro_visto": null
   },
   {
