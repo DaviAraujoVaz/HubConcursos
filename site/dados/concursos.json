@@ -18953,7 +18953,13 @@
    "cargos": [],
    "documentos": [
     {
-     "titulo": "Comunicado oficial",
+     "titulo": "Comunicado Oficial",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-oficial-reaplicacao-da-prova-objetiva-pss-abdi.pdf",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Comunicado Oficial",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_reaplicacao_abdi.pdf",
      "data": "2026-12-21"
@@ -19035,16 +19041,10 @@
      "tipo": "homologacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-definitivo-de-homologacao.pdf",
      "data": "2026-12-02"
-    },
-    {
-     "titulo": "Resultado preliminar dos pedidos de atendimento especial",
-     "tipo": "resultado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/resultado-preliminar-da-analise-dos-pedidos-de-atendimentos-especiais-1.pdf",
-     "data": "2026-11-19"
     }
    ],
-   "total_documentos": 29,
-   "ultima_publicacao": "2026-12-21T09:00-03:00",
+   "total_documentos": 30,
+   "ultima_publicacao": "2026-12-23T09:00-03:00",
    "primeiro_visto": null
   },
   {
