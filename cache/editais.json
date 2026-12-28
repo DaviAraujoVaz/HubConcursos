@@ -5329,6 +5329,44 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-28T19:30-03:00",
+  "cargos": [
+   {
+    "nome": "Supervisão Brasília",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "São Paulo",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Política Econômica Brasília",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Inteligência de Dados Brasília",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Rio de Janeiro",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Segurança Cibernética Brasília",
+    "remuneracao": null,
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
  "https://conhecimento.fgv.br/sites/default/files/concursos/edital-cage-rs-retificado-3-26.11.2024-1.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
@@ -8668,6 +8706,49 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-2-retificacao.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-28T19:30-03:00",
+  "cargos": [
+   {
+    "nome": "Jornada",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Cidade de Lotação Vagas AC PcD N/I/Q Requisitos Auxiliar Administrativo Curitiba (Sede)",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Foz do Iguaçu",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Fiscal Cascavel",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Técnico em Informática Curitiba (Sede)",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Analista de Conteúdo e IA Curitiba (Sede)",
+    "remuneracao": null,
+    "numero": null
+   },
+   {
+    "nome": "Tecnólogo em Gestão de Recursos Humanos ou Administração de Empresas ou Psicologia ou Ciências Contábeis…",
+    "remuneracao": null,
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
  "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-dataprev.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
@@ -8943,6 +9024,19 @@
    },
    {
     "nome": "Matemática",
+    "remuneracao": null,
+    "numero": null
+   }
+  ],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
+ "https://conhecimento.fgv.br/sites/default/files/concursos/edital-tecnico_bcn-2026.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-28T19:30-03:00",
+  "cargos": [
+   {
+    "nome": "Técnico do Banco Central do Brasil Suporte Técnico Administrativo",
     "remuneracao": null,
     "numero": null
    }
