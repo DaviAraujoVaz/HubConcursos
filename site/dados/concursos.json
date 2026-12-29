@@ -363,6 +363,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 8 - Resultado final dos procedimentos de heteroidentificação, verificação documental de indígenas e quilombolas e caracterização da deficiência, e convocação para a avaliação de títulos",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/C7D7C1F96DF74E2514572B06443D3E8D486424535EDD7A89F372C977C493252C.pdf",
+     "data": "2026-12-29"
+    },
+    {
      "titulo": "Edital nº 7 – Reabertura do período de período para que o candidato possa visualizar as razões de sua não qualificação como pessoa com deficiência no procedimento de análise documental para a caracterização da deficiência; interpor recurso contra o resultado provisório no procedimento de análise documental para a caracterização da deficiência",
      "tipo": "resultado",
      "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/BC85D38196871F3D9A18F92E1A2A90438141EEF928E1D64199D7729BCA4AC521.pdf",
@@ -445,16 +451,10 @@
      "tipo": "comunicado",
      "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/16B7ADD4A44EDC031CAF7FABA525D60E642E563FCFC40A5954E2DDF60C985FE4.pdf",
      "data": "2026-11-27"
-    },
-    {
-     "titulo": "Comunicado - Prorrogação de links de consulta e recurso",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/7DFE8D8152D4A1760A5BE334D561E8107B7ADF82F97E779926BE71C951628E80.pdf",
-     "data": "2026-11-05"
     }
    ],
-   "total_documentos": 23,
-   "ultima_publicacao": "2026-12-21T20:30-03:00",
+   "total_documentos": 24,
+   "ultima_publicacao": "2026-12-29T16:50-03:00",
    "primeiro_visto": null
   },
   {
@@ -475,73 +475,73 @@
    "remuneracao_maxima": 17348.37,
    "cargos": [
     {
-     "nome": "ASSISTENTE DE GESTÃO",
+     "nome": "Assistente de Gestão",
      "remuneracao": 5000.0,
      "areas": []
     },
     {
-     "nome": "ASSISTENTE SOCIAL",
+     "nome": "Assistente Social",
      "remuneracao": 3750.0,
      "areas": [
       "Saúde"
      ]
     },
     {
-     "nome": "ENFERMEIRO",
+     "nome": "Enfermeiro",
      "remuneracao": 7500.0,
      "areas": [
       "Saúde"
      ]
     },
     {
-     "nome": "MEDIADOR INTERCULTURAL",
+     "nome": "Mediador Intercultural",
      "remuneracao": 4500.0,
      "areas": []
     },
     {
-     "nome": "MÉDICO",
+     "nome": "Médico",
      "remuneracao": 17348.37,
      "areas": [
       "Saúde"
      ]
     },
     {
-     "nome": "NUTRICIONISTA",
+     "nome": "Nutricionista",
      "remuneracao": 6500.0,
      "areas": [
       "Saúde"
      ]
     },
     {
-     "nome": "PSICÓLOGO",
+     "nome": "Psicólogo",
      "remuneracao": 7500.0,
      "areas": [
       "Saúde"
      ]
     },
     {
-     "nome": "TÉCNICO DE ENFERMAGEM",
+     "nome": "Técnico de Enfermagem",
      "remuneracao": 3300.0,
      "areas": [
       "Saúde"
      ]
     },
     {
-     "nome": "TÉCNICO DE ENFERMAGEM – VACINAÇÃO",
+     "nome": "Técnico de Enfermagem – Vacinação",
      "remuneracao": 3300.0,
      "areas": [
       "Saúde"
      ]
     },
     {
-     "nome": "AUXILIAR ADMINISTRATIVO",
+     "nome": "Auxiliar Administrativo",
      "remuneracao": 3000.0,
      "areas": [
       "Administrativa"
      ]
     },
     {
-     "nome": "MOTORISTA",
+     "nome": "Motorista",
      "remuneracao": 2000.0,
      "areas": []
     }
@@ -5143,6 +5143,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 19 – Consulta aos locais de aplicação das provas objetivas e da prova discursiva",
+     "tipo": "outro",
+     "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/20497320A7593A842E9CB7B8D9E84A4276FBBF8697480304A61737B190C0BE4B.pdf",
+     "data": "2026-12-29"
+    },
+    {
      "titulo": "Relação final de candidatas que tiveram a solicitação de atendimento especializado para lactantes deferida, referente ao período de reabertura das solicitações",
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/A218383D7EDB6500A10953F0DD80FC9F136C532C7BFB9355935E90B2CA404EF6.pdf",
@@ -5225,16 +5231,10 @@
      "tipo": "outro",
      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/167577446295BD000328B30F117163FEA9F3BEFC57A464474A72122A80E00B88.pdf",
      "data": "2026-07-21"
-    },
-    {
-     "titulo": "Relação provisória de candidatas que tiveram a solicitação de atendimento especializado para lactantes deferida",
-     "tipo": "outro",
-     "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/146B46D8F44969A547F2AD2DE6604ED39675A665BCDB1009C419DF7A445426C0.pdf",
-     "data": "2026-07-09"
     }
    ],
-   "total_documentos": 27,
-   "ultima_publicacao": "2026-11-24T10:00-03:00",
+   "total_documentos": 28,
+   "ultima_publicacao": "2026-12-29T10:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -6080,6 +6080,12 @@
    ],
    "documentos": [
     {
+     "titulo": "Edital nº 8 – Torna sem efeito a convocação para a avaliação biopsicossocial dos candidatos que solicitaram concorrer às vagas reservadas às pessoas com deficiência e a convocação para o procedimento de verificação da veracidade da autodeclaração dos candidatos negros, indígenas e quilombolas",
+     "tipo": "convocacao",
+     "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/3467C2A9CC2B61572E446DFE1E0319A8CA01EA3ED458C2654980CDB881500286.pdf",
+     "data": "2026-12-29"
+    },
+    {
      "titulo": "Edital nº 7 – Resultado final na prova discursiva, convocação para a avaliação biopsicossocial dos candidatos que solicitaram concorrer às vagas reservadas às pessoas com deficiência e a convocação para o procedimento de verificação da veracidade da autodeclaração dos candidatos negros, indígenas e quilombolas",
      "tipo": "convocacao",
      "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/754EE3477E264D7DE7B1AE7C530E76E654307EBDA99D022E424A779768D89F88.pdf",
@@ -6162,16 +6168,10 @@
      "tipo": "gabarito",
      "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/60832A535374DFB585C84C1B99A0026F3365E8552B4A9DA947FC74455E331CEB.pdf",
      "data": "2026-11-25"
-    },
-    {
-     "titulo": "GABARITO DEFINITIVO – CONHECIMENTOS ESPECÍFICOS – DISCIPLINA 12",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/66351A078EED5691B2F5CEEB1CE2627E84F1DE6EEE95B9F0790B2C290AC61D7D.pdf",
-     "data": "2026-11-25"
     }
    ],
-   "total_documentos": 46,
-   "ultima_publicacao": "2026-12-21T11:42-03:00",
+   "total_documentos": 47,
+   "ultima_publicacao": "2026-12-29T10:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -7255,127 +7255,6 @@
    ],
    "total_documentos": 34,
    "ultima_publicacao": "2026-11-06T10:18-03:00",
-   "primeiro_visto": null
-  },
-  {
-   "id": "cebraspe:TCU_25_AUFC",
-   "titulo": "TCU 25 AUFC",
-   "banca": "cebraspe",
-   "situacao": "andamento",
-   "esfera": "federal",
-   "areas": [
-    "Controle",
-    "TI"
-   ],
-   "url": "https://www.cebraspe.org.br/concursos/TCU_25_AUFC",
-   "ano": 2025,
-   "inscricoes_inicio": "2025-10-30T00:00-03:00",
-   "inscricoes_fim": "2025-12-03T18:00-03:00",
-   "vagas": 20,
-   "remuneracao_maxima": 26159.01,
-   "cargos": [
-    {
-     "nome": "AUDITOR FEDERAL DE CONTROLE EXTERNO – ÁREA DE CONTROLE EXTERNO / ORIENTAÇÃO: AUDITORIA DE TECNOLOGIA DA INFORMAÇÃO",
-     "remuneracao": 26159.01,
-     "areas": [
-      "TI"
-     ]
-    }
-   ],
-   "documentos": [
-    {
-     "titulo": "Edital nº 21 – Resultado final no Programa de Formação (segunda turma) e o resultado final no concurso",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/1F006E2F32B1521055B87F9531DD72BB42F6A34B6DFEF885C730AD54DC106A4C.pdf",
-     "data": "2026-12-17"
-    },
-    {
-     "titulo": "Edital nº 20 – Relação dos candidatos com a matrícula homologada no Programa de Formação (segunda turma)",
-     "tipo": "homologacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/5C63DD1C8ACBBAED1FFE33869CF0137E8F2BE2D6D33CFC546194E35B358A287F.pdf",
-     "data": "2026-11-27"
-    },
-    {
-     "titulo": "Edital nº 19 – Convocação para a matrícula no Programa de Formação (segunda turma)",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/014C3AF48276BCD595032BC579217A9C5089F5620E185F12BC2C12F27E8D339A.pdf",
-     "data": "2026-11-24"
-    },
-    {
-     "titulo": "Edital nº 18 – Retificação do subitem 2.1 do Edital nº 17 – TCU/AUFC, de 27 de julho de 2026",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/12E2C4D20652CEA9CA020C4611EC99AE5D7E613FBE07213253EA9431E873DBEB.pdf",
-     "data": "2026-08-05"
-    },
-    {
-     "titulo": "Edital nº 17 – Resultado final no Programa de Formação e o resultado final no concurso",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/DC6EDE817CBF77F930829A51FDC0351226CF5A1257D6935C503B33C5F7EF2C53.pdf",
-     "data": "2026-07-28"
-    },
-    {
-     "titulo": "Edital nº 16 – Inclusão de candidato na relação dos candidatos com a matrícula homologada no Programa de Formação",
-     "tipo": "homologacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/F3D118C1639BC67A9D3568E93B2CB03C33C175C77CB6FC0E8568AAF18943DEE0.pdf",
-     "data": "2026-07-03"
-    },
-    {
-     "titulo": "Edital nº 15 – Torna sem efeito a homologação da matrícula do candidato no Programa de Formação",
-     "tipo": "homologacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/0A36C3B5AE34EE4C27E237584774A81EF3D2EE671887756DB738321854A5C1F4.pdf",
-     "data": "2026-07-01"
-    },
-    {
-     "titulo": "Edital nº 14 – Convocação de candidato para a matrícula no Programa de Formação",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/70088DE143149EF67D6EBAD466F150A94712157C7A1F2FCE78ACE92C7EA688EA.pdf",
-     "data": "2026-06-30"
-    },
-    {
-     "titulo": "Edital nº 13 – Retificação da data constante do subitem 4.2 do Edital nº 11 – TCU/AUFC, de 5 de junho de 2026",
-     "tipo": "retificacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/9608BC554A0F53C3170CF14A8805DDC2A67D298FBE2BCB30FA55C1221460B6A7.pdf",
-     "data": "2026-06-25"
-    },
-    {
-     "titulo": "Edital nº 12 – Relação dos candidatos com a matrícula homologada no Programa de Formação",
-     "tipo": "homologacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/0864CF9EF3763283DC4E400E69A3F38759E2504146819DE7CF865559EF019B05.pdf",
-     "data": "2026-06-16"
-    },
-    {
-     "titulo": "Edital nº 11 – Resultado final na prova discursiva, o resultado final na primeira etapa do concurso público e convocação para a matrícula no Programa de Formação",
-     "tipo": "convocacao",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/A87D4B1600CE270F0AE773984E41A3ED35C757864747009D5218D04528376180.pdf",
-     "data": "2026-06-08"
-    },
-    {
-     "titulo": "Comunicado – Edital de resultado final na prova discursiva, de resultado final na 1ª etapa do concurso e de convocação para a matrícula do curso de formação",
-     "tipo": "comunicado",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/EB3B2B1E784165E8B049DBD445F3AE06F6706FDF450E6CB8B55DC520472CFC3B.pdf",
-     "data": "2026-06-03"
-    },
-    {
-     "titulo": "PADRÃO DEFINITIVO DE RESPOSTA - PROVA DISCURSIVA",
-     "tipo": "gabarito",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/9DE5A2A09DFA527B96AEDBB3838F7B448A59C7E4A2564F4A5778CA44B8613573.pdf",
-     "data": "2026-05-15"
-    },
-    {
-     "titulo": "Edital nº 10 – Resultado final no procedimento de confirmação complementar à autodeclaração para candidatos negros (pretos e pardos) e no procedimento de verificação documental complementar para candidatos indígenas e quilombolas e o resultado provisório na prova discursiva",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/389F2F5C46F7B1A0E8B744412B89491448FAD833AD1B8518521A137CDE9EF39A.pdf",
-     "data": "2026-05-15"
-    },
-    {
-     "titulo": "Edital nº 9 – Resultado provisório no procedimento de confirmação complementar à autodeclaração para candidatos negros (pretos e pardos) e resultado provisório no procedimento de verificação documental complementar para candidatos indígenas e quilombolas",
-     "tipo": "resultado",
-     "url": "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/6BCAD55E37CC0AB35BA634079401EFDE4B62A6A120A40E3BA41DB59E578E1987.pdf",
-     "data": "2026-04-30"
-    }
-   ],
-   "total_documentos": 35,
-   "ultima_publicacao": "2026-12-17T10:55-03:00",
    "primeiro_visto": null
   },
   {
@@ -15812,6 +15691,18 @@
    "cargos": [],
    "documentos": [
     {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpi_comunicado_inclusao_delegado_francisco_policarpo.pdf",
+     "data": "2026-12-29"
+    },
+    {
+     "titulo": "COMUNICADO",
+     "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcpi_comunicado_inclusao_delegado_thalia_santos.pdf",
+     "data": "2026-12-29"
+    },
+    {
      "titulo": "Comunicado – Inclusão sub judice",
      "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/candidato-sub-judice-copia_2.pdf",
@@ -15888,22 +15779,10 @@
      "tipo": "retificacao",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/7-retificacao_.pdf",
      "data": "2026-12-02"
-    },
-    {
-     "titulo": "COMUNICADO",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-delegado.pdf",
-     "data": "2026-12-02"
-    },
-    {
-     "titulo": "Comunicado – Resultado do Exame de Saúde – Inclusão sub judice",
-     "tipo": "comunicado",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado_pcpi_resultado_exame_saude_subjudice_edital1.pdf",
-     "data": "2026-12-02"
     }
    ],
-   "total_documentos": 96,
-   "ultima_publicacao": "2026-12-28T09:00-03:00",
+   "total_documentos": 98,
+   "ultima_publicacao": "2026-12-29T09:00-03:00",
    "primeiro_visto": null
   },
   {
@@ -31198,6 +31077,12 @@
     {
      "titulo": "Comunicado Oficial FGV",
      "tipo": "comunicado",
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-oficial-fgv-huem-29.12.pdf",
+     "data": "2026-12-29"
+    },
+    {
+     "titulo": "Comunicado Oficial FGV",
+     "tipo": "comunicado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-oficial-fgv-aprovado-huem-direx-1.pdf",
      "data": "2026-12-20"
     },
@@ -31278,16 +31163,10 @@
      "tipo": "resultado",
      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rm-resultado-preliminar-de-inscricao-na-condicao-de-pontuacao-adicional.pdf",
      "data": "2026-11-27"
-    },
-    {
-     "titulo": "Resultado preliminar de homologação de inscrição",
-     "tipo": "homologacao",
-     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rm-resultado-preliminar-de-homologacao-de-inscricoes.pdf",
-     "data": "2026-11-27"
     }
    ],
    "total_documentos": 23,
-   "ultima_publicacao": "2026-12-20T09:00-03:00",
+   "ultima_publicacao": "2026-12-29T09:00-03:00",
    "primeiro_visto": null
   },
   {
