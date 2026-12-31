@@ -531,6 +531,41 @@
   "remuneracao_unica": null,
   "erro": ""
  },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_ADVOGADO/arquivos/95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-31T03:25-03:00",
+  "cargos": [],
+  "remuneracao_unica": "27264.30",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_ENAP/arquivos/8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-31T03:25-03:00",
+  "cargos": [],
+  "remuneracao_unica": null,
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB/arquivos/F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-31T03:25-03:00",
+  "cargos": [],
+  "remuneracao_unica": "27264.30",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA/arquivos/7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-31T03:25-03:00",
+  "cargos": [],
+  "remuneracao_unica": "27264.30",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL/arquivos/A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-31T03:25-03:00",
+  "cargos": [],
+  "remuneracao_unica": "27264.30",
+  "erro": ""
+ },
  "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/CBC0FE3C3F4F6C734CB23EB931B3F70A960B9D4C74BD29BEA4527F58297049EF.pdf": {
   "versao": 7,
   "lido_em": "2026-11-02T02:07-03:00",
@@ -1326,6 +1361,13 @@
    }
   ],
   "remuneracao_unica": "32379.22",
+  "erro": ""
+ },
+ "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf": {
+  "versao": 7,
+  "lido_em": "2026-12-31T03:25-03:00",
+  "cargos": [],
+  "remuneracao_unica": "28955.25",
   "erro": ""
  },
  "https://cdn.cebraspe.org.br/concursos/DREI_26_EXAME_APTIDAO/arquivos/7205F658480D8BDD9D87C7B6D7BB3F077A7D0A3A2B3CEB0ABE178E6AD7BD92BE.pdf": {
