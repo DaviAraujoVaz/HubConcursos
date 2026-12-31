@@ -3024,7 +3024,7 @@
    "id": "cebraspe:DPU_26_DEFENSOR",
    "titulo": "DPU 26 DEFENSOR",
    "banca": "cebraspe",
-   "situacao": "previsto",
+   "situacao": "aberto",
    "esfera": "federal",
    "areas": [
     "Jurídica"
@@ -3032,7 +3032,7 @@
    "url": "https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR",
    "ano": 2026,
    "inscricoes_inicio": "2026-12-31T00:00-03:00",
-   "inscricoes_fim": "2027-01-25T18:00-03:00",
+   "inscricoes_fim": "2027-01-25T23:59-03:00",
    "vagas": 14,
    "remuneracao_maxima": 28955.25,
    "cargos": [
